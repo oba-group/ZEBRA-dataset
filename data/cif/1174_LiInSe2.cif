@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_LiInSe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.28097630
+_cell_length_b   8.36988561
+_cell_length_c   6.85417523
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiInSe2
+_chemical_formula_sum   'Li4 In4 Se8'
+_cell_volume   417.69987294
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  In3+  3.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.58976024  0.87699017  0.99868477  1
+  Li+  Li  1  0.41023976  0.12300983  0.49868477  1
+  Li+  Li  1  0.91023976  0.37699017  0.49868477  1
+  Li+  Li  1  0.08976024  0.62300983  0.99868477  1
+  In3+  In  1  0.57867548  0.37414972  0.99843978  1
+  In3+  In  1  0.42132452  0.62585028  0.49843978  1
+  In3+  In  1  0.92132452  0.87414972  0.49843978  1
+  In3+  In  1  0.07867548  0.12585028  0.99843978  1
+  Se2-  Se  1  0.08241820  0.13365145  0.61725439  1
+  Se2-  Se  1  0.91758180  0.86634855  0.11725439  1
+  Se2-  Se  1  0.41758180  0.63365145  0.11725439  1
+  Se2-  Se  1  0.58241820  0.36634855  0.61725439  1
+  Se2-  Se  1  0.41543339  0.11831172  0.12842106  1
+  Se2-  Se  1  0.58456661  0.88168828  0.62842106  1
+  Se2-  Se  1  0.08456661  0.61831172  0.62842106  1
+  Se2-  Se  1  0.91543339  0.38168828  0.12842106  1

@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Ba3P6(N4O3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.40886033
+_cell_length_b   7.40886091
+_cell_length_c   6.31805210
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   119.99999741
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3P6(N4O3)2
+_chemical_formula_sum   'Ba3 P6 N8 O6'
+_cell_volume   300.34243327
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  P5+  5.0
+  N3-  -3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.33333300  0.66666700  0.61590889  1
+  Ba2+  Ba  1  0.66666700  0.33333300  0.38409111  1
+  Ba2+  Ba  1  0.00000000  0.00000000  0.50000000  1
+  P5+  P  1  0.59986379  0.77533621  0.10363069  1
+  P5+  P  1  0.17547242  0.40013621  0.10363069  1
+  P5+  P  1  0.22466379  0.82452758  0.10363069  1
+  P5+  P  1  0.40013621  0.22466379  0.89636931  1
+  P5+  P  1  0.82452758  0.59986379  0.89636931  1
+  P5+  P  1  0.77533621  0.17547242  0.89636931  1
+  N3-  N  1  0.33333300  0.66666700  0.07355561  1
+  N3-  N  1  0.66666700  0.33333300  0.92644439  1
+  N3-  N  1  0.67102592  0.69424634  0.90030761  1
+  N3-  N  1  0.02322041  0.32897408  0.90030761  1
+  N3-  N  1  0.30575366  0.97677959  0.90030761  1
+  N3-  N  1  0.32897408  0.30575366  0.09969239  1
+  N3-  N  1  0.97677959  0.67102592  0.09969239  1
+  N3-  N  1  0.69424634  0.02322041  0.09969239  1
+  O2-  O  1  0.63276317  0.70792348  0.32358884  1
+  O2-  O  1  0.07516031  0.36723683  0.32358884  1
+  O2-  O  1  0.29207652  0.92483969  0.32358884  1
+  O2-  O  1  0.36723683  0.29207652  0.67641116  1
+  O2-  O  1  0.92483969  0.63276317  0.67641116  1
+  O2-  O  1  0.70792348  0.07516031  0.67641116  1

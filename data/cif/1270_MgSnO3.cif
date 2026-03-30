@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_MgSnO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.60403480
+_cell_length_b   5.60403481
+_cell_length_c   5.60403483
+_cell_angle_alpha   56.20628396
+_cell_angle_beta   56.20628401
+_cell_angle_gamma   56.20628334
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgSnO3
+_chemical_formula_sum   'Mg2 Sn2 O6'
+_cell_volume   113.52052493
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Mg2+  2.0
+  Sn4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg2+  Mg  1  0.64327024  0.64327024  0.64327024  1
+  Mg2+  Mg  1  0.35672976  0.35672976  0.35672976  1
+  Sn4+  Sn  1  0.85262063  0.85262063  0.85262063  1
+  Sn4+  Sn  1  0.14737937  0.14737937  0.14737937  1
+  O2-  O  1  0.24468353  0.55109494  0.95210493  1
+  O2-  O  1  0.95210493  0.24468353  0.55109494  1
+  O2-  O  1  0.44890506  0.04789507  0.75531647  1
+  O2-  O  1  0.55109494  0.95210493  0.24468353  1
+  O2-  O  1  0.04789507  0.75531647  0.44890506  1
+  O2-  O  1  0.75531647  0.44890506  0.04789507  1

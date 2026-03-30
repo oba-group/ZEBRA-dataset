@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Sc2SO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.49670340
+_cell_length_b   3.49670386
+_cell_length_c   12.38413735
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   119.99999561
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sc2SO2
+_chemical_formula_sum   'Sc4 S2 O4'
+_cell_volume   131.13362302
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sc3+  3.0
+  S2-  -2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sc3+  Sc  1  0.66666700  0.33333300  0.10685086  1
+  Sc3+  Sc  1  0.33333300  0.66666700  0.60685086  1
+  Sc3+  Sc  1  0.33333300  0.66666700  0.89314914  1
+  Sc3+  Sc  1  0.66666700  0.33333300  0.39314914  1
+  S2-  S  1  0.00000000  0.00000000  0.75000000  1
+  S2-  S  1  0.00000000  0.00000000  0.25000000  1
+  O2-  O  1  0.33333300  0.66666700  0.06545519  1
+  O2-  O  1  0.66666700  0.33333300  0.56545519  1
+  O2-  O  1  0.66666700  0.33333300  0.93454481  1
+  O2-  O  1  0.33333300  0.66666700  0.43454481  1

@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_K2Ti(Si2O5)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.96332879
+_cell_length_b   7.31769954
+_cell_length_c   7.54670030
+_cell_angle_alpha   99.29566984
+_cell_angle_beta   105.72855117
+_cell_angle_gamma   112.90584650
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2Ti(Si2O5)3
+_chemical_formula_sum   'K2 Ti1 Si6 O15'
+_cell_volume   325.12870177
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Ti4+  4.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.28758831  0.71596535  0.81775251  1
+  K+  K  1  0.71241169  0.28403465  0.18224749  1
+  Ti4+  Ti  1  0.00000000  0.00000000  0.00000000  1
+  Si4+  Si  1  0.69625803  0.80960107  0.25573234  1
+  Si4+  Si  1  0.30374197  0.19039893  0.74426766  1
+  Si4+  Si  1  0.14837510  0.83377064  0.37077499  1
+  Si4+  Si  1  0.85162490  0.16622936  0.62922501  1
+  Si4+  Si  1  0.31380359  0.49611680  0.31292678  1
+  Si4+  Si  1  0.68619641  0.50388320  0.68707322  1
+  O2-  O  1  0.44877462  0.60684297  0.17995389  1
+  O2-  O  1  0.55122538  0.39315703  0.82004611  1
+  O2-  O  1  0.20811687  0.64164790  0.39351441  1
+  O2-  O  1  0.79188313  0.35835210  0.60648559  1
+  O2-  O  1  0.88631514  0.72961211  0.80893939  1
+  O2-  O  1  0.11368486  0.27038789  0.19106061  1
+  O2-  O  1  0.88375573  0.73591971  0.35276560  1
+  O2-  O  1  0.11624427  0.26408029  0.64723440  1
+  O2-  O  1  0.73384779  0.89451753  0.07814680  1
+  O2-  O  1  0.50000000  0.50000000  0.50000000  1
+  O2-  O  1  0.30153650  0.01282182  0.57989742  1
+  O2-  O  1  0.69846350  0.98717818  0.42010258  1
+  O2-  O  1  0.82499799  0.08765898  0.81091701  1
+  O2-  O  1  0.17500201  0.91234102  0.18908299  1
+  O2-  O  1  0.26615221  0.10548247  0.92185320  1

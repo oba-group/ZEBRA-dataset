@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Rb2PbO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.55760948
+_cell_length_b   7.76256788
+_cell_length_c   10.37961131
+_cell_angle_alpha   84.35995671
+_cell_angle_beta   69.97744146
+_cell_angle_gamma   61.09249586
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2PbO2
+_chemical_formula_sum   'Rb8 Pb4 O8'
+_cell_volume   499.16698102
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  Pb2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.92746247  0.06596125  0.82215206  1
+  Rb+  Rb  1  0.07253753  0.93403875  0.17784794  1
+  Rb+  Rb  1  0.75954744  0.73420969  0.50489652  1
+  Rb+  Rb  1  0.24045256  0.26579031  0.49510348  1
+  Rb+  Rb  1  0.39592992  0.56880980  0.86093156  1
+  Rb+  Rb  1  0.60407008  0.43119020  0.13906844  1
+  Rb+  Rb  1  0.93408489  0.55071917  0.82890744  1
+  Rb+  Rb  1  0.06591511  0.44928083  0.17109256  1
+  Pb2+  Pb  1  0.40191996  0.06061973  0.87216130  1
+  Pb2+  Pb  1  0.59808004  0.93938027  0.12783870  1
+  Pb2+  Pb  1  0.30428205  0.70751478  0.47106371  1
+  Pb2+  Pb  1  0.69571795  0.29248522  0.52893629  1
+  O2-  O  1  0.06380922  0.21591656  0.98095989  1
+  O2-  O  1  0.93619078  0.78408344  0.01904011  1
+  O2-  O  1  0.50432437  0.19546786  0.99366408  1
+  O2-  O  1  0.49567563  0.80453214  0.00633592  1
+  O2-  O  1  0.19430809  0.59396818  0.35212054  1
+  O2-  O  1  0.80569191  0.40603182  0.64787946  1
+  O2-  O  1  0.66081318  0.51529790  0.37183430  1
+  O2-  O  1  0.33918682  0.48470210  0.62816570  1

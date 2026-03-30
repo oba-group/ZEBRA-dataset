@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_Na3In(PO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.11690815
+_cell_length_b   5.11690815
+_cell_length_c   6.96879955
+_cell_angle_alpha   90.01922442
+_cell_angle_beta   90.01922442
+_cell_angle_gamma   64.71202929
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3In(PO4)2
+_chemical_formula_sum   'Na3 In1 P2 O8'
+_cell_volume   164.97736255
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  In3+  3.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.00000000  0.00000000  0.50000000  1
+  Na+  Na  1  0.31242900  0.31242900  0.28781100  1
+  Na+  Na  1  0.68757100  0.68757100  0.71218900  1
+  In3+  In  1  0.00000000  0.00000000  0.00000000  1
+  P5+  P  1  0.34697500  0.34697500  0.77705300  1
+  P5+  P  1  0.65302500  0.65302500  0.22294700  1
+  O2-  O  1  0.24958700  0.24958700  0.96311800  1
+  O2-  O  1  0.75041300  0.75041300  0.03688200  1
+  O2-  O  1  0.24562200  0.24562200  0.59947000  1
+  O2-  O  1  0.75437800  0.75437800  0.40053000  1
+  O2-  O  1  0.77404800  0.31391500  0.22653000  1
+  O2-  O  1  0.68608500  0.22595200  0.77347000  1
+  O2-  O  1  0.22595200  0.68608500  0.77347000  1
+  O2-  O  1  0.31391500  0.77404800  0.22653000  1

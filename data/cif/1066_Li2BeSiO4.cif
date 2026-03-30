@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_Li2BeSiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.70446308
+_cell_length_b   4.94568030
+_cell_length_c   7.70397313
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   127.64027656
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2BeSiO4
+_chemical_formula_sum   'Li4 Be2 Si2 O8'
+_cell_volume   141.93828896
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  Be2+  2.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.50203737  0.82388648  0.50039563  1
+  Li+  Li  1  0.50203737  0.17611352  0.00039563  1
+  Li+  Li  1  0.75479092  0.66525862  0.25296170  1
+  Li+  Li  1  0.75479092  0.33474138  0.75296170  1
+  Be2+  Be  1  0.24306002  0.67936293  0.75157667  1
+  Be2+  Be  1  0.24306002  0.32063707  0.25157667  1
+  Si4+  Si  1  0.99405380  0.82083043  0.00275435  1
+  Si4+  Si  1  0.99405380  0.17916957  0.50275435  1
+  O2-  O  1  0.61631880  0.80051506  0.97210875  1
+  O2-  O  1  0.92730381  0.30043678  0.28246592  1
+  O2-  O  1  0.11554271  0.14009787  0.03337137  1
+  O2-  O  1  0.61631880  0.19948494  0.47210875  1
+  O2-  O  1  0.11554271  0.85990213  0.53337137  1
+  O2-  O  1  0.30189358  0.64170287  0.21936562  1
+  O2-  O  1  0.30189358  0.35829713  0.71936562  1
+  O2-  O  1  0.92730381  0.69956322  0.78246592  1

@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_LaSbO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.38631294
+_cell_length_b   5.09100515
+_cell_length_c   13.59734481
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   109.24661065
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaSbO4
+_chemical_formula_sum   'La4 Sb4 O16'
+_cell_volume   352.02308704
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  La3+  3.0
+  Sb5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La3+  La  1  0.34532976  0.80248492  0.33580140  1
+  La3+  La  1  0.34532976  0.69751508  0.83580140  1
+  La3+  La  1  0.65467024  0.19751508  0.66419860  1
+  La3+  La  1  0.65467024  0.30248492  0.16419860  1
+  Sb5+  Sb  1  0.08194434  0.75144091  0.06990377  1
+  Sb5+  Sb  1  0.08194434  0.74855909  0.56990377  1
+  Sb5+  Sb  1  0.91805566  0.24855909  0.93009623  1
+  Sb5+  Sb  1  0.91805566  0.25144091  0.43009623  1
+  O2-  O  1  0.24735234  0.43574323  0.02693813  1
+  O2-  O  1  0.24735234  0.06425677  0.52693813  1
+  O2-  O  1  0.75264766  0.56425677  0.97306187  1
+  O2-  O  1  0.75264766  0.93574323  0.47306187  1
+  O2-  O  1  0.00724136  0.60120497  0.18863802  1
+  O2-  O  1  0.00724136  0.89879503  0.68863802  1
+  O2-  O  1  0.99275864  0.39879503  0.81136198  1
+  O2-  O  1  0.99275864  0.10120497  0.31136198  1
+  O2-  O  1  0.86100141  0.07261830  0.05611750  1
+  O2-  O  1  0.86100141  0.42738170  0.55611750  1
+  O2-  O  1  0.13899859  0.92738170  0.94388250  1
+  O2-  O  1  0.13899859  0.57261830  0.44388250  1
+  O2-  O  1  0.41628436  0.87745177  0.16839773  1
+  O2-  O  1  0.41628436  0.62254823  0.66839773  1
+  O2-  O  1  0.58371564  0.12254823  0.83160227  1
+  O2-  O  1  0.58371564  0.37745177  0.33160227  1

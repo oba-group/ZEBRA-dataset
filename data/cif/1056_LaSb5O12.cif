@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_LaSb5O12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.92274782
+_cell_length_b   6.92274782
+_cell_length_c   6.92274797
+_cell_angle_alpha   63.72752134
+_cell_angle_beta   63.72752134
+_cell_angle_gamma   63.72751778
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaSb5O12
+_chemical_formula_sum   'La1 Sb5 O12'
+_cell_volume   253.89782119
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  La3+  3.0
+  Sb4.20+  4.2
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La3+  La  1  0.50000000  0.50000000  0.50000000  1
+  Sb4.20+  Sb  1  0.00000000  0.50000000  0.50000000  1
+  Sb4.20+  Sb  1  0.50000000  0.00000000  0.50000000  1
+  Sb4.20+  Sb  1  0.50000000  0.50000000  0.00000000  1
+  Sb4.20+  Sb  1  0.84976187  0.84976187  0.84976187  1
+  Sb4.20+  Sb  1  0.15023813  0.15023813  0.15023813  1
+  O2-  O  1  0.04937054  0.65222666  0.65222666  1
+  O2-  O  1  0.65222666  0.04937054  0.65222666  1
+  O2-  O  1  0.65222666  0.65222666  0.04937054  1
+  O2-  O  1  0.95062946  0.34777334  0.34777334  1
+  O2-  O  1  0.34777334  0.95062946  0.34777334  1
+  O2-  O  1  0.34777334  0.34777334  0.95062946  1
+  O2-  O  1  0.24236755  0.62001628  0.24236755  1
+  O2-  O  1  0.62001628  0.24236755  0.24236755  1
+  O2-  O  1  0.24236755  0.24236755  0.62001628  1
+  O2-  O  1  0.37998372  0.75763245  0.75763245  1
+  O2-  O  1  0.75763245  0.75763245  0.37998372  1
+  O2-  O  1  0.75763245  0.37998372  0.75763245  1

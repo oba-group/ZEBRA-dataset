@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_K2SnO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.21610351
+_cell_length_b   7.47374983
+_cell_length_c   9.92144079
+_cell_angle_alpha   85.53825149
+_cell_angle_beta   70.43428379
+_cell_angle_gamma   61.47574790
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2SnO2
+_chemical_formula_sum   'K8 Sn4 O8'
+_cell_volume   440.79544323
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Sn2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.39054857  0.57356766  0.86175730  1
+  K+  K  1  0.93742109  0.54390054  0.82528828  1
+  K+  K  1  0.93114388  0.06482903  0.81272188  1
+  K+  K  1  0.24247269  0.25481411  0.48895392  1
+  K+  K  1  0.75752731  0.74518589  0.51104608  1
+  K+  K  1  0.06885612  0.93517097  0.18727812  1
+  K+  K  1  0.06257891  0.45609946  0.17471172  1
+  K+  K  1  0.60945143  0.42643234  0.13824270  1
+  Sn2+  Sn  1  0.39577186  0.05663185  0.87621906  1
+  Sn2+  Sn  1  0.69275517  0.29578192  0.52768621  1
+  Sn2+  Sn  1  0.30724483  0.70421808  0.47231379  1
+  Sn2+  Sn  1  0.60422814  0.94336815  0.12378094  1
+  O2-  O  1  0.06516263  0.21505254  0.98321978  1
+  O2-  O  1  0.50503652  0.18969319  0.99188815  1
+  O2-  O  1  0.34096488  0.48454987  0.62377170  1
+  O2-  O  1  0.80093049  0.40166158  0.64973663  1
+  O2-  O  1  0.19906951  0.59833842  0.35026337  1
+  O2-  O  1  0.65903512  0.51545013  0.37622830  1
+  O2-  O  1  0.49496348  0.81030681  0.00811185  1
+  O2-  O  1  0.93483737  0.78494746  0.01678022  1

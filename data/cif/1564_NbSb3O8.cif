@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_NbSb3O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.90818167
+_cell_length_b   5.52694561
+_cell_length_c   12.75107828
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   112.05043045
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NbSb3O8
+_chemical_formula_sum   'Nb2 Sb6 O16'
+_cell_volume   320.60032300
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Nb5+  5.0
+  Sb3.67+  3.6666666666666665
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb5+  Nb  1  0.07120393  0.61927408  0.57277079  1
+  Nb5+  Nb  1  0.07120393  0.38072592  0.07277079  1
+  Sb3.67+  Sb  1  0.56489758  0.88038449  0.06979043  1
+  Sb3.67+  Sb  1  0.56489758  0.11961551  0.56979043  1
+  Sb3.67+  Sb  1  0.36329184  0.22584742  0.82234902  1
+  Sb3.67+  Sb  1  0.78126070  0.27914734  0.31987256  1
+  Sb3.67+  Sb  1  0.36329184  0.77415258  0.32234902  1
+  Sb3.67+  Sb  1  0.78126070  0.72085266  0.81987256  1
+  O2-  O  1  0.57757623  0.89928349  0.91107626  1
+  O2-  O  1  0.74741817  0.59974883  0.41206728  1
+  O2-  O  1  0.57757623  0.10071651  0.41107626  1
+  O2-  O  1  0.74741817  0.40025117  0.91206728  1
+  O2-  O  1  0.56060297  0.93832719  0.22478703  1
+  O2-  O  1  0.38774502  0.56351856  0.72464783  1
+  O2-  O  1  0.56060297  0.06167281  0.72478703  1
+  O2-  O  1  0.38774502  0.43648144  0.22464783  1
+  O2-  O  1  0.91072451  0.10056280  0.12115990  1
+  O2-  O  1  0.83015726  0.39500231  0.62545994  1
+  O2-  O  1  0.91072451  0.89943720  0.62115990  1
+  O2-  O  1  0.83015726  0.60499769  0.12545994  1
+  O2-  O  1  0.31720473  0.17322910  0.01215786  1
+  O2-  O  1  0.21391807  0.32638820  0.50986209  1
+  O2-  O  1  0.31720473  0.82677090  0.51215786  1
+  O2-  O  1  0.21391807  0.67361180  0.00986209  1

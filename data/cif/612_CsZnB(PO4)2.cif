@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_CsZnB(PO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.54713063
+_cell_length_b   7.83420219
+_cell_length_c   7.96664956
+_cell_angle_alpha   117.68132937
+_cell_angle_beta   102.86288166
+_cell_angle_gamma   104.48946306
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsZnB(PO4)2
+_chemical_formula_sum   'Cs2 Zn2 B2 P4 O16'
+_cell_volume   370.97609937
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Zn2+  2.0
+  B3+  3.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.26343969  0.65328200  0.40787090  1
+  Cs+  Cs  1  0.73656031  0.34671800  0.59212910  1
+  Zn2+  Zn  1  0.20163141  0.29202880  0.74120607  1
+  Zn2+  Zn  1  0.79836859  0.70797120  0.25879393  1
+  B3+  B  1  0.70289907  0.93517130  0.93174414  1
+  B3+  B  1  0.29710093  0.06482870  0.06825586  1
+  P5+  P  1  0.55405243  0.23021140  0.93319058  1
+  P5+  P  1  0.96247249  0.90098784  0.72634353  1
+  P5+  P  1  0.03752751  0.09901216  0.27365647  1
+  P5+  P  1  0.44594757  0.76978860  0.06680942  1
+  O2-  O  1  0.39697752  0.96817644  0.15438101  1
+  O2-  O  1  0.09771045  0.28158074  0.49458809  1
+  O2-  O  1  0.45275815  0.23957418  0.08735605  1
+  O2-  O  1  0.74334090  0.43110718  0.04762082  1
+  O2-  O  1  0.60302248  0.03182356  0.84561899  1
+  O2-  O  1  0.59030999  0.80121245  0.25830250  1
+  O2-  O  1  0.98993517  0.11346116  0.75603545  1
+  O2-  O  1  0.01006483  0.88653884  0.24396455  1
+  O2-  O  1  0.90228955  0.71841926  0.50541191  1
+  O2-  O  1  0.20161369  0.17059168  0.20094749  1
+  O2-  O  1  0.54724185  0.76042582  0.91264395  1
+  O2-  O  1  0.40969001  0.19878755  0.74169750  1
+  O2-  O  1  0.15838511  0.90621492  0.85335281  1
+  O2-  O  1  0.25665910  0.56889282  0.95237918  1
+  O2-  O  1  0.79838631  0.82940832  0.79905251  1
+  O2-  O  1  0.84161489  0.09378508  0.14664719  1

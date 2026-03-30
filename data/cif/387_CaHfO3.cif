@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_CaHfO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.75490466
+_cell_length_b   7.98963774
+_cell_length_c   5.56249258
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaHfO3
+_chemical_formula_sum   'Ca4 Hf4 O12'
+_cell_volume   255.76120309
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Hf4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.55102256  0.25000000  0.48627688  1
+  Ca2+  Ca  1  0.05102256  0.25000000  0.01372312  1
+  Ca2+  Ca  1  0.44897744  0.75000000  0.51372312  1
+  Ca2+  Ca  1  0.94897744  0.75000000  0.98627688  1
+  Hf4+  Hf  1  0.50000000  0.00000000  0.00000000  1
+  Hf4+  Hf  1  0.00000000  0.50000000  0.50000000  1
+  Hf4+  Hf  1  0.50000000  0.50000000  0.00000000  1
+  Hf4+  Hf  1  0.00000000  0.00000000  0.50000000  1
+  O2-  O  1  0.45712713  0.25000000  0.89028315  1
+  O2-  O  1  0.95712713  0.25000000  0.60971685  1
+  O2-  O  1  0.54287287  0.75000000  0.10971685  1
+  O2-  O  1  0.04287287  0.75000000  0.39028315  1
+  O2-  O  1  0.69955738  0.94169409  0.69656184  1
+  O2-  O  1  0.19955738  0.55830591  0.80343816  1
+  O2-  O  1  0.30044262  0.44169409  0.30343816  1
+  O2-  O  1  0.80044262  0.05830591  0.19656184  1
+  O2-  O  1  0.30044262  0.05830591  0.30343816  1
+  O2-  O  1  0.80044262  0.44169409  0.19656184  1
+  O2-  O  1  0.69955738  0.55830591  0.69656184  1
+  O2-  O  1  0.19955738  0.94169409  0.80343816  1

@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_K2LiVO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.69883463
+_cell_length_b   5.69883463
+_cell_length_c   7.55003228
+_cell_angle_alpha   90.26522256
+_cell_angle_beta   90.26522256
+_cell_angle_gamma   85.59883141
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2LiVO4
+_chemical_formula_sum   'K4 Li2 V2 O8'
+_cell_volume   244.47234019
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Li+  1.0
+  V5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.29771707  0.29771707  0.82449307  1
+  K+  K  1  0.78210858  0.21789142  0.50000000  1
+  K+  K  1  0.70228293  0.70228293  0.17550693  1
+  K+  K  1  0.21789142  0.78210858  0.50000000  1
+  Li+  Li  1  0.82246785  0.17753215  0.00000000  1
+  Li+  Li  1  0.17753215  0.82246785  0.00000000  1
+  V5+  V  1  0.28670989  0.28670989  0.24406731  1
+  V5+  V  1  0.71329011  0.71329011  0.75593269  1
+  O2-  O  1  0.43091171  0.79268678  0.82830072  1
+  O2-  O  1  0.90451601  0.90451601  0.84514723  1
+  O2-  O  1  0.79268678  0.43091171  0.82830072  1
+  O2-  O  1  0.09548399  0.09548399  0.15485277  1
+  O2-  O  1  0.72294136  0.72294136  0.52738873  1
+  O2-  O  1  0.20731322  0.56908829  0.17169928  1
+  O2-  O  1  0.56908829  0.20731322  0.17169928  1
+  O2-  O  1  0.27705864  0.27705864  0.47261127  1

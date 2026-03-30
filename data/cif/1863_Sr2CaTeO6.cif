@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_Sr2CaTeO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.77386000
+_cell_length_b   5.85469324
+_cell_length_c   10.00809933
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   125.00615748
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2CaTeO6
+_chemical_formula_sum   'Sr4 Ca2 Te2 O12'
+_cell_volume   277.11104487
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Ca2+  2.0
+  Te6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.74115129  0.53860223  0.25043254  1
+  Sr2+  Sr  1  0.25884871  0.03860223  0.24956746  1
+  Sr2+  Sr  1  0.74115129  0.96139777  0.75043254  1
+  Sr2+  Sr  1  0.25884871  0.46139777  0.74956746  1
+  Ca2+  Ca  1  0.00000000  0.00000000  0.50000000  1
+  Ca2+  Ca  1  0.00000000  0.50000000  0.00000000  1
+  Te6+  Te  1  0.50000000  0.00000000  0.00000000  1
+  Te6+  Te  1  0.50000000  0.50000000  0.50000000  1
+  O2-  O  1  0.80860853  0.52509068  0.72909852  1
+  O2-  O  1  0.19139147  0.02509068  0.77090148  1
+  O2-  O  1  0.19139147  0.47490932  0.27090148  1
+  O2-  O  1  0.80860853  0.97490932  0.22909852  1
+  O2-  O  1  0.64325624  0.76775552  0.45429691  1
+  O2-  O  1  0.35674376  0.26775552  0.04570309  1
+  O2-  O  1  0.35674376  0.23224448  0.54570309  1
+  O2-  O  1  0.64325624  0.73224448  0.95429691  1
+  O2-  O  1  0.72839777  0.19322006  0.96083850  1
+  O2-  O  1  0.27160223  0.69322006  0.53916150  1
+  O2-  O  1  0.27160223  0.80677994  0.03916150  1
+  O2-  O  1  0.72839777  0.30677994  0.46083850  1

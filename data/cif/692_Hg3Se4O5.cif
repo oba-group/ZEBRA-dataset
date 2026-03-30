@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Hg3Se4O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.59236812
+_cell_length_b   7.77917550
+_cell_length_c   9.05508503
+_cell_angle_alpha   94.02311764
+_cell_angle_beta   109.40758708
+_cell_angle_gamma   107.71156374
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hg3Se4O5
+_chemical_formula_sum   'Hg6 Se8 O10'
+_cell_volume   471.70718236
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Hg2+  2.0
+  Se+  1.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hg2+  Hg  1  0.00587383  0.48107873  0.71972779  1
+  Hg2+  Hg  1  0.29597674  0.81266047  0.09320789  1
+  Hg2+  Hg  1  0.01137964  0.99272032  0.77095488  1
+  Hg2+  Hg  1  0.70402326  0.18733953  0.90679211  1
+  Hg2+  Hg  1  0.99412617  0.51892127  0.28027221  1
+  Hg2+  Hg  1  0.98862036  0.00727968  0.22904512  1
+  Se+  Se  1  0.23395084  0.84831522  0.35055133  1
+  Se+  Se  1  0.64640034  0.63708656  0.91107022  1
+  Se+  Se  1  0.24340059  0.81208069  0.80220303  1
+  Se+  Se  1  0.35359966  0.36291344  0.08892978  1
+  Se+  Se  1  0.75659941  0.18791931  0.19779697  1
+  Se+  Se  1  0.62671158  0.66644144  0.39224369  1
+  Se+  Se  1  0.76604916  0.15168478  0.64944867  1
+  Se+  Se  1  0.37328842  0.33355856  0.60775631  1
+  O2-  O  1  0.43093297  0.43534481  0.31047136  1
+  O2-  O  1  0.16476434  0.38470646  0.53856286  1
+  O2-  O  1  0.78751759  0.85828351  0.92727032  1
+  O2-  O  1  0.18201959  0.46390988  0.02519030  1
+  O2-  O  1  0.21248241  0.14171649  0.07272968  1
+  O2-  O  1  0.81798041  0.53609012  0.97480970  1
+  O2-  O  1  0.62526175  0.73655452  0.21759881  1
+  O2-  O  1  0.56906703  0.56465519  0.68952864  1
+  O2-  O  1  0.83523566  0.61529354  0.46143714  1
+  O2-  O  1  0.37473825  0.26344548  0.78240119  1

@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_K2NbCuSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   13.65263625
+_cell_length_b   12.23093604
+_cell_length_c   7.29872246
+_cell_angle_alpha   84.70619238
+_cell_angle_beta   63.13136761
+_cell_angle_gamma   32.16244002
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2NbCuSe4
+_chemical_formula_sum   'K4 Nb2 Cu2 Se8'
+_cell_volume   457.96742034
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Nb5+  5.0
+  Cu+  1.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.82016027  0.82016027  0.17983973  1
+  K+  K  1  0.17983973  0.17983973  0.82016027  1
+  K+  K  1  0.42983973  0.42983973  0.07016027  1
+  K+  K  1  0.07016027  0.07016027  0.42983973  1
+  Nb5+  Nb  1  0.00000000  0.00000000  0.00000000  1
+  Nb5+  Nb  1  0.25000000  0.25000000  0.25000000  1
+  Cu+  Cu  1  0.75000000  0.75000000  0.75000000  1
+  Cu+  Cu  1  0.50000000  0.50000000  0.50000000  1
+  Se2-  Se  1  0.16349554  0.45242207  0.54504830  1
+  Se2-  Se  1  0.45242207  0.16349554  0.83903509  1
+  Se2-  Se  1  0.08650446  0.79757793  0.70495170  1
+  Se2-  Se  1  0.41096491  0.70495170  0.79757793  1
+  Se2-  Se  1  0.70495170  0.41096491  0.08650446  1
+  Se2-  Se  1  0.79757793  0.08650446  0.41096491  1
+  Se2-  Se  1  0.54504830  0.83903509  0.16349554  1
+  Se2-  Se  1  0.83903509  0.54504830  0.45242207  1

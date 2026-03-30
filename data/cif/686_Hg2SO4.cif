@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Hg2SO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.28693500
+_cell_length_b   4.48758547
+_cell_length_c   8.40021750
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   92.58521782
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hg2SO4
+_chemical_formula_sum   'Hg4 S2 O8'
+_cell_volume   236.75545921
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Hg2+  2.0
+  S4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hg2+  Hg  1  0.80730861  0.06517963  0.02364759  1
+  Hg2+  Hg  1  0.19269139  0.06517963  0.47635241  1
+  Hg2+  Hg  1  0.19269139  0.93482037  0.97635241  1
+  Hg2+  Hg  1  0.80730861  0.93482037  0.52364759  1
+  S4+  S  1  0.50000000  0.43632216  0.25000000  1
+  S4+  S  1  0.50000000  0.56367784  0.75000000  1
+  O2-  O  1  0.49681798  0.76618508  0.89556483  1
+  O2-  O  1  0.50318202  0.76618508  0.60443517  1
+  O2-  O  1  0.50318202  0.23381492  0.10443517  1
+  O2-  O  1  0.49681798  0.23381492  0.39556483  1
+  O2-  O  1  0.30229365  0.39055005  0.73864773  1
+  O2-  O  1  0.69770635  0.39055005  0.76135227  1
+  O2-  O  1  0.30229365  0.60944995  0.23864773  1
+  O2-  O  1  0.69770635  0.60944995  0.26135227  1

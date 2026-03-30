@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_TlInHgS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.15078000
+_cell_length_b   7.15078000
+_cell_length_c   21.34487086
+_cell_angle_alpha   103.10012997
+_cell_angle_beta   103.10012997
+_cell_angle_gamma   31.89458098
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TlInHgS3
+_chemical_formula_sum   'Tl4 In4 Hg4 S12'
+_cell_volume   560.42097032
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Tl+  1.0
+  In3+  3.0
+  Hg2+  2.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl+  Tl  1  0.88929254  0.12222848  0.42302245  1
+  Tl+  Tl  1  0.87777152  0.11070746  0.07697755  1
+  Tl+  Tl  1  0.11070746  0.87777152  0.57697755  1
+  Tl+  Tl  1  0.12222848  0.88929254  0.92302245  1
+  In3+  In  1  0.17528661  0.31235997  0.32525183  1
+  In3+  In  1  0.68764003  0.82471339  0.17474817  1
+  In3+  In  1  0.82471339  0.68764003  0.67474817  1
+  In3+  In  1  0.31235997  0.17528661  0.82525183  1
+  Hg2+  Hg  1  0.42295973  0.57704027  0.25000000  1
+  Hg2+  Hg  1  0.57704027  0.42295973  0.75000000  1
+  Hg2+  Hg  1  0.50000000  0.00000000  0.50000000  1
+  Hg2+  Hg  1  0.00000000  0.50000000  0.00000000  1
+  S2-  S  1  0.55399472  0.69270668  0.34960360  1
+  S2-  S  1  0.30729332  0.44600528  0.15039640  1
+  S2-  S  1  0.44600528  0.30729332  0.65039640  1
+  S2-  S  1  0.69270668  0.55399472  0.84960360  1
+  S2-  S  1  0.78894332  0.92162912  0.29634332  1
+  S2-  S  1  0.07837088  0.21105668  0.20365668  1
+  S2-  S  1  0.21105668  0.07837088  0.70365668  1
+  S2-  S  1  0.92162912  0.78894332  0.79634332  1
+  S2-  S  1  0.24309561  0.44192272  0.44512140  1
+  S2-  S  1  0.55807728  0.75690439  0.05487860  1
+  S2-  S  1  0.75690439  0.55807728  0.55487860  1
+  S2-  S  1  0.44192272  0.24309561  0.94512140  1

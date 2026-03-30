@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Na2PSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.74503463
+_cell_length_b   8.74503463
+_cell_length_c   7.93288397
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   96.68654102
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2PSe3
+_chemical_formula_sum   'Na8 P4 Se12'
+_cell_volume   602.54573691
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  P4+  4.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.72368327  0.77631673  0.25000000  1
+  Na+  Na  1  0.77631673  0.72368327  0.75000000  1
+  Na+  Na  1  0.18540273  0.81459727  0.15834040  1
+  Na+  Na  1  0.81459727  0.18540273  0.84165960  1
+  Na+  Na  1  0.22368327  0.27631673  0.25000000  1
+  Na+  Na  1  0.68540273  0.31459727  0.34165960  1
+  Na+  Na  1  0.31459727  0.68540273  0.65834040  1
+  Na+  Na  1  0.27631673  0.22368327  0.75000000  1
+  P4+  P  1  0.92054116  0.07945884  0.44560081  1
+  P4+  P  1  0.42054116  0.57945884  0.05439919  1
+  P4+  P  1  0.07945884  0.92054116  0.55439919  1
+  P4+  P  1  0.57945884  0.42054116  0.94560081  1
+  Se2-  Se  1  0.99977088  0.31382423  0.53383133  1
+  Se2-  Se  1  0.68617577  0.00022912  0.53383133  1
+  Se2-  Se  1  0.94684919  0.05315081  0.17096566  1
+  Se2-  Se  1  0.18617577  0.50022912  0.96616867  1
+  Se2-  Se  1  0.49977088  0.81382423  0.96616867  1
+  Se2-  Se  1  0.31382423  0.99977088  0.46616867  1
+  Se2-  Se  1  0.55315081  0.44684919  0.67096566  1
+  Se2-  Se  1  0.44684919  0.55315081  0.32903434  1
+  Se2-  Se  1  0.81382423  0.49977088  0.03383133  1
+  Se2-  Se  1  0.50022912  0.18617577  0.03383133  1
+  Se2-  Se  1  0.00022912  0.68617577  0.46616867  1
+  Se2-  Se  1  0.05315081  0.94684919  0.82903434  1

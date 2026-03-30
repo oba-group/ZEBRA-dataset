@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_NbNO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.04300921
+_cell_length_b   5.10137205
+_cell_length_c   5.24232810
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   99.89174547
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NbNO
+_chemical_formula_sum   'Nb4 N4 O4'
+_cell_volume   132.86062880
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Nb5+  5.0
+  N3-  -3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb5+  Nb  1  0.29287301  0.54569652  0.71512325  1
+  Nb5+  Nb  1  0.70712699  0.04569652  0.78487675  1
+  Nb5+  Nb  1  0.70712699  0.45430348  0.28487675  1
+  Nb5+  Nb  1  0.29287301  0.95430348  0.21512325  1
+  N3-  N  1  0.44278614  0.25571985  0.98127789  1
+  N3-  N  1  0.55721386  0.75571985  0.51872211  1
+  N3-  N  1  0.55721386  0.74428015  0.01872211  1
+  N3-  N  1  0.44278614  0.24428015  0.48127789  1
+  O2-  O  1  0.06300442  0.67319827  0.34740558  1
+  O2-  O  1  0.93699558  0.17319827  0.15259442  1
+  O2-  O  1  0.93699558  0.32680173  0.65259442  1
+  O2-  O  1  0.06300442  0.82680173  0.84740558  1

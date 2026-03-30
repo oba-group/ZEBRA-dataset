@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_Li2TiTeO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.92217489
+_cell_length_b   5.11645880
+_cell_length_c   8.44133476
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2TiTeO6
+_chemical_formula_sum   'Li4 Ti2 Te2 O12'
+_cell_volume   212.58746120
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  Ti4+  4.0
+  Te6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.00000000  0.00000000  0.30273508  1
+  Li+  Li  1  0.50000000  0.00000000  0.17925177  1
+  Li+  Li  1  0.00000000  0.50000000  0.67925177  1
+  Li+  Li  1  0.50000000  0.50000000  0.80273508  1
+  Ti4+  Ti  1  0.00000000  0.00000000  0.89421711  1
+  Ti4+  Ti  1  0.50000000  0.50000000  0.39421711  1
+  Te6+  Te  1  0.50000000  0.00000000  0.58649058  1
+  Te6+  Te  1  0.00000000  0.50000000  0.08649058  1
+  O2-  O  1  0.25901080  0.15213859  0.74212402  1
+  O2-  O  1  0.29507933  0.17172523  0.41635458  1
+  O2-  O  1  0.20297822  0.18030540  0.07490612  1
+  O2-  O  1  0.70297822  0.31969460  0.57490612  1
+  O2-  O  1  0.79507933  0.32827477  0.91635458  1
+  O2-  O  1  0.75901080  0.34786141  0.24212402  1
+  O2-  O  1  0.24098920  0.65213859  0.24212402  1
+  O2-  O  1  0.20492067  0.67172523  0.91635458  1
+  O2-  O  1  0.29702178  0.68030540  0.57490612  1
+  O2-  O  1  0.79702178  0.81969460  0.07490612  1
+  O2-  O  1  0.70492067  0.82827477  0.41635458  1
+  O2-  O  1  0.74098920  0.84786141  0.74212402  1

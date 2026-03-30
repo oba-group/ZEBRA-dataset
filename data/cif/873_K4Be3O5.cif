@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_K4Be3O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.31787627
+_cell_length_b   6.31787627
+_cell_length_c   10.82473354
+_cell_angle_alpha   112.65669579
+_cell_angle_beta   112.65669579
+_cell_angle_gamma   69.98169233
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K4Be3O5
+_chemical_formula_sum   'K8 Be6 O10'
+_cell_volume   358.29340970
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Be2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.55733364  0.77681591  0.59490716  1
+  K+  K  1  0.22318409  0.44266636  0.90509284  1
+  K+  K  1  0.44266636  0.22318409  0.40509284  1
+  K+  K  1  0.77681591  0.55733364  0.09490716  1
+  K+  K  1  0.74633853  0.91047083  0.92416693  1
+  K+  K  1  0.08952917  0.25366147  0.57583307  1
+  K+  K  1  0.25366147  0.08952917  0.07583307  1
+  K+  K  1  0.91047083  0.74633853  0.42416693  1
+  Be2+  Be  1  0.69005872  0.30994128  0.75000000  1
+  Be2+  Be  1  0.30994128  0.69005872  0.25000000  1
+  Be2+  Be  1  0.73094026  0.26905974  0.25000000  1
+  Be2+  Be  1  0.26905974  0.73094026  0.75000000  1
+  Be2+  Be  1  0.01955416  0.98044584  0.25000000  1
+  Be2+  Be  1  0.98044584  0.01955416  0.75000000  1
+  O2-  O  1  0.52092005  0.47907995  0.25000000  1
+  O2-  O  1  0.47907995  0.52092005  0.75000000  1
+  O2-  O  1  0.12387377  0.77221292  0.12227617  1
+  O2-  O  1  0.22778708  0.87612623  0.37772383  1
+  O2-  O  1  0.87612623  0.22778708  0.87772383  1
+  O2-  O  1  0.77221292  0.12387377  0.62227617  1
+  O2-  O  1  0.73383973  0.01183090  0.23283371  1
+  O2-  O  1  0.98816910  0.26616027  0.26716629  1
+  O2-  O  1  0.26616027  0.98816910  0.76716629  1
+  O2-  O  1  0.01183090  0.73383973  0.73283371  1

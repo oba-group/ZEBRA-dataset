@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Li2GeTeO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.60441112
+_cell_length_b   5.60441111
+_cell_length_c   5.60441120
+_cell_angle_alpha   53.48102822
+_cell_angle_beta   53.48102825
+_cell_angle_gamma   53.48102566
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2GeTeO6
+_chemical_formula_sum   'Li2 Ge1 Te1 O6'
+_cell_volume   105.48465777
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  Ge4+  4.0
+  Te6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.86929652  0.86929652  0.86929652  1
+  Li+  Li  1  0.13328358  0.13328358  0.13328358  1
+  Ge4+  Ge  1  0.33992321  0.33992321  0.33992321  1
+  Te6+  Te  1  0.65956492  0.65956492  0.65956492  1
+  O2-  O  1  0.93792277  0.54844927  0.28415290  1
+  O2-  O  1  0.28415290  0.93792277  0.54844927  1
+  O2-  O  1  0.54844927  0.28415290  0.93792277  1
+  O2-  O  1  0.06607447  0.44708473  0.71014763  1
+  O2-  O  1  0.71014763  0.06607447  0.44708473  1
+  O2-  O  1  0.44708473  0.71014763  0.06607447  1

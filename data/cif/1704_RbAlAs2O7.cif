@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_RbAlAs2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.27848170
+_cell_length_b   6.37261834
+_cell_length_c   8.29009971
+_cell_angle_alpha   96.71297000
+_cell_angle_beta   104.19939428
+_cell_angle_gamma   102.54296553
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbAlAs2O7
+_chemical_formula_sum   'Rb2 Al2 As4 O14'
+_cell_volume   308.76516927
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  Al3+  3.0
+  As5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.00000000  0.00000000  0.00000000  1
+  Rb+  Rb  1  0.00000000  0.00000000  0.50000000  1
+  Al3+  Al  1  0.62359353  0.31370476  0.77135678  1
+  Al3+  Al  1  0.37640647  0.68629524  0.22864322  1
+  As5+  As  1  0.17587788  0.47186784  0.81373485  1
+  As5+  As  1  0.82412212  0.52813216  0.18626515  1
+  As5+  As  1  0.50837898  0.75586985  0.66323933  1
+  As5+  As  1  0.49162102  0.24413015  0.33676067  1
+  O2-  O  1  0.33607937  0.28943365  0.81511024  1
+  O2-  O  1  0.46454144  0.25529114  0.53460623  1
+  O2-  O  1  0.57999493  0.01152937  0.77323287  1
+  O2-  O  1  0.32532045  0.37979178  0.21904468  1
+  O2-  O  1  0.09391871  0.68079858  0.27437647  1
+  O2-  O  1  0.90608129  0.31920142  0.72562353  1
+  O2-  O  1  0.42000507  0.98847063  0.22676713  1
+  O2-  O  1  0.66392063  0.71056635  0.18488976  1
+  O2-  O  1  0.53545856  0.74470886  0.46539377  1
+  O2-  O  1  0.77994795  0.36182792  0.34279113  1
+  O2-  O  1  0.67467955  0.62020822  0.78095532  1
+  O2-  O  1  0.22005205  0.63817208  0.65720887  1
+  O2-  O  1  0.22230699  0.64889475  0.99298746  1
+  O2-  O  1  0.77769301  0.35110525  0.00701254  1

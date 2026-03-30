@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_BaGe(PO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.74740925
+_cell_length_b   4.74740925
+_cell_length_c   7.73119990
+_cell_angle_alpha   94.18567805
+_cell_angle_beta   94.18567805
+_cell_angle_gamma   65.16597595
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaGe(PO4)2
+_chemical_formula_sum   'Ba1 Ge1 P2 O8'
+_cell_volume   157.53784675
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Ge4+  4.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.00000000  0.00000000  0.50000000  1
+  Ge4+  Ge  1  0.00000000  0.00000000  0.00000000  1
+  P5+  P  1  0.36963345  0.36963345  0.19789213  1
+  P5+  P  1  0.63036655  0.63036655  0.80210787  1
+  O2-  O  1  0.23162136  0.23162136  0.04807923  1
+  O2-  O  1  0.76837864  0.76837864  0.95192077  1
+  O2-  O  1  0.31677177  0.31677177  0.38223426  1
+  O2-  O  1  0.68322823  0.68322823  0.61776574  1
+  O2-  O  1  0.72953088  0.23497290  0.17888426  1
+  O2-  O  1  0.23497290  0.72953088  0.17888426  1
+  O2-  O  1  0.27046912  0.76502710  0.82111574  1
+  O2-  O  1  0.76502710  0.27046912  0.82111574  1

@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Cr2AgBiO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.80428654
+_cell_length_b   6.80428654
+_cell_length_c   6.80428654
+_cell_angle_alpha   136.45085505
+_cell_angle_beta   136.45085505
+_cell_angle_gamma   63.28407115
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cr2AgBiO8
+_chemical_formula_sum   'Cr2 Ag1 Bi1 O8'
+_cell_volume   147.62372904
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cr6+  6.0
+  Ag+  1.0
+  Bi3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr6+  Cr  1  0.25000000  0.75000000  0.50000000  1
+  Cr6+  Cr  1  0.00000000  0.00000000  0.00000000  1
+  Ag+  Ag  1  0.75000000  0.25000000  0.50000000  1
+  Bi3+  Bi  1  0.50000000  0.50000000  0.00000000  1
+  O2-  O  1  0.45682441  0.58891691  0.38419281  1
+  O2-  O  1  0.79256898  0.16988992  0.11601968  1
+  O2-  O  1  0.92736940  0.54317559  0.13209250  1
+  O2-  O  1  0.41108309  0.79527690  0.86790750  1
+  O2-  O  1  0.83011008  0.94612977  0.62267906  1
+  O2-  O  1  0.20472310  0.07263060  0.61580719  1
+  O2-  O  1  0.32345070  0.20743102  0.37732094  1
+  O2-  O  1  0.05387023  0.67654930  0.88398032  1

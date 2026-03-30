@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_RbAgTeS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.46449367
+_cell_length_b   10.54946350
+_cell_length_c   8.41407487
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   106.16980337
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbAgTeS3
+_chemical_formula_sum   'Rb4 Ag4 Te4 S12'
+_cell_volume   636.36693464
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  Ag+  1.0
+  Te4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.48344681  0.24584037  0.11863078  1
+  Rb+  Rb  1  0.51655319  0.75415963  0.88136922  1
+  Rb+  Rb  1  0.51655319  0.74584037  0.38136922  1
+  Rb+  Rb  1  0.48344681  0.25415963  0.61863078  1
+  Ag+  Ag  1  0.92068153  0.25049720  0.48040652  1
+  Ag+  Ag  1  0.07931847  0.74950280  0.51959348  1
+  Ag+  Ag  1  0.07931847  0.75049720  0.01959348  1
+  Ag+  Ag  1  0.92068153  0.24950280  0.98040652  1
+  Te4+  Te  1  0.92786030  0.50759189  0.23063913  1
+  Te4+  Te  1  0.07213970  0.49240811  0.76936087  1
+  Te4+  Te  1  0.07213970  0.00759189  0.26936087  1
+  Te4+  Te  1  0.92786030  0.99240811  0.73063913  1
+  S2-  S  1  0.73821013  0.04644094  0.46148092  1
+  S2-  S  1  0.26178987  0.95355906  0.53851908  1
+  S2-  S  1  0.26178987  0.54644094  0.03851908  1
+  S2-  S  1  0.73821013  0.45355906  0.96148092  1
+  S2-  S  1  0.87302973  0.73294689  0.21897806  1
+  S2-  S  1  0.12697027  0.26705311  0.78102194  1
+  S2-  S  1  0.12697027  0.23294689  0.28102194  1
+  S2-  S  1  0.87302973  0.76705311  0.71897806  1
+  S2-  S  1  0.73396892  0.45223215  0.40368974  1
+  S2-  S  1  0.26603108  0.54776785  0.59631026  1
+  S2-  S  1  0.26603108  0.95223215  0.09631026  1
+  S2-  S  1  0.73396892  0.04776785  0.90368974  1

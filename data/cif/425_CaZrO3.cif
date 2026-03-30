@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_CaZrO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.78061337
+_cell_length_b   8.02422240
+_cell_length_c   5.58081289
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaZrO3
+_chemical_formula_sum   'Ca4 Zr4 O12'
+_cell_volume   258.86560012
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Zr4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.05148287  0.25000000  0.01376409  1
+  Ca2+  Ca  1  0.44851713  0.75000000  0.51376409  1
+  Ca2+  Ca  1  0.55148287  0.25000000  0.48623591  1
+  Ca2+  Ca  1  0.94851713  0.75000000  0.98623591  1
+  Zr4+  Zr  1  0.00000000  0.00000000  0.50000000  1
+  Zr4+  Zr  1  0.50000000  0.00000000  0.00000000  1
+  Zr4+  Zr  1  0.50000000  0.50000000  0.00000000  1
+  Zr4+  Zr  1  0.00000000  0.50000000  0.50000000  1
+  O2-  O  1  0.19834414  0.55961071  0.80461911  1
+  O2-  O  1  0.30165586  0.44038929  0.30461911  1
+  O2-  O  1  0.69834414  0.94038929  0.69538089  1
+  O2-  O  1  0.80165586  0.05961071  0.19538089  1
+  O2-  O  1  0.80165586  0.44038929  0.19538089  1
+  O2-  O  1  0.69834414  0.55961071  0.69538089  1
+  O2-  O  1  0.30165586  0.05961071  0.30461911  1
+  O2-  O  1  0.19834414  0.94038929  0.80461911  1
+  O2-  O  1  0.95450942  0.25000000  0.61204101  1
+  O2-  O  1  0.54549058  0.75000000  0.11204101  1
+  O2-  O  1  0.45450942  0.25000000  0.88795899  1
+  O2-  O  1  0.04549058  0.75000000  0.38795899  1

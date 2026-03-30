@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_NaSc(SiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.67763684
+_cell_length_b   6.67763684
+_cell_length_c   5.36564934
+_cell_angle_alpha   102.99665843
+_cell_angle_beta   102.99665843
+_cell_angle_gamma   84.77083279
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaSc(SiO3)2
+_chemical_formula_sum   'Na2 Sc2 Si4 O12'
+_cell_volume   226.95028350
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Sc3+  3.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.70131866  0.29868134  0.25000000  1
+  Na+  Na  1  0.29868134  0.70131866  0.75000000  1
+  Sc3+  Sc  1  0.10232830  0.89767170  0.25000000  1
+  Sc3+  Sc  1  0.89767170  0.10232830  0.75000000  1
+  Si4+  Si  1  0.62112758  0.79688019  0.25345890  1
+  Si4+  Si  1  0.79688019  0.62112758  0.75345890  1
+  Si4+  Si  1  0.20311981  0.37887242  0.24654110  1
+  Si4+  Si  1  0.37887242  0.20311981  0.74654110  1
+  O2-  O  1  0.64381905  0.65300023  0.47336841  1
+  O2-  O  1  0.34699977  0.35618095  0.02663159  1
+  O2-  O  1  0.35618095  0.34699977  0.52663159  1
+  O2-  O  1  0.65300023  0.64381905  0.97336841  1
+  O2-  O  1  0.38925241  0.89134295  0.19248651  1
+  O2-  O  1  0.10865705  0.61074759  0.30751349  1
+  O2-  O  1  0.61074759  0.10865705  0.80751349  1
+  O2-  O  1  0.89134295  0.38925241  0.69248651  1
+  O2-  O  1  0.96299222  0.80313062  0.85379767  1
+  O2-  O  1  0.19686938  0.03700778  0.64620233  1
+  O2-  O  1  0.03700778  0.19686938  0.14620233  1
+  O2-  O  1  0.80313062  0.96299222  0.35379767  1

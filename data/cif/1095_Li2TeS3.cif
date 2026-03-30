@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Li2TeS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.25853370
+_cell_length_b   11.37344639
+_cell_length_c   7.69955715
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   91.12622191
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2TeS3
+_chemical_formula_sum   'Li8 Te4 S12'
+_cell_volume   460.40347035
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  Te4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.25602461  0.77028780  0.85631234  1
+  Li+  Li  1  0.25602461  0.72971220  0.35631234  1
+  Li+  Li  1  0.24296498  0.41120133  0.86908888  1
+  Li+  Li  1  0.24296498  0.08879867  0.36908888  1
+  Li+  Li  1  0.75703502  0.58879867  0.13091112  1
+  Li+  Li  1  0.75703502  0.91120133  0.63091112  1
+  Li+  Li  1  0.74397539  0.22971220  0.14368766  1
+  Li+  Li  1  0.74397539  0.27028780  0.64368766  1
+  Te4+  Te  1  0.27124031  0.08477052  0.82254500  1
+  Te4+  Te  1  0.72875969  0.58477052  0.67745500  1
+  Te4+  Te  1  0.72875969  0.91522948  0.17745500  1
+  Te4+  Te  1  0.27124031  0.41522948  0.32254500  1
+  S2-  S  1  0.25304563  0.92472879  0.62559941  1
+  S2-  S  1  0.23789706  0.25352541  0.12034110  1
+  S2-  S  1  0.76210294  0.74647459  0.87965890  1
+  S2-  S  1  0.25304563  0.57527121  0.12559941  1
+  S2-  S  1  0.26734113  0.90692323  0.12869314  1
+  S2-  S  1  0.73265887  0.09307677  0.87130686  1
+  S2-  S  1  0.73265887  0.40692323  0.37130686  1
+  S2-  S  1  0.74695437  0.07527121  0.37440059  1
+  S2-  S  1  0.76210294  0.75352541  0.37965890  1
+  S2-  S  1  0.23789706  0.24647459  0.62034110  1
+  S2-  S  1  0.26734113  0.59307677  0.62869314  1
+  S2-  S  1  0.74695437  0.42472879  0.87440059  1

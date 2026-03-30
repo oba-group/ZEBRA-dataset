@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Cd2SnO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.59104411
+_cell_length_b   9.94889862
+_cell_length_c   3.20685287
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cd2SnO4
+_chemical_formula_sum   'Cd4 Sn2 O8'
+_cell_volume   178.38032835
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cd2+  2.0
+  Sn4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd2+  Cd  1  0.06057413  0.32360096  0.50000000  1
+  Cd2+  Cd  1  0.93942587  0.67639904  0.50000000  1
+  Cd2+  Cd  1  0.43942587  0.82360096  0.50000000  1
+  Cd2+  Cd  1  0.56057413  0.17639904  0.50000000  1
+  Sn4+  Sn  1  0.00000000  0.00000000  0.00000000  1
+  Sn4+  Sn  1  0.50000000  0.50000000  0.00000000  1
+  O2-  O  1  0.13495589  0.80675981  0.00000000  1
+  O2-  O  1  0.86504411  0.19324019  0.00000000  1
+  O2-  O  1  0.63495589  0.69324019  0.00000000  1
+  O2-  O  1  0.36504411  0.30675981  0.00000000  1
+  O2-  O  1  0.26350123  0.53920421  0.50000000  1
+  O2-  O  1  0.73649877  0.46079579  0.50000000  1
+  O2-  O  1  0.23649877  0.03920421  0.50000000  1
+  O2-  O  1  0.76350123  0.96079579  0.50000000  1

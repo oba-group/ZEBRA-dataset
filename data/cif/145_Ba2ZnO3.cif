@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Ba2ZnO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.35808741
+_cell_length_b   6.35808741
+_cell_length_c   12.52401535
+_cell_angle_alpha   91.42039482
+_cell_angle_beta   91.42039482
+_cell_angle_gamma   125.78881886
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2ZnO3
+_chemical_formula_sum   'Ba8 Zn4 O12'
+_cell_volume   410.08044952
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Zn2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.56184165  0.97062368  0.65279652  1
+  Ba2+  Ba  1  0.97062368  0.56184165  0.15279652  1
+  Ba2+  Ba  1  0.43815835  0.02937632  0.34720348  1
+  Ba2+  Ba  1  0.02937632  0.43815835  0.84720348  1
+  Ba2+  Ba  1  0.13914013  0.34658377  0.42513768  1
+  Ba2+  Ba  1  0.65341623  0.86085987  0.07486232  1
+  Ba2+  Ba  1  0.86085987  0.65341623  0.57486232  1
+  Ba2+  Ba  1  0.34658377  0.13914013  0.92513768  1
+  Zn2+  Zn  1  0.26955586  0.26719659  0.16468186  1
+  Zn2+  Zn  1  0.73044414  0.73280341  0.83531814  1
+  Zn2+  Zn  1  0.73280341  0.73044414  0.33531814  1
+  Zn2+  Zn  1  0.26719659  0.26955586  0.66468186  1
+  O2-  O  1  0.67267449  0.86787700  0.46291863  1
+  O2-  O  1  0.13212300  0.32732551  0.03708137  1
+  O2-  O  1  0.32732551  0.13212300  0.53708137  1
+  O2-  O  1  0.86787700  0.67267449  0.96291863  1
+  O2-  O  1  0.00207661  0.99792339  0.25000000  1
+  O2-  O  1  0.99792339  0.00207661  0.75000000  1
+  O2-  O  1  0.41000837  0.58999163  0.25000000  1
+  O2-  O  1  0.51659267  0.85354445  0.86620263  1
+  O2-  O  1  0.85354445  0.51659267  0.36620263  1
+  O2-  O  1  0.48340733  0.14645555  0.13379737  1
+  O2-  O  1  0.14645555  0.48340733  0.63379737  1
+  O2-  O  1  0.58999163  0.41000837  0.75000000  1

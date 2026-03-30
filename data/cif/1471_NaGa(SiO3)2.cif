@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_NaGa(SiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.47680012
+_cell_length_b   6.47680012
+_cell_length_c   5.29212826
+_cell_angle_alpha   103.19723970
+_cell_angle_beta   103.19723970
+_cell_angle_gamma   84.36997057
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaGa(SiO3)2
+_chemical_formula_sum   'Na2 Ga2 Si4 O12'
+_cell_volume   210.18023341
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Ga3+  3.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.29887514  0.70112486  0.75000000  1
+  Na+  Na  1  0.70112486  0.29887514  0.25000000  1
+  Ga3+  Ga  1  0.90254072  0.09745928  0.75000000  1
+  Ga3+  Ga  1  0.09745928  0.90254072  0.25000000  1
+  Si4+  Si  1  0.19951658  0.38305945  0.23380310  1
+  Si4+  Si  1  0.80048342  0.61694055  0.76619690  1
+  Si4+  Si  1  0.61694055  0.80048342  0.26619690  1
+  Si4+  Si  1  0.38305945  0.19951658  0.73380310  1
+  O2-  O  1  0.63721909  0.65483348  0.48859882  1
+  O2-  O  1  0.34516652  0.36278091  0.01140118  1
+  O2-  O  1  0.36278091  0.34516652  0.51140118  1
+  O2-  O  1  0.65483348  0.63721909  0.98859882  1
+  O2-  O  1  0.38013008  0.90191945  0.19489476  1
+  O2-  O  1  0.09808055  0.61986992  0.30510524  1
+  O2-  O  1  0.61986992  0.09808055  0.80510524  1
+  O2-  O  1  0.90191945  0.38013008  0.69489476  1
+  O2-  O  1  0.96839313  0.80904076  0.86495815  1
+  O2-  O  1  0.19095924  0.03160687  0.63504185  1
+  O2-  O  1  0.03160687  0.19095924  0.13504185  1
+  O2-  O  1  0.80904076  0.96839313  0.36495815  1

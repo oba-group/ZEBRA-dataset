@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Na4WO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.59184538
+_cell_length_b   5.61663986
+_cell_length_c   8.38471904
+_cell_angle_alpha   101.47495678
+_cell_angle_beta   109.17639424
+_cell_angle_gamma   102.00462148
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na4WO5
+_chemical_formula_sum   'Na8 W2 O10'
+_cell_volume   232.88765237
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.69424198  0.48756082  0.90353212  1
+  Na+  Na  1  0.88001793  0.49298125  0.29407784  1
+  Na+  Na  1  0.69768286  0.00230104  0.39782205  1
+  Na+  Na  1  0.30231714  0.99769896  0.60217795  1
+  Na+  Na  1  0.30575802  0.51243918  0.09646788  1
+  Na+  Na  1  0.50000000  0.50000000  0.50000000  1
+  Na+  Na  1  0.50000000  0.00000000  0.00000000  1
+  Na+  Na  1  0.11998207  0.50701875  0.70592216  1
+  W6+  W  1  0.89792839  0.99695105  0.79341546  1
+  W6+  W  1  0.10207161  0.00304895  0.20658454  1
+  O2-  O  1  0.24300650  0.21541193  0.84411631  1
+  O2-  O  1  0.75699350  0.78458807  0.15588369  1
+  O2-  O  1  0.90715790  0.77760923  0.59617967  1
+  O2-  O  1  0.09284210  0.22239077  0.40382033  1
+  O2-  O  1  0.43892400  0.22258165  0.24204607  1
+  O2-  O  1  0.56107600  0.77741835  0.75795393  1
+  O2-  O  1  0.07885876  0.80525020  0.96279946  1
+  O2-  O  1  0.92114124  0.19474980  0.03720054  1
+  O2-  O  1  0.26188456  0.78792078  0.31760026  1
+  O2-  O  1  0.73811544  0.21207922  0.68239974  1

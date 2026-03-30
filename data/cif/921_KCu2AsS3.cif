@@ -1,0 +1,61 @@
+# generated using pymatgen
+data_KCu2AsS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.23142914
+_cell_length_b   8.84709363
+_cell_length_c   10.18446854
+_cell_angle_alpha   90.68154272
+_cell_angle_beta   91.22101130
+_cell_angle_gamma   90.65517785
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KCu2AsS3
+_chemical_formula_sum   'K4 Cu8 As4 S12'
+_cell_volume   561.26455958
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Cu+  1.0
+  As3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.20804045  0.93395480  0.87025102  1
+  K+  K  1  0.70309367  0.93081408  0.63065489  1
+  K+  K  1  0.29690633  0.06918592  0.36934511  1
+  K+  K  1  0.79195955  0.06604520  0.12974898  1
+  Cu+  Cu  1  0.56754309  0.34691781  0.54264766  1
+  Cu+  Cu  1  0.98754638  0.74589769  0.35616533  1
+  Cu+  Cu  1  0.43245691  0.65308219  0.45735234  1
+  Cu+  Cu  1  0.06309960  0.35994969  0.96233771  1
+  Cu+  Cu  1  0.49991017  0.59848832  0.83363213  1
+  Cu+  Cu  1  0.50008983  0.40151168  0.16636787  1
+  Cu+  Cu  1  0.01245362  0.25410231  0.64383467  1
+  Cu+  Cu  1  0.93690040  0.64005031  0.03766229  1
+  As3+  As  1  0.47067851  0.68139426  0.15234304  1
+  As3+  As  1  0.98139784  0.45234122  0.35802376  1
+  As3+  As  1  0.52932149  0.31860574  0.84765696  1
+  As3+  As  1  0.01860216  0.54765878  0.64197624  1
+  S2-  S  1  0.85180543  0.19828312  0.83504209  1
+  S2-  S  1  0.36243805  0.19715609  0.67246370  1
+  S2-  S  1  0.13821281  0.58219723  0.85439702  1
+  S2-  S  1  0.86178719  0.41780277  0.14560298  1
+  S2-  S  1  0.84887709  0.22819775  0.44292283  1
+  S2-  S  1  0.63756195  0.80284391  0.32753630  1
+  S2-  S  1  0.15112291  0.77180225  0.55707717  1
+  S2-  S  1  0.35990004  0.22619241  0.02742768  1
+  S2-  S  1  0.14819457  0.80171688  0.16495791  1
+  S2-  S  1  0.34631670  0.42082282  0.36199758  1
+  S2-  S  1  0.65368330  0.57917718  0.63800242  1
+  S2-  S  1  0.64009996  0.77380759  0.97257232  1

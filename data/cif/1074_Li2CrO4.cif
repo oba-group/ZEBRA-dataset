@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Li2CrO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.72899408
+_cell_length_b   5.21041414
+_cell_length_c   5.08953334
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2CrO4
+_chemical_formula_sum   'Li4 Cr2 O8'
+_cell_volume   178.44334415
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  Cr6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.75184609  0.32028353  0.99461129  1
+  Li+  Li  1  0.74815391  0.67971647  0.49461129  1
+  Li+  Li  1  0.25184609  0.67971647  0.49461129  1
+  Li+  Li  1  0.24815391  0.32028353  0.99461129  1
+  Cr6+  Cr  1  0.00000000  0.81345577  0.00119489  1
+  Cr6+  Cr  1  0.50000000  0.18654423  0.50119489  1
+  O2-  O  1  0.00000000  0.12478647  0.93695243  1
+  O2-  O  1  0.00000000  0.76497514  0.32234681  1
+  O2-  O  1  0.80023095  0.67669675  0.87509365  1
+  O2-  O  1  0.69976905  0.32330325  0.37509365  1
+  O2-  O  1  0.50000000  0.23502486  0.82234681  1
+  O2-  O  1  0.50000000  0.87521353  0.43695243  1
+  O2-  O  1  0.30023095  0.32330325  0.37509365  1
+  O2-  O  1  0.19976905  0.67669675  0.87509365  1

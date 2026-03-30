@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_Ba3(GaS3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.46796461
+_cell_length_b   8.46796461
+_cell_length_c   8.98333079
+_cell_angle_alpha   90.88504388
+_cell_angle_beta   90.88504388
+_cell_angle_gamma   115.63669147
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3(GaS3)2
+_chemical_formula_sum   'Ba6 Ga4 S12'
+_cell_volume   580.50408324
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Ga3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.96258123  0.03741877  0.25000000  1
+  Ba2+  Ba  1  0.03741877  0.96258123  0.75000000  1
+  Ba2+  Ba  1  0.54379874  0.26658913  0.49130424  1
+  Ba2+  Ba  1  0.73341087  0.45620126  0.00869576  1
+  Ba2+  Ba  1  0.45620126  0.73341087  0.50869576  1
+  Ba2+  Ba  1  0.26658913  0.54379874  0.99130424  1
+  Ga3+  Ga  1  0.65539587  0.97995093  0.92927221  1
+  Ga3+  Ga  1  0.02004907  0.34460413  0.57072779  1
+  Ga3+  Ga  1  0.34460413  0.02004907  0.07072779  1
+  Ga3+  Ga  1  0.97995093  0.65539587  0.42927221  1
+  S2-  S  1  0.91607857  0.53297661  0.66848863  1
+  S2-  S  1  0.46702339  0.08392143  0.83151137  1
+  S2-  S  1  0.08392143  0.46702339  0.33151137  1
+  S2-  S  1  0.53297661  0.91607857  0.16848863  1
+  S2-  S  1  0.36751956  0.27346281  0.16972780  1
+  S2-  S  1  0.72653719  0.63248044  0.33027220  1
+  S2-  S  1  0.63248044  0.72653719  0.83027220  1
+  S2-  S  1  0.27346281  0.36751956  0.66972780  1
+  S2-  S  1  0.92204139  0.20481555  0.95452670  1
+  S2-  S  1  0.79518445  0.07795861  0.54547330  1
+  S2-  S  1  0.20481555  0.92204139  0.45452670  1
+  S2-  S  1  0.07795861  0.79518445  0.04547330  1

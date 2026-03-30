@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Rb2CO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.84586346
+_cell_length_b   9.96805568
+_cell_length_c   7.47321313
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   97.23684569
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2CO3
+_chemical_formula_sum   'Rb8 C4 O12'
+_cell_volume   432.00920709
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  C4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.25963724  0.27639751  0.02367544  1
+  Rb+  Rb  1  0.74036276  0.77639751  0.47632456  1
+  Rb+  Rb  1  0.74036276  0.72360249  0.97632456  1
+  Rb+  Rb  1  0.25963724  0.22360249  0.52367544  1
+  Rb+  Rb  1  0.24028585  0.91807496  0.18130929  1
+  Rb+  Rb  1  0.75971415  0.41807496  0.31869071  1
+  Rb+  Rb  1  0.75971415  0.08192504  0.81869071  1
+  Rb+  Rb  1  0.24028585  0.58192504  0.68130929  1
+  C4+  C  1  0.25123268  0.58353972  0.26318073  1
+  C4+  C  1  0.25123268  0.91646028  0.76318073  1
+  C4+  C  1  0.74876732  0.41646028  0.73681927  1
+  C4+  C  1  0.74876732  0.08353972  0.23681927  1
+  O2-  O  1  0.06805907  0.84578632  0.78144808  1
+  O2-  O  1  0.93194093  0.34578632  0.71855192  1
+  O2-  O  1  0.93194093  0.15421368  0.21855192  1
+  O2-  O  1  0.06805907  0.65421368  0.28144808  1
+  O2-  O  1  0.42408756  0.86282827  0.69611464  1
+  O2-  O  1  0.42408756  0.63717173  0.19611464  1
+  O2-  O  1  0.57591244  0.13717173  0.30388536  1
+  O2-  O  1  0.57591244  0.36282827  0.80388536  1
+  O2-  O  1  0.26097799  0.45877686  0.31609285  1
+  O2-  O  1  0.73902201  0.95877686  0.18390715  1
+  O2-  O  1  0.73902201  0.54122314  0.68390715  1
+  O2-  O  1  0.26097799  0.04122314  0.81609285  1

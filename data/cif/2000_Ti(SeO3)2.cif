@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Ti(SeO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.77775679
+_cell_length_b   8.41040335
+_cell_length_c   6.83211745
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   110.47751786
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ti(SeO3)2
+_chemical_formula_sum   'Ti2 Se4 O12'
+_cell_volume   257.18609709
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ti4+  4.0
+  Se4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti4+  Ti  1  0.50000000  0.50000000  0.50000000  1
+  Ti4+  Ti  1  0.50000000  0.00000000  0.00000000  1
+  Se4+  Se  1  0.87649716  0.65059920  0.18494799  1
+  Se4+  Se  1  0.12350284  0.15059920  0.31505201  1
+  Se4+  Se  1  0.12350284  0.34940080  0.81505201  1
+  Se4+  Se  1  0.87649716  0.84940080  0.68494799  1
+  O2-  O  1  0.82694629  0.16048644  0.08172010  1
+  O2-  O  1  0.17305371  0.66048644  0.41827990  1
+  O2-  O  1  0.17305371  0.83951356  0.91827990  1
+  O2-  O  1  0.82694629  0.33951356  0.58172010  1
+  O2-  O  1  0.39712049  0.05981337  0.24751833  1
+  O2-  O  1  0.60287951  0.55981337  0.25248167  1
+  O2-  O  1  0.77440621  0.65213579  0.68757638  1
+  O2-  O  1  0.22559379  0.15213579  0.81242362  1
+  O2-  O  1  0.22559379  0.34786421  0.31242362  1
+  O2-  O  1  0.77440621  0.84786421  0.18757638  1
+  O2-  O  1  0.39712049  0.44018663  0.74751833  1
+  O2-  O  1  0.60287951  0.94018663  0.75248167  1

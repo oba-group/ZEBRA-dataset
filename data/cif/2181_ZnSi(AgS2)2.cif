@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_ZnSi(AgS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.32553608
+_cell_length_b   6.48416642
+_cell_length_c   10.01704784
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   128.81277887
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnSi(AgS2)2
+_chemical_formula_sum   'Zn2 Si2 Ag4 S8'
+_cell_volume   320.13943455
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Zn2+  2.0
+  Si4+  4.0
+  Ag+  1.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn2+  Zn  1  0.59878817  0.68547354  0.32104077  1
+  Zn2+  Zn  1  0.59878817  0.31452646  0.82104077  1
+  Si4+  Si  1  0.35496056  0.81710998  0.57453472  1
+  Si4+  Si  1  0.35496056  0.18289002  0.07453472  1
+  Ag+  Ag  1  0.09527896  0.67595933  0.82798378  1
+  Ag+  Ag  1  0.09527896  0.32404067  0.32798378  1
+  Ag+  Ag  1  0.85624664  0.84689722  0.07653171  1
+  Ag+  Ag  1  0.85624664  0.15310278  0.57653171  1
+  S2-  S  1  0.47128457  0.86955215  0.08633293  1
+  S2-  S  1  0.47128457  0.13044785  0.58633293  1
+  S2-  S  1  0.26265238  0.68429398  0.34870870  1
+  S2-  S  1  0.26265238  0.31570602  0.84870870  1
+  S2-  S  1  0.00547246  0.80121632  0.56203981  1
+  S2-  S  1  0.00547246  0.19878368  0.06203981  1
+  S2-  S  1  0.67865826  0.65763970  0.80087558  1
+  S2-  S  1  0.67865826  0.34236030  0.30087558  1

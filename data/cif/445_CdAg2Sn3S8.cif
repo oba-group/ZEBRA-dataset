@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_CdAg2Sn3S8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.62218333
+_cell_length_b   7.62218333
+_cell_length_c   7.62218365
+_cell_angle_alpha   59.57074476
+_cell_angle_beta   59.57074476
+_cell_angle_gamma   59.57073779
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CdAg2Sn3S8
+_chemical_formula_sum   'Cd1 Ag2 Sn3 S8'
+_cell_volume   310.07333141
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cd2+  2.0
+  Ag+  1.0
+  Sn4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd2+  Cd  1  0.50000000  0.50000000  0.50000000  1
+  Ag+  Ag  1  0.88295309  0.88295309  0.88295309  1
+  Ag+  Ag  1  0.11704691  0.11704691  0.11704691  1
+  Sn4+  Sn  1  0.50000000  0.00000000  0.50000000  1
+  Sn4+  Sn  1  0.50000000  0.50000000  0.00000000  1
+  Sn4+  Sn  1  0.00000000  0.50000000  0.50000000  1
+  S2-  S  1  0.74548682  0.74548682  0.74548682  1
+  S2-  S  1  0.74570813  0.27919685  0.74570813  1
+  S2-  S  1  0.74570813  0.74570813  0.27919685  1
+  S2-  S  1  0.27919685  0.74570813  0.74570813  1
+  S2-  S  1  0.25451318  0.25451318  0.25451318  1
+  S2-  S  1  0.25429187  0.72080315  0.25429187  1
+  S2-  S  1  0.25429187  0.25429187  0.72080315  1
+  S2-  S  1  0.72080315  0.25429187  0.25429187  1

@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_Cd4MoW3O16
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.73569553
+_cell_length_b   7.73569553
+_cell_length_c   5.09767750
+_cell_angle_alpha   91.01954416
+_cell_angle_beta   91.01954416
+_cell_angle_gamma   99.12368486
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cd4MoW3O16
+_chemical_formula_sum   'Cd4 Mo1 W3 O16'
+_cell_volume   301.07730479
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cd2+  2.0
+  Mo6+  6.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd2+  Cd  1  0.90277348  0.59315792  0.50085806  1
+  Cd2+  Cd  1  0.40684208  0.09722652  0.49914194  1
+  Cd2+  Cd  1  0.09322754  0.40560164  0.99863141  1
+  Cd2+  Cd  1  0.59439836  0.90677246  0.00136859  1
+  Mo6+  Mo  1  0.41143175  0.58856825  0.50000000  1
+  W6+  W  1  0.58592961  0.41407039  0.00000000  1
+  W6+  W  1  0.08642949  0.91357051  0.00000000  1
+  W6+  W  1  0.91487873  0.08512127  0.50000000  1
+  O2-  O  1  0.80619734  0.43704896  0.13354816  1
+  O2-  O  1  0.30619415  0.93715704  0.13348171  1
+  O2-  O  1  0.06284296  0.69380585  0.86651829  1
+  O2-  O  1  0.56295104  0.19380266  0.86645184  1
+  O2-  O  1  0.19244264  0.56212799  0.36712617  1
+  O2-  O  1  0.69479054  0.06129459  0.36834857  1
+  O2-  O  1  0.93870541  0.30520946  0.63165143  1
+  O2-  O  1  0.43787201  0.80755736  0.63287383  1
+  O2-  O  1  0.05255697  0.14865657  0.19395428  1
+  O2-  O  1  0.55252703  0.64919958  0.19554387  1
+  O2-  O  1  0.35080042  0.44747297  0.80445613  1
+  O2-  O  1  0.85134343  0.94744303  0.80604572  1
+  O2-  O  1  0.94867300  0.85016946  0.30577583  1
+  O2-  O  1  0.44696754  0.35060909  0.30225774  1
+  O2-  O  1  0.64939091  0.55303246  0.69774226  1
+  O2-  O  1  0.14983054  0.05132700  0.69422417  1

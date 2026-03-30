@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_Sr2InSbO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.73931207
+_cell_length_b   5.79634302
+_cell_length_c   9.96259052
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   125.28158443
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2InSbO6
+_chemical_formula_sum   'Sr4 In2 Sb2 O12'
+_cell_volume   270.55052434
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  In3+  3.0
+  Sb5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.74099890  0.03814068  0.74986972  1
+  Sr2+  Sr  1  0.25900110  0.53814068  0.75013028  1
+  Sr2+  Sr  1  0.25900110  0.96185932  0.25013028  1
+  Sr2+  Sr  1  0.74099890  0.46185932  0.24986972  1
+  In3+  In  1  0.50000000  0.50000000  0.50000000  1
+  In3+  In  1  0.50000000  0.00000000  0.00000000  1
+  Sb5+  Sb  1  0.00000000  0.00000000  0.50000000  1
+  Sb5+  Sb  1  0.00000000  0.50000000  0.00000000  1
+  O2-  O  1  0.75791284  0.72237586  0.45604550  1
+  O2-  O  1  0.31852303  0.70074235  0.04077124  1
+  O2-  O  1  0.84136415  0.47732399  0.76143121  1
+  O2-  O  1  0.24208716  0.27762414  0.54395450  1
+  O2-  O  1  0.68147697  0.29925765  0.95922876  1
+  O2-  O  1  0.15863585  0.97732399  0.73856879  1
+  O2-  O  1  0.15863585  0.52267601  0.23856879  1
+  O2-  O  1  0.84136415  0.02267601  0.26143121  1
+  O2-  O  1  0.75791284  0.77762414  0.95604550  1
+  O2-  O  1  0.31852303  0.79925765  0.54077124  1
+  O2-  O  1  0.24208716  0.22237586  0.04395450  1
+  O2-  O  1  0.68147697  0.20074235  0.45922876  1

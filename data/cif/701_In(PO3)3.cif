@@ -1,0 +1,58 @@
+# generated using pymatgen
+data_In(PO3)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.60994291
+_cell_length_b   7.60994291
+_cell_length_c   9.75451261
+_cell_angle_alpha   123.23964993
+_cell_angle_beta   123.23964993
+_cell_angle_gamma   51.81126688
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   In(PO3)3
+_chemical_formula_sum   'In2 P6 O18'
+_cell_volume   352.03636712
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  In3+  3.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In3+  In  1  0.51259295  0.98344485  0.50061822  1
+  In3+  In  1  0.98344485  0.51259295  0.00061822  1
+  P5+  P  1  0.18654884  0.01909300  0.67220443  1
+  P5+  P  1  0.99704528  0.78919749  0.82991213  1
+  P5+  P  1  0.42120540  0.56372005  0.73099532  1
+  P5+  P  1  0.01909300  0.18654884  0.17220443  1
+  P5+  P  1  0.78919749  0.99704528  0.32991213  1
+  P5+  P  1  0.56372005  0.42120540  0.23099532  1
+  O2-  O  1  0.23806543  0.59763661  0.78728690  1
+  O2-  O  1  0.49189085  0.32667018  0.59869790  1
+  O2-  O  1  0.26890987  0.74761608  0.62771375  1
+  O2-  O  1  0.74761608  0.26890987  0.12771375  1
+  O2-  O  1  0.15630301  0.13177698  0.33862041  1
+  O2-  O  1  0.62209669  0.60751125  0.39232574  1
+  O2-  O  1  0.66436182  0.90349187  0.32947043  1
+  O2-  O  1  0.93412891  0.83724181  0.21079051  1
+  O2-  O  1  0.13177698  0.15630301  0.83862041  1
+  O2-  O  1  0.04033768  0.36166324  0.16226521  1
+  O2-  O  1  0.36166324  0.04033768  0.66226521  1
+  O2-  O  1  0.08967105  0.94518082  0.02039905  1
+  O2-  O  1  0.32667018  0.49189085  0.09869790  1
+  O2-  O  1  0.83724181  0.93412891  0.71079051  1
+  O2-  O  1  0.90349187  0.66436182  0.82947043  1
+  O2-  O  1  0.60751125  0.62209669  0.89232574  1
+  O2-  O  1  0.59763661  0.23806543  0.28728690  1
+  O2-  O  1  0.94518082  0.08967105  0.52039905  1

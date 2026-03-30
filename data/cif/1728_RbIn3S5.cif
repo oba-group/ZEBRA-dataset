@@ -1,0 +1,59 @@
+# generated using pymatgen
+data_RbIn3S5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.35072738
+_cell_length_b   3.79787157
+_cell_length_c   15.40722812
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   112.37153934
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbIn3S5
+_chemical_formula_sum   'Rb3 In9 S15'
+_cell_volume   668.30500959
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  In3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.50000000  0.00000000  0.00000000  1
+  Rb+  Rb  1  0.13838564  0.50000000  0.42660265  1
+  Rb+  Rb  1  0.86161436  0.50000000  0.57339735  1
+  In3+  In  1  0.17520189  0.50000000  0.16601657  1
+  In3+  In  1  0.82479811  0.50000000  0.83398343  1
+  In3+  In  1  0.50000000  0.50000000  0.50000000  1
+  In3+  In  1  0.48074353  0.00000000  0.28580407  1
+  In3+  In  1  0.51925647  0.00000000  0.71419593  1
+  In3+  In  1  0.77882254  0.50000000  0.27232798  1
+  In3+  In  1  0.22117746  0.50000000  0.72767202  1
+  In3+  In  1  0.88287664  0.00000000  0.06887728  1
+  In3+  In  1  0.11712336  0.00000000  0.93112272  1
+  S2-  S  1  0.27232993  0.00000000  0.10343491  1
+  S2-  S  1  0.72767007  0.00000000  0.89656509  1
+  S2-  S  1  0.55824704  0.50000000  0.20931317  1
+  S2-  S  1  0.44175296  0.50000000  0.79068683  1
+  S2-  S  1  0.06633830  0.00000000  0.21886716  1
+  S2-  S  1  0.93366170  0.00000000  0.78113284  1
+  S2-  S  1  0.61986402  0.00000000  0.45833959  1
+  S2-  S  1  0.38013598  0.00000000  0.54166041  1
+  S2-  S  1  0.76518533  0.50000000  0.10496491  1
+  S2-  S  1  0.23481467  0.50000000  0.89503509  1
+  S2-  S  1  0.87885700  0.00000000  0.37411299  1
+  S2-  S  1  0.12114300  0.00000000  0.62588701  1
+  S2-  S  1  0.35701165  0.50000000  0.32185105  1
+  S2-  S  1  0.64298835  0.50000000  0.67814895  1
+  S2-  S  1  0.00000000  0.50000000  0.00000000  1

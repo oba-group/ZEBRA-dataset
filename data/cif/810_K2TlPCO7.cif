@@ -1,0 +1,58 @@
+# generated using pymatgen
+data_K2TlPCO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.54625558
+_cell_length_b   7.14778670
+_cell_length_c   9.96803609
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   89.59407664
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2TlPCO7
+_chemical_formula_sum   'K4 Tl2 P2 C2 O14'
+_cell_volume   395.15744132
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Tl3+  3.0
+  P5+  5.0
+  C4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.75048477  0.02198475  0.77912373  1
+  K+  K  1  0.75048477  0.47801525  0.77912373  1
+  K+  K  1  0.24951523  0.52198475  0.22087627  1
+  K+  K  1  0.24951523  0.97801525  0.22087627  1
+  Tl3+  Tl  1  0.21561756  0.75000000  0.62248833  1
+  Tl3+  Tl  1  0.78438244  0.25000000  0.37751167  1
+  P5+  P  1  0.27934319  0.25000000  0.57117139  1
+  P5+  P  1  0.72065681  0.75000000  0.42882861  1
+  C4+  C  1  0.26233607  0.75000000  0.89406060  1
+  C4+  C  1  0.73766393  0.25000000  0.10593940  1
+  O2-  O  1  0.69854628  0.25000000  0.98213748  1
+  O2-  O  1  0.04790917  0.75000000  0.84091109  1
+  O2-  O  1  0.44454469  0.75000000  0.80618233  1
+  O2-  O  1  0.19702828  0.07473020  0.64978884  1
+  O2-  O  1  0.19702828  0.42526980  0.64978884  1
+  O2-  O  1  0.82255365  0.75000000  0.57453879  1
+  O2-  O  1  0.56385513  0.25000000  0.56099519  1
+  O2-  O  1  0.43614487  0.75000000  0.43900481  1
+  O2-  O  1  0.17744635  0.25000000  0.42546121  1
+  O2-  O  1  0.80297172  0.57473020  0.35021116  1
+  O2-  O  1  0.80297172  0.92526980  0.35021116  1
+  O2-  O  1  0.55545531  0.25000000  0.19381767  1
+  O2-  O  1  0.95209083  0.25000000  0.15908891  1
+  O2-  O  1  0.30145372  0.75000000  0.01786252  1

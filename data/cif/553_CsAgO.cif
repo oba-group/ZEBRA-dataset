@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_CsAgO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.77983994
+_cell_length_b   7.77983994
+_cell_length_c   7.77983994
+_cell_angle_alpha   98.94372295
+_cell_angle_beta   98.94372295
+_cell_angle_gamma   133.55665292
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsAgO
+_chemical_formula_sum   'Cs4 Ag4 O4'
+_cell_volume   313.59945470
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Ag+  1.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.19328275  0.50000000  0.69328275  1
+  Cs+  Cs  1  0.50000000  0.19328275  0.69328275  1
+  Cs+  Cs  1  0.80671725  0.50000000  0.30671725  1
+  Cs+  Cs  1  0.50000000  0.80671725  0.30671725  1
+  Ag+  Ag  1  0.85931151  0.14068849  0.00000000  1
+  Ag+  Ag  1  0.14068849  0.85931151  0.00000000  1
+  Ag+  Ag  1  0.14068849  0.14068849  0.28137699  1
+  Ag+  Ag  1  0.85931151  0.85931151  0.71862301  1
+  O2-  O  1  0.28410813  0.00000000  0.28410813  1
+  O2-  O  1  0.00000000  0.28410813  0.28410813  1
+  O2-  O  1  0.00000000  0.71589187  0.71589187  1
+  O2-  O  1  0.71589187  0.00000000  0.71589187  1

@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_K2Se3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.47225391
+_cell_length_b   6.47225391
+_cell_length_c   7.48361649
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   109.18281206
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2Se3
+_chemical_formula_sum   'K4 Se6'
+_cell_volume   296.08272909
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Se0.67-  -0.6666666666666666
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.09415272  0.90584728  0.36963947  1
+  K+  K  1  0.90584728  0.09415272  0.86963947  1
+  K+  K  1  0.58566960  0.41433040  0.65166128  1
+  K+  K  1  0.41433040  0.58566960  0.15166128  1
+  Se0.67-  Se  1  0.78712350  0.21287650  0.31102505  1
+  Se0.67-  Se  1  0.21287650  0.78712350  0.81102505  1
+  Se0.67-  Se  1  0.08698861  0.41547283  0.50273660  1
+  Se0.67-  Se  1  0.91301139  0.58452717  0.00273660  1
+  Se0.67-  Se  1  0.58452717  0.91301139  0.50273660  1
+  Se0.67-  Se  1  0.41547283  0.08698861  0.00273660  1

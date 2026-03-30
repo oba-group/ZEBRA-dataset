@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_CsTaGeS5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.98480545
+_cell_length_b   7.24458027
+_cell_length_c   9.33278040
+_cell_angle_alpha   68.32416912
+_cell_angle_beta   76.85622718
+_cell_angle_gamma   74.21483819
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsTaGeS5
+_chemical_formula_sum   'Cs2 Ta2 Ge2 S10'
+_cell_volume   418.03780832
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Ta5+  5.0
+  Ge4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.60754391  0.35810747  0.31017650  1
+  Cs+  Cs  1  0.39245609  0.64189253  0.68982350  1
+  Ta5+  Ta  1  0.24813562  0.00209381  0.00285956  1
+  Ta5+  Ta  1  0.75186438  0.99790619  0.99714044  1
+  Ge4+  Ge  1  0.97623954  0.70421217  0.37268416  1
+  Ge4+  Ge  1  0.02376046  0.29578783  0.62731584  1
+  S2-  S  1  0.06971047  0.74991140  0.01778145  1
+  S2-  S  1  0.43037259  0.22519137  0.03426481  1
+  S2-  S  1  0.68242783  0.86252207  0.29039345  1
+  S2-  S  1  0.20746381  0.89105982  0.29138848  1
+  S2-  S  1  0.08332666  0.38502351  0.36194708  1
+  S2-  S  1  0.91667334  0.61497649  0.63805292  1
+  S2-  S  1  0.79253619  0.10894018  0.70861152  1
+  S2-  S  1  0.31757217  0.13747793  0.70960655  1
+  S2-  S  1  0.56962741  0.77480863  0.96573519  1
+  S2-  S  1  0.93028953  0.25008860  0.98221855  1

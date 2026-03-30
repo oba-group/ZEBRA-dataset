@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_Zn3GaB6PO12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.58543959
+_cell_length_b   6.58543959
+_cell_length_c   6.58543892
+_cell_angle_alpha   109.53728054
+_cell_angle_beta   109.53728054
+_cell_angle_gamma   109.53727781
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zn3GaB6PO12
+_chemical_formula_sum   'Zn3 Ga1 B6 P1 O12'
+_cell_volume   219.31363209
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Zn2+  2.0
+  Ga3+  3.0
+  B3+  3.0
+  P3-  -3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn2+  Zn  1  0.99958741  0.33815202  0.99958741  1
+  Zn2+  Zn  1  0.99958741  0.99958741  0.33815202  1
+  Zn2+  Zn  1  0.33815202  0.99958741  0.99958741  1
+  Ga3+  Ga  1  0.66068817  0.66068817  0.66068817  1
+  B3+  B  1  0.74974333  0.50130178  0.24782342  1
+  B3+  B  1  0.50130178  0.74974333  0.24782342  1
+  B3+  B  1  0.74974333  0.24782342  0.50130178  1
+  B3+  B  1  0.24782342  0.74974333  0.50130178  1
+  B3+  B  1  0.50130178  0.24782342  0.74974333  1
+  B3+  B  1  0.24782342  0.50130178  0.74974333  1
+  P3-  P  1  0.00041846  0.00041846  0.00041846  1
+  O2-  O  1  0.56448911  0.28215440  0.99944523  1
+  O2-  O  1  0.70841286  0.43383106  0.43383106  1
+  O2-  O  1  0.72236208  0.72236208  0.29085084  1
+  O2-  O  1  0.99944523  0.56448911  0.28215440  1
+  O2-  O  1  0.56448911  0.99944523  0.28215440  1
+  O2-  O  1  0.43383106  0.70841286  0.43383106  1
+  O2-  O  1  0.29085084  0.72236208  0.72236208  1
+  O2-  O  1  0.99944523  0.28215440  0.56448911  1
+  O2-  O  1  0.28215440  0.99944523  0.56448911  1
+  O2-  O  1  0.43383106  0.43383106  0.70841286  1
+  O2-  O  1  0.72236208  0.29085084  0.72236208  1
+  O2-  O  1  0.28215440  0.56448911  0.99944523  1

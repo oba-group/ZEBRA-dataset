@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_KLa(MoO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.61008054
+_cell_length_b   7.61008054
+_cell_length_c   7.83472780
+_cell_angle_alpha   118.12007529
+_cell_angle_beta   118.12007529
+_cell_angle_gamma   88.62474509
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KLa(MoO4)2
+_chemical_formula_sum   'K2 La2 Mo4 O16'
+_cell_volume   341.29817841
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  La3+  3.0
+  Mo6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.80230540  0.19769460  0.75000000  1
+  K+  K  1  0.19769460  0.80230540  0.25000000  1
+  La3+  La  1  0.22792301  0.77207699  0.75000000  1
+  La3+  La  1  0.77207699  0.22792301  0.25000000  1
+  Mo6+  Mo  1  0.31076694  0.30705886  0.76110233  1
+  Mo6+  Mo  1  0.68923306  0.69294114  0.23889767  1
+  Mo6+  Mo  1  0.69294114  0.68923306  0.73889767  1
+  Mo6+  Mo  1  0.30705886  0.31076694  0.26110233  1
+  O2-  O  1  0.38909546  0.23501630  0.56209560  1
+  O2-  O  1  0.61090454  0.76498370  0.43790440  1
+  O2-  O  1  0.76498370  0.61090454  0.93790440  1
+  O2-  O  1  0.23501630  0.38909546  0.06209560  1
+  O2-  O  1  0.60950639  0.92080772  0.86784187  1
+  O2-  O  1  0.39049361  0.07919228  0.13215813  1
+  O2-  O  1  0.07919228  0.39049361  0.63215813  1
+  O2-  O  1  0.92080772  0.60950639  0.36784187  1
+  O2-  O  1  0.41852205  0.63029045  0.97632432  1
+  O2-  O  1  0.58147795  0.36970955  0.02367568  1
+  O2-  O  1  0.36970955  0.58147795  0.52367568  1
+  O2-  O  1  0.63029045  0.41852205  0.47632432  1
+  O2-  O  1  0.20402892  0.05859117  0.69075017  1
+  O2-  O  1  0.79597108  0.94140883  0.30924983  1
+  O2-  O  1  0.94140883  0.79597108  0.80924983  1
+  O2-  O  1  0.05859117  0.20402892  0.19075017  1

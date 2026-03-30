@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Rb3AlO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.74256655
+_cell_length_b   6.74256655
+_cell_length_c   6.74418838
+_cell_angle_alpha   97.53865586
+_cell_angle_beta   97.53865586
+_cell_angle_gamma   115.10547715
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb3AlO3
+_chemical_formula_sum   'Rb6 Al2 O6'
+_cell_volume   269.21153688
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  Al3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.62967258  0.62967258  0.34764326  1
+  Rb+  Rb  1  0.37032742  0.37032742  0.65235674  1
+  Rb+  Rb  1  0.80219978  0.19780022  0.50000000  1
+  Rb+  Rb  1  0.19780022  0.80219978  0.50000000  1
+  Rb+  Rb  1  0.73355962  0.26644038  0.00000000  1
+  Rb+  Rb  1  0.26644038  0.73355962  0.00000000  1
+  Al3+  Al  1  0.15771483  0.15771483  0.14626991  1
+  Al3+  Al  1  0.84228517  0.84228517  0.85373009  1
+  O2-  O  1  0.14849276  0.40377897  0.26253041  1
+  O2-  O  1  0.59622103  0.85150724  0.73746959  1
+  O2-  O  1  0.85150724  0.59622103  0.73746959  1
+  O2-  O  1  0.40377897  0.14849276  0.26253041  1
+  O2-  O  1  0.09877189  0.09877189  0.86463187  1
+  O2-  O  1  0.90122811  0.90122811  0.13536813  1

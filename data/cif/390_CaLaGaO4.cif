@@ -1,0 +1,61 @@
+# generated using pymatgen
+data_CaLaGaO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   11.74541924
+_cell_length_b   6.81693181
+_cell_length_c   5.31977456
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaLaGaO4
+_chemical_formula_sum   'Ca4 La4 Ga4 O16'
+_cell_volume   425.94223078
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  La3+  3.0
+  Ga3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.00000000  0.00000000  0.00000000  1
+  Ca2+  Ca  1  0.50000000  0.00000000  0.50000000  1
+  Ca2+  Ca  1  0.00000000  0.50000000  0.00000000  1
+  Ca2+  Ca  1  0.50000000  0.50000000  0.50000000  1
+  La3+  La  1  0.22062372  0.75000000  0.51125820  1
+  La3+  La  1  0.72062372  0.75000000  0.98874180  1
+  La3+  La  1  0.27937628  0.25000000  0.01125820  1
+  La3+  La  1  0.77937628  0.25000000  0.48874180  1
+  Ga3+  Ga  1  0.91051205  0.75000000  0.43242765  1
+  Ga3+  Ga  1  0.08948795  0.25000000  0.56757235  1
+  Ga3+  Ga  1  0.58948795  0.25000000  0.93242765  1
+  Ga3+  Ga  1  0.41051205  0.75000000  0.06757235  1
+  O2-  O  1  0.83828556  0.96189929  0.26886624  1
+  O2-  O  1  0.83828556  0.53810071  0.26886624  1
+  O2-  O  1  0.94703535  0.25000000  0.72696658  1
+  O2-  O  1  0.40898302  0.75000000  0.72587743  1
+  O2-  O  1  0.33828556  0.53810071  0.23113376  1
+  O2-  O  1  0.55296465  0.75000000  0.22696658  1
+  O2-  O  1  0.66171444  0.03810071  0.76886624  1
+  O2-  O  1  0.59101698  0.25000000  0.27412257  1
+  O2-  O  1  0.33828556  0.96189929  0.23113376  1
+  O2-  O  1  0.90898302  0.75000000  0.77412257  1
+  O2-  O  1  0.09101698  0.25000000  0.22587743  1
+  O2-  O  1  0.16171444  0.03810071  0.73113376  1
+  O2-  O  1  0.66171444  0.46189929  0.76886624  1
+  O2-  O  1  0.16171444  0.46189929  0.73113376  1
+  O2-  O  1  0.05296465  0.75000000  0.27303342  1
+  O2-  O  1  0.44703535  0.25000000  0.77303342  1

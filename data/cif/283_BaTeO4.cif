@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_BaTeO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.96791363
+_cell_length_b   13.64554716
+_cell_length_c   5.08131015
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaTeO4
+_chemical_formula_sum   'Ba4 Te4 O16'
+_cell_volume   413.79876283
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Te6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.00000000  0.16414977  0.25000000  1
+  Ba2+  Ba  1  0.00000000  0.83585023  0.75000000  1
+  Ba2+  Ba  1  0.50000000  0.66414977  0.25000000  1
+  Ba2+  Ba  1  0.50000000  0.33585023  0.75000000  1
+  Te6+  Te  1  0.00000000  0.43260974  0.25000000  1
+  Te6+  Te  1  0.00000000  0.56739026  0.75000000  1
+  Te6+  Te  1  0.50000000  0.06739026  0.75000000  1
+  Te6+  Te  1  0.50000000  0.93260974  0.25000000  1
+  O2-  O  1  0.20946355  0.33838421  0.35378759  1
+  O2-  O  1  0.20946355  0.66161579  0.85378759  1
+  O2-  O  1  0.17658060  0.45933947  0.92654892  1
+  O2-  O  1  0.17658060  0.54066053  0.42654892  1
+  O2-  O  1  0.32341940  0.04066053  0.42654892  1
+  O2-  O  1  0.32341940  0.95933947  0.92654892  1
+  O2-  O  1  0.29053645  0.16161579  0.85378759  1
+  O2-  O  1  0.29053645  0.83838421  0.35378759  1
+  O2-  O  1  0.70946355  0.16161579  0.64621241  1
+  O2-  O  1  0.70946355  0.83838421  0.14621241  1
+  O2-  O  1  0.67658060  0.04066053  0.07345108  1
+  O2-  O  1  0.67658060  0.95933947  0.57345108  1
+  O2-  O  1  0.82341940  0.45933947  0.57345108  1
+  O2-  O  1  0.82341940  0.54066053  0.07345108  1
+  O2-  O  1  0.79053645  0.33838421  0.14621241  1
+  O2-  O  1  0.79053645  0.66161579  0.64621241  1

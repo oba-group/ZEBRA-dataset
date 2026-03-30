@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CdGeO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.81950629
+_cell_length_b   5.81950629
+_cell_length_c   5.81950626
+_cell_angle_alpha   52.58274676
+_cell_angle_beta   52.58274681
+_cell_angle_gamma   52.58273851
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CdGeO3
+_chemical_formula_sum   'Cd2 Ge2 O6'
+_cell_volume   115.10128447
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cd2+  2.0
+  Ge4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd2+  Cd  1  0.63297133  0.63297133  0.63297133  1
+  Cd2+  Cd  1  0.36702867  0.36702867  0.36702867  1
+  Ge4+  Ge  1  0.84070719  0.84070719  0.84070719  1
+  Ge4+  Ge  1  0.15929281  0.15929281  0.15929281  1
+  O2-  O  1  0.03433401  0.43968021  0.80974295  1
+  O2-  O  1  0.80974295  0.03433401  0.43968021  1
+  O2-  O  1  0.43968021  0.80974295  0.03433401  1
+  O2-  O  1  0.96566599  0.56031979  0.19025705  1
+  O2-  O  1  0.56031979  0.19025705  0.96566599  1
+  O2-  O  1  0.19025705  0.96566599  0.56031979  1

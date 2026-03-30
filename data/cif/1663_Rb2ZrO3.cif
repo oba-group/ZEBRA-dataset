@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Rb2ZrO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.94908256
+_cell_length_b   10.79532216
+_cell_length_c   7.30115052
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2ZrO3
+_chemical_formula_sum   'Rb8 Zr4 O12'
+_cell_volume   468.89640738
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  Zr4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.23796076  0.91318813  0.61124761  1
+  Rb+  Rb  1  0.23796076  0.58681187  0.61124761  1
+  Rb+  Rb  1  0.26203924  0.41318813  0.11124761  1
+  Rb+  Rb  1  0.26203924  0.08681187  0.11124761  1
+  Rb+  Rb  1  0.73796076  0.91318813  0.88875239  1
+  Rb+  Rb  1  0.73796076  0.58681187  0.88875239  1
+  Rb+  Rb  1  0.76203924  0.41318813  0.38875239  1
+  Rb+  Rb  1  0.76203924  0.08681187  0.38875239  1
+  Zr4+  Zr  1  0.23028093  0.25000000  0.66247516  1
+  Zr4+  Zr  1  0.26971907  0.75000000  0.16247516  1
+  Zr4+  Zr  1  0.73028093  0.25000000  0.83752484  1
+  Zr4+  Zr  1  0.76971907  0.75000000  0.33752484  1
+  O2-  O  1  0.01118665  0.87508809  0.23583602  1
+  O2-  O  1  0.01118665  0.62491191  0.23583602  1
+  O2-  O  1  0.18403394  0.25000000  0.39944197  1
+  O2-  O  1  0.31596606  0.75000000  0.89944197  1
+  O2-  O  1  0.48881335  0.12491191  0.73583602  1
+  O2-  O  1  0.48881335  0.37508809  0.73583602  1
+  O2-  O  1  0.51118665  0.87508809  0.26416398  1
+  O2-  O  1  0.51118665  0.62491191  0.26416398  1
+  O2-  O  1  0.68403394  0.25000000  0.10055803  1
+  O2-  O  1  0.81596606  0.75000000  0.60055803  1
+  O2-  O  1  0.98881335  0.37508809  0.76416398  1
+  O2-  O  1  0.98881335  0.12491191  0.76416398  1

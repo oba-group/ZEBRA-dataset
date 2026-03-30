@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_Cs2Mo(SO)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.05708661
+_cell_length_b   7.05708661
+_cell_length_c   10.18707291
+_cell_angle_alpha   115.57064803
+_cell_angle_beta   115.57064803
+_cell_angle_gamma   64.95537056
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2Mo(SO)2
+_chemical_formula_sum   'Cs4 Mo2 S4 O4'
+_cell_volume   394.92167280
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Mo6+  6.0
+  S2-  -2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.65565243  0.75927868  0.83288217  1
+  Cs+  Cs  1  0.24072132  0.34434757  0.66711783  1
+  Cs+  Cs  1  0.34434757  0.24072132  0.16711783  1
+  Cs+  Cs  1  0.75927868  0.65565243  0.33288217  1
+  Mo6+  Mo  1  0.92425628  0.07574372  0.75000000  1
+  Mo6+  Mo  1  0.07574372  0.92425628  0.25000000  1
+  S2-  S  1  0.73559185  0.22926566  0.56367031  1
+  S2-  S  1  0.77073434  0.26440815  0.93632969  1
+  S2-  S  1  0.26440815  0.77073434  0.43632969  1
+  S2-  S  1  0.22926566  0.73559185  0.06367031  1
+  O2-  O  1  0.19868772  0.08665064  0.82239555  1
+  O2-  O  1  0.91334936  0.80131228  0.67760445  1
+  O2-  O  1  0.80131228  0.91334936  0.17760445  1
+  O2-  O  1  0.08665064  0.19868772  0.32239555  1

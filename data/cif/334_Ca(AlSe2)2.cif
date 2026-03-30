@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ca(AlSe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.09249478
+_cell_length_b   6.09249478
+_cell_length_c   10.50451342
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   118.84002524
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca(AlSe2)2
+_chemical_formula_sum   'Ca2 Al4 Se8'
+_cell_volume   341.55092692
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Al3+  3.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.50000000  0.50000000  0.75000000  1
+  Ca2+  Ca  1  0.50000000  0.50000000  0.25000000  1
+  Al3+  Al  1  0.23615424  0.76058432  0.50000000  1
+  Al3+  Al  1  0.23941568  0.76384576  0.00000000  1
+  Al3+  Al  1  0.76058432  0.23615424  0.00000000  1
+  Al3+  Al  1  0.76384576  0.23941568  0.50000000  1
+  Se2-  Se  1  0.00000000  0.50000000  0.67566706  1
+  Se2-  Se  1  0.19353476  0.34465420  0.00000000  1
+  Se2-  Se  1  0.34465420  0.19353476  0.50000000  1
+  Se2-  Se  1  0.65534580  0.80646524  0.50000000  1
+  Se2-  Se  1  0.50000000  0.00000000  0.82433294  1
+  Se2-  Se  1  0.50000000  0.00000000  0.17566706  1
+  Se2-  Se  1  0.80646524  0.65534580  0.00000000  1
+  Se2-  Se  1  0.00000000  0.50000000  0.32433294  1

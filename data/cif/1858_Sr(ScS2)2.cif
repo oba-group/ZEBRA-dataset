@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_Sr(ScS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   11.51612682
+_cell_length_b   3.74637823
+_cell_length_c   13.53242398
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr(ScS2)2
+_chemical_formula_sum   'Sr4 Sc8 S16'
+_cell_volume   583.83974460
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Sc3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.73884051  0.25000000  0.83288830  1
+  Sr2+  Sr  1  0.26115949  0.75000000  0.16711170  1
+  Sr2+  Sr  1  0.23884051  0.25000000  0.66711170  1
+  Sr2+  Sr  1  0.76115949  0.75000000  0.33288830  1
+  Sc3+  Sc  1  0.06048063  0.25000000  0.89114927  1
+  Sc3+  Sc  1  0.93951937  0.75000000  0.10885073  1
+  Sc3+  Sc  1  0.56048063  0.25000000  0.60885073  1
+  Sc3+  Sc  1  0.43951937  0.75000000  0.39114927  1
+  Sc3+  Sc  1  0.08040728  0.25000000  0.40170358  1
+  Sc3+  Sc  1  0.91959272  0.75000000  0.59829642  1
+  Sc3+  Sc  1  0.58040728  0.25000000  0.09829642  1
+  Sc3+  Sc  1  0.41959272  0.75000000  0.90170358  1
+  S2-  S  1  0.08654988  0.25000000  0.07586080  1
+  S2-  S  1  0.91345012  0.75000000  0.92413920  1
+  S2-  S  1  0.58654988  0.25000000  0.42413920  1
+  S2-  S  1  0.41345012  0.75000000  0.57586080  1
+  S2-  S  1  0.97287944  0.25000000  0.71607544  1
+  S2-  S  1  0.02712056  0.75000000  0.28392456  1
+  S2-  S  1  0.47287944  0.25000000  0.78392456  1
+  S2-  S  1  0.52712056  0.75000000  0.21607544  1
+  S2-  S  1  0.37619465  0.25000000  0.02651904  1
+  S2-  S  1  0.62380535  0.75000000  0.97348096  1
+  S2-  S  1  0.87619465  0.25000000  0.47348096  1
+  S2-  S  1  0.12380535  0.75000000  0.52651904  1
+  S2-  S  1  0.20413983  0.75000000  0.84036691  1
+  S2-  S  1  0.79586017  0.25000000  0.15963309  1
+  S2-  S  1  0.70413983  0.75000000  0.65963309  1
+  S2-  S  1  0.29586017  0.25000000  0.34036691  1

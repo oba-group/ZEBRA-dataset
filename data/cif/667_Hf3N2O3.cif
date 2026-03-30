@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Hf3N2O3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.65870034
+_cell_length_b   5.65870034
+_cell_length_c   10.58130963
+_cell_angle_alpha   90.20500806
+_cell_angle_beta   90.20500806
+_cell_angle_gamma   42.57420549
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hf3N2O3
+_chemical_formula_sum   'Hf6 N4 O6'
+_cell_volume   229.22711508
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Hf4+  4.0
+  N3-  -3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf4+  Hf  1  0.85530811  0.85530811  0.43541006  1
+  Hf4+  Hf  1  0.85209613  0.85209613  0.06288750  1
+  Hf4+  Hf  1  0.80730772  0.80730772  0.75179155  1
+  Hf4+  Hf  1  0.19219645  0.19219645  0.24452542  1
+  Hf4+  Hf  1  0.14214973  0.14214973  0.94080987  1
+  Hf4+  Hf  1  0.14059492  0.14059492  0.56288923  1
+  N3-  N  1  0.69940611  0.69940611  0.57306478  1
+  N3-  N  1  0.69423970  0.69423970  0.91851203  1
+  N3-  N  1  0.76117493  0.76117493  0.25583552  1
+  N3-  N  1  0.29993506  0.29993506  0.07324008  1
+  O2-  O  1  0.95325501  0.95325501  0.88340965  1
+  O2-  O  1  0.95613204  0.95613204  0.61747372  1
+  O2-  O  1  0.04832633  0.04832633  0.38716266  1
+  O2-  O  1  0.04385637  0.04385637  0.11589825  1
+  O2-  O  1  0.30793692  0.30793692  0.42998520  1
+  O2-  O  1  0.24608747  0.24608747  0.74710248  1

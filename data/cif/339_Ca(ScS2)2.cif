@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_Ca(ScS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   11.34840040
+_cell_length_b   3.68869156
+_cell_length_c   13.33097121
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca(ScS2)2
+_chemical_formula_sum   'Ca4 Sc8 S16'
+_cell_volume   558.04443675
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Sc3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.76088343  0.75000000  0.33211215  1
+  Ca2+  Ca  1  0.23911657  0.25000000  0.66788785  1
+  Ca2+  Ca  1  0.26088343  0.75000000  0.16788785  1
+  Ca2+  Ca  1  0.73911657  0.25000000  0.83211215  1
+  Sc3+  Sc  1  0.08512047  0.25000000  0.40381385  1
+  Sc3+  Sc  1  0.91487953  0.75000000  0.59618615  1
+  Sc3+  Sc  1  0.58512047  0.25000000  0.09618615  1
+  Sc3+  Sc  1  0.41487953  0.75000000  0.90381385  1
+  Sc3+  Sc  1  0.44177138  0.75000000  0.38890811  1
+  Sc3+  Sc  1  0.55822862  0.25000000  0.61109189  1
+  Sc3+  Sc  1  0.94177138  0.75000000  0.11109189  1
+  Sc3+  Sc  1  0.05822862  0.25000000  0.88890811  1
+  S2-  S  1  0.09208065  0.25000000  0.07605720  1
+  S2-  S  1  0.90791935  0.75000000  0.92394280  1
+  S2-  S  1  0.59208065  0.25000000  0.42394280  1
+  S2-  S  1  0.40791935  0.75000000  0.57605720  1
+  S2-  S  1  0.96844976  0.25000000  0.71512183  1
+  S2-  S  1  0.03155024  0.75000000  0.28487817  1
+  S2-  S  1  0.46844976  0.25000000  0.78487817  1
+  S2-  S  1  0.53155024  0.75000000  0.21512183  1
+  S2-  S  1  0.37287232  0.25000000  0.03277727  1
+  S2-  S  1  0.62712768  0.75000000  0.96722273  1
+  S2-  S  1  0.87287232  0.25000000  0.46722273  1
+  S2-  S  1  0.12712768  0.75000000  0.53277727  1
+  S2-  S  1  0.20265408  0.75000000  0.83092130  1
+  S2-  S  1  0.79734592  0.25000000  0.16907870  1
+  S2-  S  1  0.70265408  0.75000000  0.66907870  1
+  S2-  S  1  0.29734592  0.25000000  0.33092130  1

@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_KInP2S7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.62763646
+_cell_length_b   6.62763646
+_cell_length_c   6.49830881
+_cell_angle_alpha   98.30643549
+_cell_angle_beta   98.30643549
+_cell_angle_gamma   96.88879561
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KInP2S7
+_chemical_formula_sum   'K1 In1 P2 S7'
+_cell_volume   276.57912439
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  In3+  3.0
+  P5+  5.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.99545513  0.00454487  0.50000000  1
+  In3+  In  1  0.49298262  0.50701738  0.00000000  1
+  P5+  P  1  0.94849639  0.64125858  0.91150161  1
+  P5+  P  1  0.35874142  0.05150361  0.08849839  1
+  S2-  S  1  0.03009393  0.96990607  0.00000000  1
+  S2-  S  1  0.47749945  0.84486061  0.25613137  1
+  S2-  S  1  0.68540672  0.63087150  0.70638439  1
+  S2-  S  1  0.36912850  0.31459328  0.29361561  1
+  S2-  S  1  0.89105800  0.52250054  0.16941397  1
+  S2-  S  1  0.47749946  0.10894200  0.83058603  1
+  S2-  S  1  0.15513939  0.52250055  0.74386863  1

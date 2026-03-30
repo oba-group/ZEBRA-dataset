@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_Ag2W2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.07628281
+_cell_length_b   6.88966998
+_cell_length_c   7.64933499
+_cell_angle_alpha   74.04749333
+_cell_angle_beta   86.77617087
+_cell_angle_gamma   75.90604357
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ag2W2O7
+_chemical_formula_sum   'Ag4 W4 O14'
+_cell_volume   298.60850588
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ag+  1.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag+  Ag  1  0.22696264  0.69640965  0.95319973  1
+  Ag+  Ag  1  0.68025512  0.73438818  0.74415623  1
+  Ag+  Ag  1  0.31974488  0.26561182  0.25584377  1
+  Ag+  Ag  1  0.77303736  0.30359035  0.04680027  1
+  W6+  W  1  0.27825208  0.26859068  0.77500290  1
+  W6+  W  1  0.72174792  0.73140932  0.22499710  1
+  W6+  W  1  0.27046544  0.70521516  0.44606536  1
+  W6+  W  1  0.72953456  0.29478484  0.55393464  1
+  O2-  O  1  0.20243075  0.60762274  0.68815783  1
+  O2-  O  1  0.60402398  0.64523118  0.49769040  1
+  O2-  O  1  0.17181606  0.29502396  0.99197378  1
+  O2-  O  1  0.58327790  0.29939405  0.79835503  1
+  O2-  O  1  0.39597602  0.35476882  0.50230960  1
+  O2-  O  1  0.79756925  0.39237726  0.31184217  1
+  O2-  O  1  0.98916200  0.31867179  0.65829790  1
+  O2-  O  1  0.34770320  0.99816941  0.80556183  1
+  O2-  O  1  0.82818394  0.70497604  0.00802622  1
+  O2-  O  1  0.01083800  0.68132821  0.34170210  1
+  O2-  O  1  0.78348763  0.03129222  0.57858513  1
+  O2-  O  1  0.65229680  0.00183059  0.19443817  1
+  O2-  O  1  0.41672210  0.70060595  0.20164497  1
+  O2-  O  1  0.21651237  0.96870778  0.42141487  1

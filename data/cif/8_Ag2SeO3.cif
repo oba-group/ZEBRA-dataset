@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Ag2SeO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.78044800
+_cell_length_b   10.15046700
+_cell_length_c   6.88112374
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.71296791
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ag2SeO3
+_chemical_formula_sum   'Ag8 Se4 O12'
+_cell_volume   333.87228168
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ag+  1.0
+  Se4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag+  Ag  1  0.25111600  0.91569000  0.13148600  1
+  Ag+  Ag  1  0.25111600  0.58431000  0.63148600  1
+  Ag+  Ag  1  0.74888400  0.08431000  0.86851400  1
+  Ag+  Ag  1  0.74888400  0.41569000  0.36851400  1
+  Ag+  Ag  1  0.74213800  0.75189500  0.40197700  1
+  Ag+  Ag  1  0.25786200  0.25189500  0.09802300  1
+  Ag+  Ag  1  0.25786200  0.24810500  0.59802300  1
+  Ag+  Ag  1  0.74213800  0.74810500  0.90197700  1
+  Se4+  Se  1  0.26352400  0.59026300  0.16123800  1
+  Se4+  Se  1  0.73647600  0.40973700  0.83876200  1
+  Se4+  Se  1  0.73647600  0.09026300  0.33876200  1
+  Se4+  Se  1  0.26352400  0.90973700  0.66123800  1
+  O2-  O  1  0.21325500  0.78228100  0.82707200  1
+  O2-  O  1  0.78674500  0.28228100  0.67292800  1
+  O2-  O  1  0.78674500  0.21771900  0.17292800  1
+  O2-  O  1  0.21325500  0.71771900  0.32707200  1
+  O2-  O  1  0.24135700  0.04321900  0.81665600  1
+  O2-  O  1  0.75864300  0.54321900  0.68334400  1
+  O2-  O  1  0.75864300  0.95678100  0.18334400  1
+  O2-  O  1  0.62498700  0.60166600  0.14496200  1
+  O2-  O  1  0.62498700  0.89833400  0.64496200  1
+  O2-  O  1  0.37501300  0.39833400  0.85503800  1
+  O2-  O  1  0.37501300  0.10166600  0.35503800  1
+  O2-  O  1  0.24135700  0.45678100  0.31665600  1

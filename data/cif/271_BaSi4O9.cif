@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_BaSi4O9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.51528599
+_cell_length_b   6.51528615
+_cell_length_c   9.42470458
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   119.99999925
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaSi4O9
+_chemical_formula_sum   'Ba2 Si8 O18'
+_cell_volume   346.46977927
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.66666700  0.33333300  0.50000000  1
+  Ba2+  Ba  1  0.66666700  0.33333300  0.00000000  1
+  Si4+  Si  1  0.08883413  0.78736434  0.75000000  1
+  Si4+  Si  1  0.21263566  0.30146978  0.75000000  1
+  Si4+  Si  1  0.69853022  0.91116587  0.75000000  1
+  Si4+  Si  1  0.69853022  0.78736434  0.25000000  1
+  Si4+  Si  1  0.21263566  0.91116587  0.25000000  1
+  Si4+  Si  1  0.08883413  0.30146978  0.25000000  1
+  Si4+  Si  1  0.33333300  0.66666700  0.50000000  1
+  Si4+  Si  1  0.33333300  0.66666700  0.00000000  1
+  O2-  O  1  0.55611978  0.89534056  0.60651475  1
+  O2-  O  1  0.10465944  0.44388022  0.39348525  1
+  O2-  O  1  0.10465944  0.66077921  0.60651475  1
+  O2-  O  1  0.33922079  0.44388022  0.60651475  1
+  O2-  O  1  0.10465944  0.66077921  0.89348525  1
+  O2-  O  1  0.33922079  0.44388022  0.89348525  1
+  O2-  O  1  0.55611978  0.89534056  0.89348525  1
+  O2-  O  1  0.33922079  0.89534056  0.10651475  1
+  O2-  O  1  0.55611978  0.66077921  0.10651475  1
+  O2-  O  1  0.55611978  0.66077921  0.39348525  1
+  O2-  O  1  0.92265865  0.73373858  0.25000000  1
+  O2-  O  1  0.81107993  0.07734135  0.25000000  1
+  O2-  O  1  0.26626142  0.18892007  0.25000000  1
+  O2-  O  1  0.26626142  0.07734135  0.75000000  1
+  O2-  O  1  0.81107993  0.73373858  0.75000000  1
+  O2-  O  1  0.92265865  0.18892007  0.75000000  1
+  O2-  O  1  0.10465944  0.44388022  0.10651475  1
+  O2-  O  1  0.33922079  0.89534056  0.39348525  1

@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_HfTl2PbSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.95373909
+_cell_length_b   8.95373909
+_cell_length_c   6.99573615
+_cell_angle_alpha   106.73215557
+_cell_angle_beta   106.73215557
+_cell_angle_gamma   56.32633716
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HfTl2PbSe4
+_chemical_formula_sum   'Hf2 Tl4 Pb2 Se8'
+_cell_volume   441.15130405
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Hf4+  4.0
+  Tl+  1.0
+  Pb2+  2.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf4+  Hf  1  0.87795649  0.12204351  0.25000000  1
+  Hf4+  Hf  1  0.12204351  0.87795649  0.75000000  1
+  Tl+  Tl  1  0.37863006  0.12497762  0.26868127  1
+  Tl+  Tl  1  0.87502238  0.62136994  0.23131873  1
+  Tl+  Tl  1  0.62136994  0.87502238  0.73131873  1
+  Tl+  Tl  1  0.12497762  0.37863006  0.76868127  1
+  Pb2+  Pb  1  0.37877510  0.62122490  0.25000000  1
+  Pb2+  Pb  1  0.62122490  0.37877510  0.75000000  1
+  Se2-  Se  1  0.79499661  0.00321549  0.49655684  1
+  Se2-  Se  1  0.99678451  0.20500339  0.00344316  1
+  Se2-  Se  1  0.20500339  0.99678451  0.50344316  1
+  Se2-  Se  1  0.00321549  0.79499661  0.99655684  1
+  Se2-  Se  1  0.54510472  0.23508870  0.03113459  1
+  Se2-  Se  1  0.76491130  0.45489528  0.46886541  1
+  Se2-  Se  1  0.45489528  0.76491130  0.96886541  1
+  Se2-  Se  1  0.23508870  0.54510472  0.53113459  1

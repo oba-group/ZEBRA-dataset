@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Cs2Al2P2O9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.93094889
+_cell_length_b   7.17352024
+_cell_length_c   8.01397460
+_cell_angle_alpha   96.77816417
+_cell_angle_beta   106.97041726
+_cell_angle_gamma   108.86517953
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2Al2P2O9
+_chemical_formula_sum   'Cs2 Al2 P2 O9'
+_cell_volume   249.39922353
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Al3+  3.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.77376831  0.19763089  0.34951169  1
+  Cs+  Cs  1  0.22623169  0.80236911  0.65048831  1
+  Al3+  Al  1  0.15409841  0.23712588  0.97042815  1
+  Al3+  Al  1  0.84590159  0.76287412  0.02957185  1
+  P5+  P  1  0.61486623  0.34871119  0.77173327  1
+  P5+  P  1  0.38513377  0.65128881  0.22826673  1
+  O2-  O  1  0.08651869  0.69517789  0.20129178  1
+  O2-  O  1  0.60358166  0.74439474  0.41766123  1
+  O2-  O  1  0.48297590  0.26034880  0.91356253  1
+  O2-  O  1  0.71488536  0.58413822  0.82233437  1
+  O2-  O  1  0.91348131  0.30482211  0.79870822  1
+  O2-  O  1  0.28511464  0.41586178  0.17766563  1
+  O2-  O  1  0.39641834  0.25560526  0.58233877  1
+  O2-  O  1  0.00000000  0.00000000  0.00000000  1
+  O2-  O  1  0.51702410  0.73965120  0.08643747  1

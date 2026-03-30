@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_Na6Cd7S10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   13.25149711
+_cell_length_b   13.25149711
+_cell_length_c   10.26128260
+_cell_angle_alpha   108.07492895
+_cell_angle_beta   108.07492895
+_cell_angle_gamma   17.94966141
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na6Cd7S10
+_chemical_formula_sum   'Na6 Cd7 S10'
+_cell_volume   527.20741879
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Cd2+  2.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.70702006  0.70702006  0.61920659  1
+  Na+  Na  1  0.30072708  0.30072708  0.41835294  1
+  Na+  Na  1  0.12034535  0.12034535  0.75000533  1
+  Na+  Na  1  0.89254555  0.89254555  0.24088274  1
+  Na+  Na  1  0.98855001  0.98855001  0.81264126  1
+  Na+  Na  1  0.00528731  0.00528731  0.18672591  1
+  Cd2+  Cd  1  0.56274310  0.56274310  0.48064269  1
+  Cd2+  Cd  1  0.44539534  0.44539534  0.52252147  1
+  Cd2+  Cd  1  0.84589361  0.84589361  0.70452243  1
+  Cd2+  Cd  1  0.15970420  0.15970420  0.28586896  1
+  Cd2+  Cd  1  0.75111270  0.75111270  0.10079661  1
+  Cd2+  Cd  1  0.60846918  0.60846918  0.96611489  1
+  Cd2+  Cd  1  0.35072437  0.35072437  0.95471600  1
+  S2-  S  1  0.53626528  0.53626528  0.70836133  1
+  S2-  S  1  0.47103524  0.47103524  0.30560407  1
+  S2-  S  1  0.88835873  0.88835873  0.51882235  1
+  S2-  S  1  0.12076037  0.12076037  0.48449812  1
+  S2-  S  1  0.68413238  0.68413238  0.87255029  1
+  S2-  S  1  0.31375429  0.31375429  0.15163169  1
+  S2-  S  1  0.28825162  0.28825162  0.69731072  1
+  S2-  S  1  0.71934100  0.71934100  0.31703217  1
+  S2-  S  1  0.90933873  0.90933873  0.95320495  1
+  S2-  S  1  0.08144549  0.08144549  0.06498249  1

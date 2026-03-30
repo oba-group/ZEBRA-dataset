@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_K2GeSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.79268328
+_cell_length_b   7.41745839
+_cell_length_c   8.63746204
+_cell_angle_alpha   75.00621603
+_cell_angle_beta   73.07008955
+_cell_angle_gamma   66.99102265
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2GeSe3
+_chemical_formula_sum   'K4 Ge2 Se6'
+_cell_volume   377.98788059
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Ge4+  4.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.38697706  0.79756284  0.89182667  1
+  K+  K  1  0.61302294  0.20243716  0.10817333  1
+  K+  K  1  0.15001530  0.46387683  0.68165823  1
+  K+  K  1  0.84998470  0.53612317  0.31834177  1
+  Ge4+  Ge  1  0.85997714  0.05853403  0.68380251  1
+  Ge4+  Ge  1  0.14002286  0.94146597  0.31619749  1
+  Se2-  Se  1  0.66345640  0.38711330  0.71452180  1
+  Se2-  Se  1  0.33654360  0.61288670  0.28547820  1
+  Se2-  Se  1  0.86558363  0.81312797  0.91395326  1
+  Se2-  Se  1  0.13441637  0.18687203  0.08604674  1
+  Se2-  Se  1  0.22932218  0.03762866  0.53322321  1
+  Se2-  Se  1  0.77067782  0.96237134  0.46677679  1

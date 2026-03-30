@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_CdHg2SO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.80299990
+_cell_length_b   7.19334720
+_cell_length_c   7.35057324
+_cell_angle_alpha   73.79191763
+_cell_angle_beta   67.34937766
+_cell_angle_gamma   63.62826318
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CdHg2SO6
+_chemical_formula_sum   'Cd2 Hg4 S2 O12'
+_cell_volume   294.86736893
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cd2+  2.0
+  Hg2+  2.0
+  S6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd2+  Cd  1  0.66743748  0.87086967  0.77698385  1
+  Cd2+  Cd  1  0.33256252  0.12913033  0.22301615  1
+  Hg2+  Hg  1  0.15233708  0.36086778  0.78411772  1
+  Hg2+  Hg  1  0.34648657  0.63413577  0.21521499  1
+  Hg2+  Hg  1  0.65351343  0.36586423  0.78478501  1
+  Hg2+  Hg  1  0.84766292  0.63913222  0.21588228  1
+  S6+  S  1  0.20467372  0.86382428  0.69570291  1
+  S6+  S  1  0.79532628  0.13617572  0.30429709  1
+  O2-  O  1  0.03689894  0.10023051  0.17412696  1
+  O2-  O  1  0.96310106  0.89976949  0.82587304  1
+  O2-  O  1  0.55407879  0.80013886  0.13444166  1
+  O2-  O  1  0.34607437  0.81253562  0.82940947  1
+  O2-  O  1  0.44592121  0.19986114  0.86555834  1
+  O2-  O  1  0.78915836  0.93845938  0.43847664  1
+  O2-  O  1  0.84845890  0.53277615  0.72920724  1
+  O2-  O  1  0.21084164  0.06154062  0.56152336  1
+  O2-  O  1  0.15154110  0.46722385  0.27079276  1
+  O2-  O  1  0.70409940  0.31164130  0.41873969  1
+  O2-  O  1  0.29590060  0.68835870  0.58126031  1
+  O2-  O  1  0.65392563  0.18746438  0.17059053  1

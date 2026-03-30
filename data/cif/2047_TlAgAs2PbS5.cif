@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_TlAgAs2PbS5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.69614421
+_cell_length_b   7.95602913
+_cell_length_c   9.03994742
+_cell_angle_alpha   64.93623574
+_cell_angle_beta   74.57608205
+_cell_angle_gamma   66.80362939
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TlAgAs2PbS5
+_chemical_formula_sum   'Tl2 Ag2 As4 Pb2 S10'
+_cell_volume   457.59214751
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Tl+  1.0
+  Ag+  1.0
+  As3+  3.0
+  Pb2+  2.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl+  Tl  1  0.70070366  0.85303195  0.87003908  1
+  Tl+  Tl  1  0.29929634  0.14696805  0.12996092  1
+  Ag+  Ag  1  0.89005009  0.22626951  0.92161262  1
+  Ag+  Ag  1  0.10994991  0.77373049  0.07838738  1
+  As3+  As  1  0.89160744  0.96530198  0.36640883  1
+  As3+  As  1  0.53960158  0.38206597  0.19346552  1
+  As3+  As  1  0.46039842  0.61793403  0.80653448  1
+  As3+  As  1  0.10839256  0.03469802  0.63359117  1
+  Pb2+  Pb  1  0.74976101  0.53452888  0.40274224  1
+  Pb2+  Pb  1  0.25023899  0.46547112  0.59725776  1
+  S2-  S  1  0.82319791  0.43267594  0.08983104  1
+  S2-  S  1  0.86520171  0.69762527  0.58826071  1
+  S2-  S  1  0.77531551  0.93057991  0.17887612  1
+  S2-  S  1  0.62319650  0.18086554  0.45734124  1
+  S2-  S  1  0.37511553  0.65970077  0.24649808  1
+  S2-  S  1  0.62488447  0.34029923  0.75350192  1
+  S2-  S  1  0.37680350  0.81913446  0.54265876  1
+  S2-  S  1  0.22468449  0.06942009  0.82112388  1
+  S2-  S  1  0.13479829  0.30237473  0.41173929  1
+  S2-  S  1  0.17680209  0.56732406  0.91016896  1

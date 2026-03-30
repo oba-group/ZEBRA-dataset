@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_K2Cd2O3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.45398003
+_cell_length_b   6.62524793
+_cell_length_c   6.83018625
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   118.22205849
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2Cd2O3
+_chemical_formula_sum   'K4 Cd4 O6'
+_cell_volume   257.33453666
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Cd2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.15903997  0.34691131  0.91172336  1
+  K+  K  1  0.15903997  0.15308869  0.41172336  1
+  K+  K  1  0.84096003  0.65308869  0.08827664  1
+  K+  K  1  0.84096003  0.84691131  0.58827664  1
+  Cd2+  Cd  1  0.66030177  0.12491469  0.92055539  1
+  Cd2+  Cd  1  0.66030177  0.37508531  0.42055539  1
+  Cd2+  Cd  1  0.33969823  0.87508531  0.07944461  1
+  Cd2+  Cd  1  0.33969823  0.62491469  0.57944461  1
+  O2-  O  1  0.00000000  0.50000000  0.50000000  1
+  O2-  O  1  0.36968680  0.60135892  0.26625849  1
+  O2-  O  1  0.63031320  0.10135892  0.23374151  1
+  O2-  O  1  0.63031320  0.39864108  0.73374151  1
+  O2-  O  1  0.00000000  0.00000000  0.00000000  1
+  O2-  O  1  0.36968680  0.89864108  0.76625849  1

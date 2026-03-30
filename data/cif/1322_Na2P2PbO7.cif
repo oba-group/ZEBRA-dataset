@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_Na2P2PbO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.48426100
+_cell_length_b   6.91151461
+_cell_length_c   9.37293294
+_cell_angle_alpha   106.13106542
+_cell_angle_beta   95.23705043
+_cell_angle_gamma   110.33874729
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2P2PbO7
+_chemical_formula_sum   'Na4 P4 Pb2 O14'
+_cell_volume   312.97498335
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  P5+  5.0
+  Pb2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.35202500  0.61992000  0.76840000  1
+  Na+  Na  1  0.06876500  0.27817000  0.00398500  1
+  Na+  Na  1  0.93123500  0.72183000  0.99601500  1
+  Na+  Na  1  0.64797500  0.38008000  0.23160000  1
+  P5+  P  1  0.48640500  0.85493400  0.15288600  1
+  P5+  P  1  0.73876800  0.36200200  0.63607000  1
+  P5+  P  1  0.26123200  0.63799800  0.36393000  1
+  P5+  P  1  0.51359500  0.14506600  0.84711400  1
+  Pb2+  Pb  1  0.86434200  0.88159600  0.62980600  1
+  Pb2+  Pb  1  0.13565800  0.11840400  0.37019400  1
+  O2-  O  1  0.36442000  0.68212100  0.53086200  1
+  O2-  O  1  0.49101000  0.20341500  0.68891800  1
+  O2-  O  1  0.02481700  0.69880400  0.33088100  1
+  O2-  O  1  0.22142100  0.03736300  0.85350600  1
+  O2-  O  1  0.34483500  0.01551200  0.17454800  1
+  O2-  O  1  0.63558000  0.31787900  0.46913800  1
+  O2-  O  1  0.78652000  0.59603200  0.73706800  1
+  O2-  O  1  0.32478100  0.64610700  0.02146000  1
+  O2-  O  1  0.50899000  0.79658500  0.31108200  1
+  O2-  O  1  0.67521900  0.35389300  0.97854000  1
+  O2-  O  1  0.97518300  0.30119600  0.66911900  1
+  O2-  O  1  0.77857900  0.96263700  0.14649400  1
+  O2-  O  1  0.21348000  0.40396800  0.26293200  1
+  O2-  O  1  0.65516500  0.98448800  0.82545200  1

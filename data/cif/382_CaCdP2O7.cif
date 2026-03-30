@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_CaCdP2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.63657100
+_cell_length_b   6.66428037
+_cell_length_c   6.68783396
+_cell_angle_alpha   65.74034546
+_cell_angle_beta   87.32621968
+_cell_angle_gamma   83.93107914
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaCdP2O7
+_chemical_formula_sum   'Ca2 Cd2 P4 O14'
+_cell_volume   268.15594139
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Cd2+  2.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.12521900  0.73871400  0.31537700  1
+  Ca2+  Ca  1  0.87478100  0.26128600  0.68462300  1
+  Cd2+  Cd  1  0.64870200  0.11178000  0.25868700  1
+  Cd2+  Cd  1  0.35129800  0.88822000  0.74131300  1
+  P5+  P  1  0.14799900  0.24001500  0.23282100  1
+  P5+  P  1  0.85200100  0.75998500  0.76717900  1
+  P5+  P  1  0.63473900  0.63384500  0.19060500  1
+  P5+  P  1  0.36526100  0.36615500  0.80939500  1
+  O2-  O  1  0.98681100  0.12567400  0.17181600  1
+  O2-  O  1  0.01318900  0.87432600  0.82818400  1
+  O2-  O  1  0.25172000  0.40513200  0.01452700  1
+  O2-  O  1  0.74828000  0.59486800  0.98547300  1
+  O2-  O  1  0.42060900  0.73980700  0.10905000  1
+  O2-  O  1  0.57939100  0.26019300  0.89095000  1
+  O2-  O  1  0.06802100  0.38434800  0.34972600  1
+  O2-  O  1  0.93197900  0.61565200  0.65027400  1
+  O2-  O  1  0.31498500  0.05465600  0.35872800  1
+  O2-  O  1  0.68501500  0.94534400  0.64127200  1
+  O2-  O  1  0.24005400  0.21418300  0.75907900  1
+  O2-  O  1  0.75994600  0.78581700  0.24092100  1
+  O2-  O  1  0.63848900  0.39877100  0.36880400  1
+  O2-  O  1  0.36151100  0.60122900  0.63119600  1

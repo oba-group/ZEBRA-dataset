@@ -1,0 +1,59 @@
+# generated using pymatgen
+data_KAlSi3O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.27707018
+_cell_length_b   7.66857200
+_cell_length_c   7.97754531
+_cell_angle_alpha   112.89429958
+_cell_angle_beta   104.31020357
+_cell_angle_gamma   103.60642602
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KAlSi3O8
+_chemical_formula_sum   'K2 Al2 Si6 O16'
+_cell_volume   368.98666526
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Al3+  3.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.86404416  0.70988585  0.72726973  1
+  K+  K  1  0.13595584  0.29011415  0.27273027  1
+  Al3+  Al  1  0.78262824  0.17666008  0.80112911  1
+  Al3+  Al  1  0.21737176  0.82333992  0.19887089  1
+  Si4+  Si  1  0.76745369  0.80899834  0.16942205  1
+  Si4+  Si  1  0.23254631  0.19100166  0.83057795  1
+  Si4+  Si  1  0.65976999  0.40828912  0.16751815  1
+  Si4+  Si  1  0.34023001  0.59171088  0.83248185  1
+  Si4+  Si  1  0.64865106  0.17907535  0.40788052  1
+  Si4+  Si  1  0.35134894  0.82092465  0.59211948  1
+  O2-  O  1  0.01707801  0.14398087  0.85616041  1
+  O2-  O  1  0.98292199  0.85601913  0.14383959  1
+  O2-  O  1  0.71505983  0.36976069  0.35847109  1
+  O2-  O  1  0.28494017  0.63023931  0.64152891  1
+  O2-  O  1  0.77957355  0.32506541  0.03020044  1
+  O2-  O  1  0.22042645  0.67493459  0.96979956  1
+  O2-  O  1  0.75901839  0.02465392  0.30958531  1
+  O2-  O  1  0.24098161  0.97534608  0.69041469  1
+  O2-  O  1  0.74880055  0.28463369  0.64451029  1
+  O2-  O  1  0.25119945  0.71536631  0.35548971  1
+  O2-  O  1  0.72967716  0.65685600  0.26581909  1
+  O2-  O  1  0.27032284  0.34314400  0.73418091  1
+  O2-  O  1  0.59616611  0.93098491  0.68646077  1
+  O2-  O  1  0.40383389  0.06901509  0.31353923  1
+  O2-  O  1  0.58887423  0.69842670  0.94878378  1
+  O2-  O  1  0.41112577  0.30157330  0.05121622  1

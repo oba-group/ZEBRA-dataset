@@ -1,0 +1,51 @@
+# generated using pymatgen
+data_TaTiGaO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.64477335
+_cell_length_b   4.64477335
+_cell_length_c   9.07800382
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TaTiGaO6
+_chemical_formula_sum   'Ta2 Ti2 Ga2 O12'
+_cell_volume   195.84812339
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ta5+  5.0
+  Ti4+  4.0
+  Ga3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta5+  Ta  1  0.50000000  0.50000000  0.83335161  1
+  Ta5+  Ta  1  0.00000000  0.00000000  0.33335161  1
+  Ti4+  Ti  1  0.50000000  0.50000000  0.49946543  1
+  Ti4+  Ti  1  0.00000000  0.00000000  0.99946543  1
+  Ga3+  Ga  1  0.50000000  0.50000000  0.16737238  1
+  Ga3+  Ga  1  0.00000000  0.00000000  0.66737238  1
+  O2-  O  1  0.19637445  0.80362555  0.16661348  1
+  O2-  O  1  0.19736168  0.80263832  0.49993525  1
+  O2-  O  1  0.19511184  0.80488816  0.83335656  1
+  O2-  O  1  0.80362555  0.19637445  0.16661348  1
+  O2-  O  1  0.80263832  0.19736168  0.49993525  1
+  O2-  O  1  0.80488816  0.19511184  0.83335656  1
+  O2-  O  1  0.30263832  0.30263832  0.99993525  1
+  O2-  O  1  0.30488816  0.30488816  0.33335656  1
+  O2-  O  1  0.30362555  0.30362555  0.66661348  1
+  O2-  O  1  0.69736168  0.69736168  0.99993525  1
+  O2-  O  1  0.69511184  0.69511184  0.33335656  1
+  O2-  O  1  0.69637445  0.69637445  0.66661348  1

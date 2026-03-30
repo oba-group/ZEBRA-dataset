@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_NaIn(SiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.78375221
+_cell_length_b   6.78375221
+_cell_length_c   5.41061973
+_cell_angle_alpha   102.95335670
+_cell_angle_beta   102.95335670
+_cell_angle_gamma   85.16742193
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaIn(SiO3)2
+_chemical_formula_sum   'Na2 In2 Si4 O12'
+_cell_volume   236.33026750
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  In3+  3.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.29960057  0.70039943  0.75000000  1
+  Na+  Na  1  0.70039943  0.29960057  0.25000000  1
+  In3+  In  1  0.89544487  0.10455513  0.75000000  1
+  In3+  In  1  0.10455513  0.89544487  0.25000000  1
+  Si4+  Si  1  0.62117885  0.79374493  0.24585740  1
+  Si4+  Si  1  0.20625507  0.37882115  0.25414260  1
+  Si4+  Si  1  0.79374493  0.62117885  0.74585740  1
+  Si4+  Si  1  0.37882115  0.20625507  0.75414260  1
+  O2-  O  1  0.11208850  0.60325350  0.32795102  1
+  O2-  O  1  0.66152996  0.63899278  0.97407416  1
+  O2-  O  1  0.63899278  0.66152996  0.47407416  1
+  O2-  O  1  0.33847004  0.36100722  0.02592584  1
+  O2-  O  1  0.96193703  0.79848081  0.84243873  1
+  O2-  O  1  0.20151919  0.03806297  0.65756127  1
+  O2-  O  1  0.39674650  0.88791150  0.17204898  1
+  O2-  O  1  0.79848081  0.96193703  0.34243873  1
+  O2-  O  1  0.88791150  0.39674650  0.67204898  1
+  O2-  O  1  0.60325350  0.11208850  0.82795102  1
+  O2-  O  1  0.03806297  0.20151919  0.15756127  1
+  O2-  O  1  0.36100722  0.33847004  0.52592584  1

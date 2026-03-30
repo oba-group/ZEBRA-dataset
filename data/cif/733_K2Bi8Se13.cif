@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_K2Bi8Se13
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   13.72090187
+_cell_length_b   13.72090187
+_cell_length_c   12.09214483
+_cell_angle_alpha   92.09452743
+_cell_angle_beta   92.09452743
+_cell_angle_gamma   17.40594283
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2Bi8Se13
+_chemical_formula_sum   'K2 Bi8 Se13'
+_cell_volume   680.52760554
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Bi3+  3.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.41336238  0.41336238  0.94921151  1
+  K+  K  1  0.58663762  0.58663762  0.05078849  1
+  Bi3+  Bi  1  0.44162848  0.44162848  0.61962448  1
+  Bi3+  Bi  1  0.71889678  0.71889678  0.86510348  1
+  Bi3+  Bi  1  0.28110322  0.28110322  0.13489652  1
+  Bi3+  Bi  1  0.92413674  0.92413674  0.29709979  1
+  Bi3+  Bi  1  0.07586326  0.07586326  0.70290021  1
+  Bi3+  Bi  1  0.81128195  0.81128195  0.54676953  1
+  Bi3+  Bi  1  0.18871805  0.18871805  0.45323047  1
+  Bi3+  Bi  1  0.55837152  0.55837152  0.38037552  1
+  Se2-  Se  1  0.14109276  0.14109276  0.88293917  1
+  Se2-  Se  1  0.00000000  0.00000000  0.50000000  1
+  Se2-  Se  1  0.70848449  0.70848449  0.08847751  1
+  Se2-  Se  1  0.29151551  0.29151551  0.91152249  1
+  Se2-  Se  1  0.85890724  0.85890724  0.11706083  1
+  Se2-  Se  1  0.36947129  0.36947129  0.42809740  1
+  Se2-  Se  1  0.74498001  0.74498001  0.35417868  1
+  Se2-  Se  1  0.25501999  0.25501999  0.64582132  1
+  Se2-  Se  1  0.63052871  0.63052871  0.57190260  1
+  Se2-  Se  1  0.48143435  0.48143435  0.20042554  1
+  Se2-  Se  1  0.51856565  0.51856565  0.79957446  1
+  Se2-  Se  1  0.88922036  0.88922036  0.72761646  1
+  Se2-  Se  1  0.11077964  0.11077964  0.27238354  1

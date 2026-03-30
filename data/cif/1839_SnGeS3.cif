@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_SnGeS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.20482582
+_cell_length_b   10.02358122
+_cell_length_c   6.84245208
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   105.17419944
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SnGeS3
+_chemical_formula_sum   'Sn4 Ge4 S12'
+_cell_volume   476.92049661
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sn2+  2.0
+  Ge4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn2+  Sn  1  0.87305083  0.58612093  0.73043245  1
+  Sn2+  Sn  1  0.12694917  0.08612093  0.76956755  1
+  Sn2+  Sn  1  0.12694917  0.41387907  0.26956755  1
+  Sn2+  Sn  1  0.87305083  0.91387907  0.23043245  1
+  Ge4+  Ge  1  0.67746706  0.29351157  0.00096288  1
+  Ge4+  Ge  1  0.67746706  0.20648843  0.50096288  1
+  Ge4+  Ge  1  0.32253294  0.70648843  0.99903712  1
+  Ge4+  Ge  1  0.32253294  0.79351157  0.49903712  1
+  S2-  S  1  0.05188135  0.82312519  0.92162752  1
+  S2-  S  1  0.48092981  0.21178583  0.18207745  1
+  S2-  S  1  0.51907019  0.71178583  0.31792255  1
+  S2-  S  1  0.51907019  0.78821417  0.81792255  1
+  S2-  S  1  0.77669495  0.50023980  0.08886863  1
+  S2-  S  1  0.22330505  0.00023980  0.41113137  1
+  S2-  S  1  0.22330505  0.49976020  0.91113137  1
+  S2-  S  1  0.77669495  0.99976020  0.58886863  1
+  S2-  S  1  0.94811865  0.17687481  0.07837248  1
+  S2-  S  1  0.05188135  0.67687481  0.42162752  1
+  S2-  S  1  0.94811865  0.32312519  0.57837248  1
+  S2-  S  1  0.48092981  0.28821417  0.68207745  1

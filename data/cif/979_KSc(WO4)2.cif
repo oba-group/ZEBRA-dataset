@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_KSc(WO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.36497610
+_cell_length_b   7.36497610
+_cell_length_c   7.26909584
+_cell_angle_alpha   118.59666342
+_cell_angle_beta   118.59666342
+_cell_angle_gamma   85.82731728
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KSc(WO4)2
+_chemical_formula_sum   'K2 Sc2 W4 O16'
+_cell_volume   297.64855675
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Sc3+  3.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.79684365  0.20315635  0.75000000  1
+  K+  K  1  0.20315635  0.79684365  0.25000000  1
+  Sc3+  Sc  1  0.22321605  0.77678395  0.75000000  1
+  Sc3+  Sc  1  0.77678395  0.22321605  0.25000000  1
+  W6+  W  1  0.29891099  0.30544711  0.78764284  1
+  W6+  W  1  0.70108901  0.69455289  0.21235716  1
+  W6+  W  1  0.69455289  0.70108901  0.71235716  1
+  W6+  W  1  0.30544711  0.29891099  0.28764284  1
+  O2-  O  1  0.38165251  0.24158919  0.55962947  1
+  O2-  O  1  0.61834749  0.75841081  0.44037053  1
+  O2-  O  1  0.75841081  0.61834749  0.94037053  1
+  O2-  O  1  0.24158919  0.38165251  0.05962947  1
+  O2-  O  1  0.66539039  0.96018351  0.89789208  1
+  O2-  O  1  0.33460961  0.03981649  0.10210792  1
+  O2-  O  1  0.03981649  0.33460961  0.60210792  1
+  O2-  O  1  0.96018351  0.66539039  0.39789208  1
+  O2-  O  1  0.39293410  0.62519473  0.94886702  1
+  O2-  O  1  0.60706590  0.37480527  0.05113298  1
+  O2-  O  1  0.37480527  0.60706590  0.55113298  1
+  O2-  O  1  0.62519473  0.39293410  0.44886702  1
+  O2-  O  1  0.24863243  0.03396607  0.70869177  1
+  O2-  O  1  0.75136757  0.96603393  0.29130823  1
+  O2-  O  1  0.96603393  0.75136757  0.79130823  1
+  O2-  O  1  0.03396607  0.24863243  0.20869177  1

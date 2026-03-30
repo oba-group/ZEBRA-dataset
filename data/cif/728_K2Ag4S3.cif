@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_K2Ag4S3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.83555544
+_cell_length_b   8.83555544
+_cell_length_c   11.37095666
+_cell_angle_alpha   107.84283010
+_cell_angle_beta   107.84283010
+_cell_angle_gamma   27.69149731
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2Ag4S3
+_chemical_formula_sum   'K4 Ag8 S6'
+_cell_volume   391.44238550
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Ag+  1.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.81151933  0.81151933  0.65666349  1
+  K+  K  1  0.18848067  0.18848067  0.34333651  1
+  K+  K  1  0.33303838  0.33303838  0.15912892  1
+  K+  K  1  0.66696162  0.66696162  0.84087108  1
+  Ag+  Ag  1  0.59070802  0.59070802  0.51237840  1
+  Ag+  Ag  1  0.00933118  0.00933118  0.87622898  1
+  Ag+  Ag  1  0.01818002  0.01818002  0.63141927  1
+  Ag+  Ag  1  0.58938073  0.58938073  0.08728176  1
+  Ag+  Ag  1  0.40929198  0.40929198  0.48762160  1
+  Ag+  Ag  1  0.41061927  0.41061927  0.91271824  1
+  Ag+  Ag  1  0.98181998  0.98181998  0.36858073  1
+  Ag+  Ag  1  0.99066882  0.99066882  0.12377102  1
+  S2-  S  1  0.85655012  0.85655012  0.95932318  1
+  S2-  S  1  0.15921735  0.15921735  0.61283686  1
+  S2-  S  1  0.46626092  0.46626092  0.72419818  1
+  S2-  S  1  0.84078265  0.84078265  0.38716314  1
+  S2-  S  1  0.53373908  0.53373908  0.27580182  1
+  S2-  S  1  0.14344988  0.14344988  0.04067682  1

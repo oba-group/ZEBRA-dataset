@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_K2ZnS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.73504620
+_cell_length_b   7.73504620
+_cell_length_c   7.73504620
+_cell_angle_alpha   128.97011444
+_cell_angle_beta   71.42799292
+_cell_angle_gamma   133.59697239
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2ZnS2
+_chemical_formula_sum   'K4 Zn2 S4'
+_cell_volume   255.06675963
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Zn2+  2.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.35419464  0.16665543  0.52085008  1
+  K+  K  1  0.64580536  0.83334457  0.47914992  1
+  K+  K  1  0.85419464  0.33334457  0.18753921  1
+  K+  K  1  0.14580536  0.66665543  0.81246079  1
+  Zn2+  Zn  1  0.25000000  0.25000000  0.00000000  1
+  Zn2+  Zn  1  0.75000000  0.75000000  0.00000000  1
+  S2-  S  1  0.60150546  0.31386292  0.91536839  1
+  S2-  S  1  0.39849454  0.68613708  0.08463161  1
+  S2-  S  1  0.10150546  0.18613708  0.28764254  1
+  S2-  S  1  0.89849454  0.81386292  0.71235746  1

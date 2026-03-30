@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_Ag2GePbS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.13359481
+_cell_length_b   6.03927226
+_cell_length_c   6.03927226
+_cell_angle_alpha   113.12308998
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ag2GePbS4
+_chemical_formula_sum   'Ag4 Ge2 Pb2 S8'
+_cell_volume   339.90817836
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ag+  1.0
+  Ge4+  4.0
+  Pb2+  2.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag+  Ag  1  0.89308162  0.60196370  0.36932794  1
+  Ag+  Ag  1  0.60691838  0.60196370  0.36932794  1
+  Ag+  Ag  1  0.39308162  0.36932794  0.60196370  1
+  Ag+  Ag  1  0.10691838  0.36932794  0.60196370  1
+  Ge4+  Ge  1  0.75000000  0.30867230  0.72428715  1
+  Ge4+  Ge  1  0.25000000  0.72428715  0.30867230  1
+  Pb2+  Pb  1  0.00000000  0.00532523  0.00532523  1
+  Pb2+  Pb  1  0.50000000  0.00532523  0.00532523  1
+  S2-  S  1  0.93129999  0.50293951  0.91396078  1
+  S2-  S  1  0.75000000  0.94364377  0.73731767  1
+  S2-  S  1  0.75000000  0.25171082  0.33752298  1
+  S2-  S  1  0.56870001  0.50293951  0.91396078  1
+  S2-  S  1  0.43129999  0.91396078  0.50293951  1
+  S2-  S  1  0.25000000  0.73731767  0.94364377  1
+  S2-  S  1  0.25000000  0.33752298  0.25171082  1
+  S2-  S  1  0.06870001  0.91396078  0.50293951  1

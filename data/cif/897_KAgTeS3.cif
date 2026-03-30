@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_KAgTeS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.26898629
+_cell_length_b   10.49695835
+_cell_length_c   8.35546645
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   106.38834814
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KAgTeS3
+_chemical_formula_sum   'K4 Ag4 Te4 S12'
+_cell_volume   611.63844932
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Ag+  1.0
+  Te4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.47981198  0.25428166  0.11983967  1
+  K+  K  1  0.52018802  0.74571834  0.88016033  1
+  K+  K  1  0.52018802  0.75428166  0.38016033  1
+  K+  K  1  0.47981198  0.24571834  0.61983967  1
+  Ag+  Ag  1  0.91661790  0.25308769  0.48134942  1
+  Ag+  Ag  1  0.08338210  0.74691231  0.51865058  1
+  Ag+  Ag  1  0.08338210  0.75308769  0.01865058  1
+  Ag+  Ag  1  0.91661790  0.24691231  0.98134942  1
+  Te4+  Te  1  0.92596982  0.50830228  0.23003529  1
+  Te4+  Te  1  0.07403018  0.49169772  0.76996471  1
+  Te4+  Te  1  0.07403018  0.00830228  0.26996471  1
+  Te4+  Te  1  0.92596982  0.99169772  0.73003529  1
+  S2-  S  1  0.73135293  0.04763981  0.45852639  1
+  S2-  S  1  0.26864707  0.95236019  0.54147361  1
+  S2-  S  1  0.26864707  0.54763981  0.04147361  1
+  S2-  S  1  0.73135293  0.45236019  0.95852639  1
+  S2-  S  1  0.86687591  0.73472393  0.21566066  1
+  S2-  S  1  0.13312409  0.26527607  0.78433934  1
+  S2-  S  1  0.13312409  0.23472393  0.28433934  1
+  S2-  S  1  0.86687591  0.76527607  0.71566066  1
+  S2-  S  1  0.72392141  0.45482289  0.40248633  1
+  S2-  S  1  0.27607859  0.54517711  0.59751367  1
+  S2-  S  1  0.27607859  0.95482289  0.09751367  1
+  S2-  S  1  0.72392141  0.04517711  0.90248633  1

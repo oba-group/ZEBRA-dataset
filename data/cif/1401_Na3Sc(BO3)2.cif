@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_Na3Sc(BO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.02931689
+_cell_length_b   9.00452200
+_cell_length_c   6.83253392
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   122.95689017
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3Sc(BO3)2
+_chemical_formula_sum   'Na6 Sc2 B4 O12'
+_cell_volume   259.63001164
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Sc3+  3.0
+  B3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.00000000  0.50000000  0.00000000  1
+  Na+  Na  1  0.00000000  0.00000000  0.50000000  1
+  Na+  Na  1  0.73254506  0.83170206  0.73257970  1
+  Na+  Na  1  0.26745494  0.33170206  0.76742030  1
+  Na+  Na  1  0.26745494  0.16829794  0.26742030  1
+  Na+  Na  1  0.73254506  0.66829794  0.23257970  1
+  Sc3+  Sc  1  0.50000000  0.50000000  0.50000000  1
+  Sc3+  Sc  1  0.50000000  0.00000000  0.00000000  1
+  B3+  B  1  0.22388780  0.67014527  0.73658799  1
+  B3+  B  1  0.77611220  0.17014527  0.76341201  1
+  B3+  B  1  0.77611220  0.32985473  0.26341201  1
+  B3+  B  1  0.22388780  0.82985473  0.23658799  1
+  O2-  O  1  0.47889809  0.58424187  0.78009348  1
+  O2-  O  1  0.52110191  0.08424187  0.71990652  1
+  O2-  O  1  0.52110191  0.41575813  0.21990652  1
+  O2-  O  1  0.47889809  0.91575813  0.28009348  1
+  O2-  O  1  0.92895327  0.60856873  0.64940434  1
+  O2-  O  1  0.07104673  0.10856873  0.85059566  1
+  O2-  O  1  0.07104673  0.39143127  0.35059566  1
+  O2-  O  1  0.92895327  0.89143127  0.14940434  1
+  O2-  O  1  0.26236715  0.82070098  0.78520017  1
+  O2-  O  1  0.73763285  0.32070098  0.71479983  1
+  O2-  O  1  0.73763285  0.17929902  0.21479983  1
+  O2-  O  1  0.26236715  0.67929902  0.28520017  1

@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_Li2In2SiS6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.98888563
+_cell_length_b   6.98888563
+_cell_length_c   12.06143717
+_cell_angle_alpha   107.55838976
+_cell_angle_beta   107.55838976
+_cell_angle_gamma   60.11616111
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2In2SiS6
+_chemical_formula_sum   'Li4 In4 Si2 S12'
+_cell_volume   478.76957316
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  In3+  3.0
+  Si4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.01560273  0.40467947  0.16229291  1
+  Li+  Li  1  0.40467947  0.01560273  0.66229291  1
+  Li+  Li  1  0.60224950  0.39450366  0.49979501  1
+  Li+  Li  1  0.39450366  0.60224950  0.99979501  1
+  In3+  In  1  0.92148130  0.12395082  0.81232894  1
+  In3+  In  1  0.12395082  0.92148130  0.31232894  1
+  In3+  In  1  0.91613435  0.76901790  0.50771453  1
+  In3+  In  1  0.76901790  0.91613435  0.00771453  1
+  Si4+  Si  1  0.00655375  0.54278952  0.75065732  1
+  Si4+  Si  1  0.54278952  0.00655375  0.25065732  1
+  S2-  S  1  0.76806256  0.26843189  0.99765178  1
+  S2-  S  1  0.26843189  0.76806256  0.49765178  1
+  S2-  S  1  0.12830362  0.65934293  0.11903327  1
+  S2-  S  1  0.65934293  0.12830362  0.61903327  1
+  S2-  S  1  0.20624265  0.71518954  0.80227881  1
+  S2-  S  1  0.71518954  0.20624265  0.30227881  1
+  S2-  S  1  0.68560730  0.72500830  0.79820640  1
+  S2-  S  1  0.72500830  0.68560730  0.29820640  1
+  S2-  S  1  0.20714860  0.25563198  0.83273180  1
+  S2-  S  1  0.25563198  0.20714860  0.33273180  1
+  S2-  S  1  0.96363066  0.42967697  0.56461024  1
+  S2-  S  1  0.42967697  0.96363066  0.06461024  1

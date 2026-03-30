@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_BaS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.82843817
+_cell_length_b   6.82843817
+_cell_length_c   4.11840298
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaS3
+_chemical_formula_sum   'Ba2 S6'
+_cell_volume   192.03111435
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  S0.67-  -0.6666666666666666
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.50000000  0.50000000  0.00000000  1
+  Ba2+  Ba  1  0.00000000  0.00000000  0.00000000  1
+  S0.67-  S  1  0.81939150  0.68060850  0.48367424  1
+  S0.67-  S  1  0.31939150  0.81939150  0.51632576  1
+  S0.67-  S  1  0.00000000  0.50000000  0.20968364  1
+  S0.67-  S  1  0.50000000  0.00000000  0.79031636  1
+  S0.67-  S  1  0.18060850  0.31939150  0.48367424  1
+  S0.67-  S  1  0.68060850  0.18060850  0.51632576  1

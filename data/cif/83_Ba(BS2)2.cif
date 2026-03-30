@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ba(BS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.49738179
+_cell_length_b   8.49738179
+_cell_length_c   6.00686424
+_cell_angle_alpha   97.96562785
+_cell_angle_beta   97.96562785
+_cell_angle_gamma   133.91639483
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba(BS2)2
+_chemical_formula_sum   'Ba2 B4 S8'
+_cell_volume   292.19901314
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  B3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.19946161  0.89100900  0.95942205  1
+  Ba2+  Ba  1  0.89100900  0.19946161  0.45942205  1
+  B3+  B  1  0.49271850  0.45341220  0.55843034  1
+  B3+  B  1  0.45341220  0.49271850  0.05843034  1
+  B3+  B  1  0.60111380  0.86863147  0.87301792  1
+  B3+  B  1  0.86863147  0.60111380  0.37301792  1
+  S2-  S  1  0.30636857  0.28023805  0.74367365  1
+  S2-  S  1  0.42945703  0.70286733  0.05499923  1
+  S2-  S  1  0.14687147  0.71299279  0.42361948  1
+  S2-  S  1  0.71299279  0.14687147  0.92361948  1
+  S2-  S  1  0.68458882  0.78106935  0.66891632  1
+  S2-  S  1  0.78106935  0.68458882  0.16891632  1
+  S2-  S  1  0.70286733  0.42945703  0.55499923  1
+  S2-  S  1  0.28023805  0.30636857  0.24367365  1

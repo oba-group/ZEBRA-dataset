@@ -1,0 +1,61 @@
+# generated using pymatgen
+data_TlSnPS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   11.80830802
+_cell_length_b   8.62791494
+_cell_length_c   6.53866454
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TlSnPS4
+_chemical_formula_sum   'Tl4 Sn4 P4 S16'
+_cell_volume   666.16618667
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Tl+  1.0
+  Sn2+  2.0
+  P5+  5.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl+  Tl  1  0.89273830  0.63181963  0.99607915  1
+  Tl+  Tl  1  0.10726170  0.36818037  0.49607915  1
+  Tl+  Tl  1  0.39273830  0.86818037  0.99607915  1
+  Tl+  Tl  1  0.60726170  0.13181963  0.49607915  1
+  Sn2+  Sn  1  0.86709231  0.11184888  0.03653536  1
+  Sn2+  Sn  1  0.13290769  0.88815112  0.53653536  1
+  Sn2+  Sn  1  0.36709231  0.38815112  0.03653536  1
+  Sn2+  Sn  1  0.63290769  0.61184888  0.53653536  1
+  P5+  P  1  0.15464914  0.12743588  0.98035438  1
+  P5+  P  1  0.84535086  0.87256412  0.48035438  1
+  P5+  P  1  0.65464914  0.37256412  0.98035438  1
+  P5+  P  1  0.34535086  0.62743588  0.48035438  1
+  S2-  S  1  0.54491878  0.18850845  0.99028473  1
+  S2-  S  1  0.45508122  0.81149155  0.49028473  1
+  S2-  S  1  0.04491878  0.31149155  0.99028473  1
+  S2-  S  1  0.95508122  0.68850845  0.49028473  1
+  S2-  S  1  0.74669131  0.87338850  0.73726392  1
+  S2-  S  1  0.25330869  0.12661150  0.23726392  1
+  S2-  S  1  0.24669131  0.62661150  0.73726392  1
+  S2-  S  1  0.75330869  0.37338850  0.23726392  1
+  S2-  S  1  0.06409896  0.92348356  0.95436408  1
+  S2-  S  1  0.93590104  0.07651644  0.45436408  1
+  S2-  S  1  0.56409896  0.57651644  0.95436408  1
+  S2-  S  1  0.43590104  0.42348356  0.45436408  1
+  S2-  S  1  0.73893765  0.85330275  0.23652039  1
+  S2-  S  1  0.26106235  0.14669725  0.73652039  1
+  S2-  S  1  0.23893765  0.64669725  0.23652039  1
+  S2-  S  1  0.76106235  0.35330275  0.73652039  1

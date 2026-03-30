@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_Sr6Y2Al4O15
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.20064720
+_cell_length_b   9.20064720
+_cell_length_c   7.68839099
+_cell_angle_alpha   90.69087834
+_cell_angle_beta   90.69087834
+_cell_angle_gamma   36.15810550
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr6Y2Al4O15
+_chemical_formula_sum   'Sr6 Y2 Al4 O15'
+_cell_volume   383.97298651
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Y3+  3.0
+  Al3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.65920046  0.69025325  0.50486408  1
+  Sr2+  Sr  1  0.30974675  0.34079954  0.49513592  1
+  Sr2+  Sr  1  0.62661267  0.69304212  0.96795813  1
+  Sr2+  Sr  1  0.30695788  0.37338733  0.03204187  1
+  Sr2+  Sr  1  0.03652073  0.96347927  0.00000000  1
+  Sr2+  Sr  1  0.09976463  0.90023537  0.50000000  1
+  Y3+  Y  1  0.83529486  0.85163674  0.75357016  1
+  Y3+  Y  1  0.14836326  0.16470514  0.24642984  1
+  Al3+  Al  1  0.79063270  0.82948096  0.24384443  1
+  Al3+  Al  1  0.17051904  0.20936730  0.75615557  1
+  Al3+  Al  1  0.54603346  0.47947086  0.22763496  1
+  Al3+  Al  1  0.52052914  0.45396654  0.77236504  1
+  O2-  O  1  0.86369795  0.86211885  0.04926093  1
+  O2-  O  1  0.13788115  0.13630205  0.95073907  1
+  O2-  O  1  0.47141192  0.04842000  0.23281366  1
+  O2-  O  1  0.95158000  0.52858808  0.76718634  1
+  O2-  O  1  0.94481382  0.53415591  0.22745661  1
+  O2-  O  1  0.46584409  0.05518618  0.77254339  1
+  O2-  O  1  0.41984670  0.75875763  0.26086212  1
+  O2-  O  1  0.24124237  0.58015330  0.73913788  1
+  O2-  O  1  0.86376435  0.21979474  0.27114231  1
+  O2-  O  1  0.78020526  0.13623565  0.72885769  1
+  O2-  O  1  0.34383318  0.51288825  0.30823658  1
+  O2-  O  1  0.48711175  0.65616682  0.69176342  1
+  O2-  O  1  0.83224945  0.84962156  0.46456894  1
+  O2-  O  1  0.15037844  0.16775055  0.53543106  1
+  O2-  O  1  0.52516699  0.47483301  0.00000000  1

@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_K2TeS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.34171240
+_cell_length_b   8.95906640
+_cell_length_c   14.66267118
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   115.14613406
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2TeS3
+_chemical_formula_sum   'K8 Te4 S12'
+_cell_volume   754.11896959
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Te4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.00315914  0.61580850  0.25314207  1
+  K+  K  1  0.00315914  0.88419150  0.75314207  1
+  K+  K  1  0.99684086  0.38419150  0.74685793  1
+  K+  K  1  0.99684086  0.11580850  0.24685793  1
+  K+  K  1  0.33853498  0.86999698  0.08426909  1
+  K+  K  1  0.66146502  0.36999698  0.41573091  1
+  K+  K  1  0.66146502  0.13000302  0.91573091  1
+  K+  K  1  0.33853498  0.63000302  0.58426909  1
+  Te4+  Te  1  0.27668467  0.17013217  0.57740503  1
+  Te4+  Te  1  0.72331533  0.67013217  0.92259497  1
+  Te4+  Te  1  0.72331533  0.82986783  0.42259497  1
+  Te4+  Te  1  0.27668467  0.32986783  0.07740503  1
+  S2-  S  1  0.91555321  0.37147805  0.08407059  1
+  S2-  S  1  0.91555321  0.12852195  0.58407059  1
+  S2-  S  1  0.08444679  0.62852195  0.91592941  1
+  S2-  S  1  0.08444679  0.87147805  0.41592941  1
+  S2-  S  1  0.18249104  0.16504668  0.93908087  1
+  S2-  S  1  0.81750896  0.66504668  0.56091913  1
+  S2-  S  1  0.81750896  0.83495332  0.06091913  1
+  S2-  S  1  0.18249104  0.33495332  0.43908087  1
+  S2-  S  1  0.46387898  0.16568370  0.21610733  1
+  S2-  S  1  0.53612102  0.66568370  0.28389267  1
+  S2-  S  1  0.53612102  0.83431630  0.78389267  1
+  S2-  S  1  0.46387898  0.33431630  0.71610733  1

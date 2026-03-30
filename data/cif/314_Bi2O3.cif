@@ -1,0 +1,51 @@
+# generated using pymatgen
+data_Bi2O3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.85167857
+_cell_length_b   8.06503287
+_cell_length_c   7.38195713
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   112.04417053
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Bi2O3
+_chemical_formula_sum   'Bi8 O12'
+_cell_volume   322.91525509
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Bi3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi3+  Bi  1  0.03998136  0.54434924  0.27537182  1
+  Bi3+  Bi  1  0.96001864  0.04434924  0.22462818  1
+  Bi3+  Bi  1  0.96001864  0.45565076  0.72462818  1
+  Bi3+  Bi  1  0.03998136  0.95565076  0.77537182  1
+  Bi3+  Bi  1  0.52052609  0.68960988  0.86988901  1
+  Bi3+  Bi  1  0.47947391  0.18960988  0.63011099  1
+  Bi3+  Bi  1  0.47947391  0.31039012  0.13011099  1
+  Bi3+  Bi  1  0.52052609  0.81039012  0.36988901  1
+  O2-  O  1  0.27146701  0.53395432  0.01462553  1
+  O2-  O  1  0.72853299  0.03395432  0.48537447  1
+  O2-  O  1  0.72853299  0.46604568  0.98537447  1
+  O2-  O  1  0.27146701  0.96604568  0.51462553  1
+  O2-  O  1  0.23679502  0.55257878  0.62218492  1
+  O2-  O  1  0.76320498  0.05257878  0.87781508  1
+  O2-  O  1  0.76320498  0.44742122  0.37781508  1
+  O2-  O  1  0.23679502  0.94742122  0.12218492  1
+  O2-  O  1  0.77844399  0.70722282  0.70752922  1
+  O2-  O  1  0.22155601  0.20722282  0.79247078  1
+  O2-  O  1  0.22155601  0.29277718  0.29247078  1
+  O2-  O  1  0.77844399  0.79277718  0.20752922  1

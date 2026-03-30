@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_GaAsO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.00454985
+_cell_length_b   5.00455057
+_cell_length_c   11.49703140
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000151
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GaAsO4
+_chemical_formula_sum   'Ga3 As3 O12'
+_cell_volume   249.37128575
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ga3+  3.0
+  As5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga3+  Ga  1  0.45041234  0.00000000  0.33333300  1
+  Ga3+  Ga  1  1.00000000  0.45041234  0.66666700  1
+  Ga3+  Ga  1  0.54958766  0.54958766  0.00000000  1
+  As5+  As  1  0.44872773  0.00000000  0.83333300  1
+  As5+  As  1  1.00000000  0.44872773  0.16666700  1
+  As5+  As  1  0.55127227  0.55127227  0.50000000  1
+  O2-  O  1  0.29946907  0.39488155  0.12899298  1
+  O2-  O  1  0.60511845  0.90458752  0.46232698  1
+  O2-  O  1  0.09541248  0.70053093  0.79565998  1
+  O2-  O  1  0.90458752  0.60511845  0.53767302  1
+  O2-  O  1  0.70053093  0.09541248  0.20434002  1
+  O2-  O  1  0.39488155  0.29946907  0.87100702  1
+  O2-  O  1  0.39453291  0.31842920  0.38129891  1
+  O2-  O  1  0.68157080  0.07610370  0.71463191  1
+  O2-  O  1  0.92389630  0.60546709  0.04796591  1
+  O2-  O  1  0.07610370  0.68157080  0.28536809  1
+  O2-  O  1  0.60546709  0.92389630  0.95203409  1
+  O2-  O  1  0.31842920  0.39453291  0.61870109  1

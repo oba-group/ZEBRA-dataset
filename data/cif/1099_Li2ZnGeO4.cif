@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_Li2ZnGeO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.02522928
+_cell_length_b   5.41178215
+_cell_length_c   8.08859703
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   128.24182574
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2ZnGeO4
+_chemical_formula_sum   'Li4 Zn2 Ge2 O8'
+_cell_volume   172.76795241
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  Zn2+  2.0
+  Ge4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.50196687  0.83364291  0.99995072  1
+  Li+  Li  1  0.75341614  0.66941062  0.75160607  1
+  Li+  Li  1  0.75341614  0.33058938  0.25160607  1
+  Li+  Li  1  0.50196687  0.16635709  0.49995072  1
+  Zn2+  Zn  1  0.24813210  0.66749238  0.24817382  1
+  Zn2+  Zn  1  0.24813210  0.33250762  0.74817382  1
+  Ge4+  Ge  1  0.99694229  0.83105297  0.50065996  1
+  Ge4+  Ge  1  0.99694229  0.16894703  0.00065996  1
+  O2-  O  1  0.63589722  0.17734611  0.99647673  1
+  O2-  O  1  0.88374680  0.67864298  0.26825111  1
+  O2-  O  1  0.63589722  0.82265389  0.49647673  1
+  O2-  O  1  0.88374680  0.32135702  0.76825111  1
+  O2-  O  1  0.11297143  0.14481658  0.50428946  1
+  O2-  O  1  0.11297143  0.85518342  0.00428946  1
+  O2-  O  1  0.34092716  0.67176727  0.73159312  1
+  O2-  O  1  0.34092716  0.32823273  0.23159312  1

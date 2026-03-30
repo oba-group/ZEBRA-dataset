@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CsTlO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.25215500
+_cell_length_b   7.25215500
+_cell_length_c   6.52889003
+_cell_angle_alpha   105.60759163
+_cell_angle_beta   105.60759163
+_cell_angle_gamma   29.97115119
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsTlO
+_chemical_formula_sum   'Cs2 Tl2 O2'
+_cell_volume   164.75192830
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Tl+  1.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.12077451  0.12077451  0.34193098  1
+  Cs+  Cs  1  0.87922549  0.87922549  0.65806902  1
+  Tl+  Tl  1  0.35136673  0.35136673  0.14243092  1
+  Tl+  Tl  1  0.64863327  0.64863327  0.85756908  1
+  O2-  O  1  0.75169349  0.75169349  0.20770868  1
+  O2-  O  1  0.24830651  0.24830651  0.79229132  1

@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_YAg(WO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.26991320
+_cell_length_b   7.26991320
+_cell_length_c   7.15475752
+_cell_angle_alpha   114.16429242
+_cell_angle_beta   114.16429242
+_cell_angle_gamma   94.34478616
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YAg(WO4)2
+_chemical_formula_sum   'Y2 Ag2 W4 O16'
+_cell_volume   301.02673124
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Y3+  3.0
+  Ag+  1.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y3+  Y  1  0.30462500  0.69537500  0.00000000  1
+  Y3+  Y  1  0.69537500  0.30462500  0.00000000  1
+  Ag+  Ag  1  0.69046835  0.69046835  0.51947285  1
+  Ag+  Ag  1  0.30953165  0.30953165  0.48052715  1
+  W6+  W  1  0.21165527  0.21165527  0.97358051  1
+  W6+  W  1  0.78834473  0.78834473  0.02641949  1
+  W6+  W  1  0.16373826  0.83626174  0.50000000  1
+  W6+  W  1  0.83626174  0.16373826  0.50000000  1
+  O2-  O  1  0.10324732  0.35287318  0.75865634  1
+  O2-  O  1  0.89675268  0.64712682  0.24134366  1
+  O2-  O  1  0.64712682  0.89675268  0.24134366  1
+  O2-  O  1  0.35287318  0.10324732  0.75865634  1
+  O2-  O  1  0.21646559  0.68499321  0.64800330  1
+  O2-  O  1  0.78353441  0.31500679  0.35199670  1
+  O2-  O  1  0.31500679  0.78353441  0.35199670  1
+  O2-  O  1  0.68499321  0.21646559  0.64800330  1
+  O2-  O  1  0.95757671  0.69793589  0.90678909  1
+  O2-  O  1  0.04242329  0.30206411  0.09321091  1
+  O2-  O  1  0.30206411  0.04242329  0.09321091  1
+  O2-  O  1  0.69793589  0.95757671  0.90678909  1
+  O2-  O  1  0.97772471  0.97772471  0.66102008  1
+  O2-  O  1  0.02227529  0.02227529  0.33897992  1
+  O2-  O  1  0.55391195  0.55391195  0.85802498  1
+  O2-  O  1  0.44608805  0.44608805  0.14197502  1

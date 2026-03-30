@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_KLi6BiO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.45403494
+_cell_length_b   5.45403494
+_cell_length_c   5.45403541
+_cell_angle_alpha   101.52445096
+_cell_angle_beta   101.52445096
+_cell_angle_gamma   101.52444188
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KLi6BiO6
+_chemical_formula_sum   'K1 Li6 Bi1 O6'
+_cell_volume   150.83010228
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Li+  1.0
+  Bi5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.50000000  0.50000000  0.50000000  1
+  Li+  Li  1  0.34411118  0.65588882  0.00000000  1
+  Li+  Li  1  0.00000000  0.34411118  0.65588882  1
+  Li+  Li  1  0.34411118  0.00000000  0.65588882  1
+  Li+  Li  1  1.00000000  0.65588882  0.34411118  1
+  Li+  Li  1  0.65588882  0.34411118  0.00000000  1
+  Li+  Li  1  0.65588882  1.00000000  0.34411118  1
+  Bi5+  Bi  1  0.00000000  0.00000000  0.00000000  1
+  O2-  O  1  0.90805488  0.28060297  0.28060297  1
+  O2-  O  1  0.28060297  0.28060297  0.90805488  1
+  O2-  O  1  0.71939703  0.09194512  0.71939703  1
+  O2-  O  1  0.09194512  0.71939703  0.71939703  1
+  O2-  O  1  0.71939703  0.71939703  0.09194512  1
+  O2-  O  1  0.28060297  0.90805488  0.28060297  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_BaSeO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.67703233
+_cell_length_b   5.66271430
+_cell_length_c   6.83301069
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   107.08903909
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaSeO3
+_chemical_formula_sum   'Ba2 Se2 O6'
+_cell_volume   172.98025208
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Se4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.34194198  0.25000000  0.70652730  1
+  Ba2+  Ba  1  0.65805802  0.75000000  0.29347270  1
+  Se4+  Se  1  0.93335844  0.75000000  0.84164076  1
+  Se4+  Se  1  0.06664156  0.25000000  0.15835924  1
+  O2-  O  1  0.17660936  0.01506403  0.32245561  1
+  O2-  O  1  0.82339064  0.51506403  0.67754439  1
+  O2-  O  1  0.82339064  0.98493597  0.67754439  1
+  O2-  O  1  0.17660936  0.48493597  0.32245561  1
+  O2-  O  1  0.68553468  0.25000000  0.11608969  1
+  O2-  O  1  0.31446532  0.75000000  0.88391031  1

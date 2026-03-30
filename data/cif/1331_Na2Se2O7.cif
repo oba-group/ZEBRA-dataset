@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_Na2Se2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.94371100
+_cell_length_b   6.99480206
+_cell_length_c   7.05124373
+_cell_angle_alpha   65.83092592
+_cell_angle_beta   82.19876632
+_cell_angle_gamma   81.46868031
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2Se2O7
+_chemical_formula_sum   'Na4 Se4 O14'
+_cell_volume   307.93015618
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Se6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.35082700  0.73229300  0.39519700  1
+  Na+  Na  1  0.64917300  0.26770700  0.60480300  1
+  Na+  Na  1  0.07019600  0.25900200  0.23362400  1
+  Na+  Na  1  0.92980400  0.74099800  0.76637600  1
+  Se6+  Se  1  0.13995600  0.25183600  0.71893900  1
+  Se6+  Se  1  0.86004400  0.74816400  0.28106100  1
+  Se6+  Se  1  0.40394800  0.80478500  0.86154800  1
+  Se6+  Se  1  0.59605200  0.19521500  0.13845200  1
+  O2-  O  1  0.02911700  0.37033100  0.86765200  1
+  O2-  O  1  0.97088300  0.62966900  0.13234800  1
+  O2-  O  1  0.31546000  0.37070400  0.55098900  1
+  O2-  O  1  0.68454000  0.62929600  0.44901100  1
+  O2-  O  1  0.99127400  0.17339200  0.60775400  1
+  O2-  O  1  0.00872600  0.82660800  0.39224600  1
+  O2-  O  1  0.27067600  0.74675900  0.72241100  1
+  O2-  O  1  0.72932400  0.25324100  0.27758900  1
+  O2-  O  1  0.60581900  0.90447700  0.73443500  1
+  O2-  O  1  0.39418100  0.09552300  0.26556500  1
+  O2-  O  1  0.42310000  0.64353000  0.10404400  1
+  O2-  O  1  0.57690000  0.35647000  0.89595600  1
+  O2-  O  1  0.25222100  0.02112600  0.91505100  1
+  O2-  O  1  0.74777900  0.97887400  0.08494900  1

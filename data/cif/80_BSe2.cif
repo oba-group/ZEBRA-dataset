@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_BSe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.36332164
+_cell_length_b   11.12707417
+_cell_length_c   8.11719789
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   118.75991921
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BSe2
+_chemical_formula_sum   'B8 Se16'
+_cell_volume   583.02058885
+_cell_formula_units_Z   8
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  B3+  3.0
+  Se1.50-  -1.5
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  B3+  B  1  0.31580097  0.63374492  0.22711156  1
+  B3+  B  1  0.68419903  0.36625508  0.77288844  1
+  B3+  B  1  0.68419903  0.13374492  0.27288844  1
+  B3+  B  1  0.31580097  0.86625508  0.72711156  1
+  B3+  B  1  0.51858462  0.86746932  0.25214485  1
+  B3+  B  1  0.48141538  0.13253068  0.74785515  1
+  B3+  B  1  0.48141538  0.36746932  0.24785515  1
+  B3+  B  1  0.51858462  0.63253068  0.75214485  1
+  Se1.50-  Se  1  0.24403361  0.46349578  0.21489610  1
+  Se1.50-  Se  1  0.75596639  0.53650422  0.78510390  1
+  Se1.50-  Se  1  0.75596639  0.96349578  0.28510390  1
+  Se1.50-  Se  1  0.24403361  0.03650422  0.71489610  1
+  Se1.50-  Se  1  0.57570459  0.69548795  0.25881708  1
+  Se1.50-  Se  1  0.42429541  0.30451205  0.74118292  1
+  Se1.50-  Se  1  0.42429541  0.19548795  0.24118292  1
+  Se1.50-  Se  1  0.57570459  0.80451205  0.75881708  1
+  Se1.50-  Se  1  0.25806987  0.92632357  0.22073392  1
+  Se1.50-  Se  1  0.74193013  0.07367643  0.77926608  1
+  Se1.50-  Se  1  0.74193013  0.42632357  0.27926608  1
+  Se1.50-  Se  1  0.25806987  0.57367643  0.72073392  1
+  Se1.50-  Se  1  0.09659450  0.73932444  0.20179677  1
+  Se1.50-  Se  1  0.90340550  0.26067556  0.79820323  1
+  Se1.50-  Se  1  0.90340550  0.23932444  0.29820323  1
+  Se1.50-  Se  1  0.09659450  0.76067556  0.70179677  1

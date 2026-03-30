@@ -1,0 +1,51 @@
+# generated using pymatgen
+data_Ba2InBiSe5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.75485230
+_cell_length_b   9.75485230
+_cell_length_c   13.08623512
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   154.38992446
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2InBiSe5
+_chemical_formula_sum   'Ba4 In2 Bi2 Se10'
+_cell_volume   538.25171283
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  In3+  3.0
+  Bi3+  3.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.38649378  0.61350622  0.14570385  1
+  Ba2+  Ba  1  0.61350622  0.38649378  0.64570385  1
+  Ba2+  Ba  1  0.62855741  0.37144259  0.01901981  1
+  Ba2+  Ba  1  0.37144259  0.62855741  0.51901981  1
+  In3+  In  1  0.94145483  0.05854517  0.88748785  1
+  In3+  In  1  0.05854517  0.94145483  0.38748785  1
+  Bi3+  Bi  1  0.28402142  0.71597858  0.80935508  1
+  Bi3+  Bi  1  0.71597858  0.28402142  0.30935508  1
+  Se2-  Se  1  0.78420593  0.21579407  0.66222918  1
+  Se2-  Se  1  0.21579407  0.78420593  0.16222918  1
+  Se2-  Se  1  0.00430322  0.99569678  0.06109345  1
+  Se2-  Se  1  0.99569678  0.00430322  0.56109345  1
+  Se2-  Se  1  0.45254967  0.54745033  0.77227274  1
+  Se2-  Se  1  0.54745033  0.45254967  0.27227274  1
+  Se2-  Se  1  0.14029105  0.85970895  0.83012059  1
+  Se2-  Se  1  0.85970895  0.14029105  0.33012059  1
+  Se2-  Se  1  0.81128856  0.18871144  0.96713645  1
+  Se2-  Se  1  0.18871144  0.81128856  0.46713645  1

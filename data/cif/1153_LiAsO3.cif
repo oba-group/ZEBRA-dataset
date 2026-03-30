@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiAsO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.51128769
+_cell_length_b   5.51128769
+_cell_length_c   5.51128750
+_cell_angle_alpha   52.18349961
+_cell_angle_beta   52.18349955
+_cell_angle_gamma   52.18350595
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiAsO3
+_chemical_formula_sum   'Li2 As2 O6'
+_cell_volume   96.62911504
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  As5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.13320188  0.13320188  0.13320188  1
+  Li+  Li  1  0.86679812  0.86679812  0.86679812  1
+  As5+  As  1  0.33861577  0.33861577  0.33861577  1
+  As5+  As  1  0.66138423  0.66138423  0.66138423  1
+  O2-  O  1  0.55003220  0.93526181  0.29466836  1
+  O2-  O  1  0.29466836  0.55003220  0.93526181  1
+  O2-  O  1  0.06473819  0.70533164  0.44996780  1
+  O2-  O  1  0.44996780  0.06473819  0.70533164  1
+  O2-  O  1  0.70533164  0.44996780  0.06473819  1
+  O2-  O  1  0.93526181  0.29466836  0.55003220  1

@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_GeS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   11.81526564
+_cell_length_b   6.83898455
+_cell_length_c   12.70201806
+_cell_angle_alpha   66.77493018
+_cell_angle_beta   32.13525547
+_cell_angle_gamma   81.08981435
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GeS2
+_chemical_formula_sum   'Ge6 S12'
+_cell_volume   466.84280141
+_cell_formula_units_Z   6
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ge4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge4+  Ge  1  0.26605725  0.73803768  0.01003272  1
+  Ge4+  Ge  1  0.23996728  0.26412765  0.98394275  1
+  Ge4+  Ge  1  0.26412765  0.23996728  0.51196232  1
+  Ge4+  Ge  1  0.73803768  0.26605725  0.98587235  1
+  Ge4+  Ge  1  0.24150186  0.24150186  0.25849814  1
+  Ge4+  Ge  1  0.99150186  0.99150186  0.00849814  1
+  S2-  S  1  0.01755235  0.07382142  0.33311468  1
+  S2-  S  1  0.91688532  0.67448845  0.23244765  1
+  S2-  S  1  0.21938465  0.58185372  0.24024842  1
+  S2-  S  1  0.00975158  0.29148679  0.03061535  1
+  S2-  S  1  0.07382142  0.01755235  0.57551155  1
+  S2-  S  1  0.67448845  0.91688532  0.17617858  1
+  S2-  S  1  0.48292481  0.61515025  0.76045803  1
+  S2-  S  1  0.48954197  0.10853309  0.76707519  1
+  S2-  S  1  0.58185372  0.21938465  0.95851321  1
+  S2-  S  1  0.29148679  0.00975158  0.66814628  1
+  S2-  S  1  0.10853309  0.48954197  0.63484975  1
+  S2-  S  1  0.61515025  0.48292481  0.14146691  1

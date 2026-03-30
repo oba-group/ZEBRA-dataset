@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_ZnMoO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.61838138
+_cell_length_b   5.67741023
+_cell_length_c   4.88283819
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.18997371
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnMoO4
+_chemical_formula_sum   'Zn2 Mo2 O8'
+_cell_volume   128.02949005
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Zn2+  2.0
+  Mo6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn2+  Zn  1  0.50000000  0.67750676  0.25000000  1
+  Zn2+  Zn  1  0.50000000  0.32249324  0.75000000  1
+  Mo6+  Mo  1  0.00000000  0.81557127  0.75000000  1
+  Mo6+  Mo  1  0.00000000  0.18442873  0.25000000  1
+  O2-  O  1  0.73915615  0.62061169  0.59408724  1
+  O2-  O  1  0.26084385  0.62061169  0.90591276  1
+  O2-  O  1  0.26084385  0.37938831  0.40591276  1
+  O2-  O  1  0.73915615  0.37938831  0.09408724  1
+  O2-  O  1  0.22120667  0.89211286  0.43168454  1
+  O2-  O  1  0.77879333  0.89211286  0.06831546  1
+  O2-  O  1  0.77879333  0.10788714  0.56831546  1
+  O2-  O  1  0.22120667  0.10788714  0.93168454  1

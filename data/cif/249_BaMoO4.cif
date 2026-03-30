@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_BaMoO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.50776004
+_cell_length_b   7.50776004
+_cell_length_c   7.50776004
+_cell_angle_alpha   136.15401793
+_cell_angle_beta   136.15401793
+_cell_angle_gamma   63.74231080
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaMoO4
+_chemical_formula_sum   'Ba2 Mo2 O8'
+_cell_volume   200.39002035
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Mo6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.75000000  0.25000000  0.50000000  1
+  Ba2+  Ba  1  0.00000000  0.00000000  0.00000000  1
+  Mo6+  Mo  1  0.25000000  0.75000000  0.50000000  1
+  Mo6+  Mo  1  0.50000000  0.50000000  0.00000000  1
+  O2-  O  1  0.29526966  0.90615912  0.85830505  1
+  O2-  O  1  0.04785407  0.43696461  0.14169495  1
+  O2-  O  1  0.18696461  0.54526966  0.88911053  1
+  O2-  O  1  0.65615912  0.29785407  0.11088947  1
+  O2-  O  1  0.45473034  0.34384088  0.64169495  1
+  O2-  O  1  0.70214593  0.81303539  0.35830505  1
+  O2-  O  1  0.56303539  0.70473034  0.61088947  1
+  O2-  O  1  0.09384088  0.95214593  0.38911053  1

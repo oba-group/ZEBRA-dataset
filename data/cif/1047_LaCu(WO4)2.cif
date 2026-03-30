@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_LaCu(WO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.20478784
+_cell_length_b   7.42035821
+_cell_length_c   7.58478997
+_cell_angle_alpha   114.29849639
+_cell_angle_beta   115.53956959
+_cell_angle_gamma   91.45560087
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaCu(WO4)2
+_chemical_formula_sum   'La2 Cu2 W4 O16'
+_cell_volume   323.16513140
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  La3+  3.0
+  Cu+  1.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La3+  La  1  0.18102081  0.28357203  0.45693012  1
+  La3+  La  1  0.81897919  0.71642797  0.54306988  1
+  Cu+  Cu  1  0.77416993  0.32985554  0.04387572  1
+  Cu+  Cu  1  0.22583007  0.67014446  0.95612428  1
+  W6+  W  1  0.72927112  0.70372394  0.96365777  1
+  W6+  W  1  0.35527295  0.89999876  0.71507489  1
+  W6+  W  1  0.27072888  0.29627606  0.03634223  1
+  W6+  W  1  0.64472705  0.10000124  0.28492511  1
+  O2-  O  1  0.54000478  0.46995993  0.73622194  1
+  O2-  O  1  0.45999522  0.53004007  0.26377806  1
+  O2-  O  1  0.05047905  0.30924921  0.09346601  1
+  O2-  O  1  0.94952095  0.69075079  0.90653399  1
+  O2-  O  1  0.19782997  0.36378086  0.81494399  1
+  O2-  O  1  0.80217003  0.63621914  0.18505601  1
+  O2-  O  1  0.82291598  0.35433672  0.44458539  1
+  O2-  O  1  0.17708402  0.64566328  0.55541461  1
+  O2-  O  1  0.61416406  0.83242078  0.74489630  1
+  O2-  O  1  0.38583594  0.16757922  0.25510370  1
+  O2-  O  1  0.47726462  0.82563986  0.00398737  1
+  O2-  O  1  0.52273538  0.17436014  0.99601263  1
+  O2-  O  1  0.14494814  0.99432661  0.80589722  1
+  O2-  O  1  0.85505186  0.00567339  0.19410278  1
+  O2-  O  1  0.29610275  0.99318533  0.52319668  1
+  O2-  O  1  0.70389725  0.00681467  0.47680332  1

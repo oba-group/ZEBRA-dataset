@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_CsYZnSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.13328508
+_cell_length_b   8.13328508
+_cell_length_c   10.80145894
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   150.79674787
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsYZnSe3
+_chemical_formula_sum   'Cs2 Y2 Zn2 Se6'
+_cell_volume   348.62090130
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Y3+  3.0
+  Zn2+  2.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.74282378  0.25717622  0.25000000  1
+  Cs+  Cs  1  0.25717622  0.74282378  0.75000000  1
+  Y3+  Y  1  0.00000000  0.00000000  0.00000000  1
+  Y3+  Y  1  0.00000000  0.00000000  0.50000000  1
+  Zn2+  Zn  1  0.46200828  0.53799172  0.25000000  1
+  Zn2+  Zn  1  0.53799172  0.46200828  0.75000000  1
+  Se2-  Se  1  0.38166822  0.61833178  0.06021330  1
+  Se2-  Se  1  0.94400344  0.05599656  0.75000000  1
+  Se2-  Se  1  0.38166822  0.61833178  0.43978670  1
+  Se2-  Se  1  0.05599656  0.94400344  0.25000000  1
+  Se2-  Se  1  0.61833178  0.38166822  0.93978670  1
+  Se2-  Se  1  0.61833178  0.38166822  0.56021330  1

@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_SrBiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.93791100
+_cell_length_b   6.13501933
+_cell_length_c   10.36533885
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   125.01740999
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrBiO3
+_chemical_formula_sum   'Sr4 Bi4 O12'
+_cell_volume   309.24679674
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Bi4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.76637405  0.44786648  0.75069138  1
+  Sr2+  Sr  1  0.23362595  0.94786648  0.74930862  1
+  Sr2+  Sr  1  0.23362595  0.55213352  0.24930862  1
+  Sr2+  Sr  1  0.76637405  0.05213352  0.25069138  1
+  Bi4+  Bi  1  0.00000000  0.00000000  0.00000000  1
+  Bi4+  Bi  1  0.00000000  0.50000000  0.50000000  1
+  Bi4+  Bi  1  0.50000000  0.00000000  0.50000000  1
+  Bi4+  Bi  1  0.50000000  0.50000000  0.00000000  1
+  O2-  O  1  0.24891836  0.21326253  0.93895291  1
+  O2-  O  1  0.75108164  0.71326253  0.56104709  1
+  O2-  O  1  0.75108164  0.78673747  0.06104709  1
+  O2-  O  1  0.24891836  0.28673747  0.43895291  1
+  O2-  O  1  0.15518119  0.69478404  0.94455309  1
+  O2-  O  1  0.84481881  0.19478404  0.55544691  1
+  O2-  O  1  0.84481881  0.30521596  0.05544691  1
+  O2-  O  1  0.15518119  0.80521596  0.44455309  1
+  O2-  O  1  0.36961659  0.54446226  0.76060164  1
+  O2-  O  1  0.63038341  0.04446226  0.73939836  1
+  O2-  O  1  0.63038341  0.45553774  0.23939836  1
+  O2-  O  1  0.36961659  0.95553774  0.26060164  1

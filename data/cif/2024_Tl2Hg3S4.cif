@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Tl2Hg3S4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.62915558
+_cell_length_b   6.62915558
+_cell_length_c   12.84861408
+_cell_angle_alpha   111.66309276
+_cell_angle_beta   111.66309276
+_cell_angle_gamma   60.67127003
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tl2Hg3S4
+_chemical_formula_sum   'Tl4 Hg6 S8'
+_cell_volume   444.96885346
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Tl+  1.0
+  Hg2+  2.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl+  Tl  1  0.90562077  0.74537061  0.94989720  1
+  Tl+  Tl  1  0.25462939  0.09437923  0.55010280  1
+  Tl+  Tl  1  0.09437923  0.25462939  0.05010280  1
+  Tl+  Tl  1  0.74537061  0.90562077  0.44989720  1
+  Hg2+  Hg  1  0.87319855  0.12680145  0.25000000  1
+  Hg2+  Hg  1  0.12680145  0.87319855  0.75000000  1
+  Hg2+  Hg  1  0.44425505  0.67549913  0.15067539  1
+  Hg2+  Hg  1  0.32450087  0.55574495  0.34932461  1
+  Hg2+  Hg  1  0.55574495  0.32450087  0.84932461  1
+  Hg2+  Hg  1  0.67549913  0.44425505  0.65067539  1
+  S2-  S  1  0.29005069  0.07462471  0.25758663  1
+  S2-  S  1  0.92537529  0.70994931  0.24241337  1
+  S2-  S  1  0.70994931  0.92537529  0.74241337  1
+  S2-  S  1  0.07462471  0.29005069  0.75758663  1
+  S2-  S  1  0.73864776  0.44319577  0.42887814  1
+  S2-  S  1  0.55680423  0.26135224  0.07112186  1
+  S2-  S  1  0.26135224  0.55680423  0.57112186  1
+  S2-  S  1  0.44319577  0.73864776  0.92887814  1

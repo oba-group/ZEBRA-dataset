@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_KTiPS5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.52070743
+_cell_length_b   9.52070743
+_cell_length_c   6.40714883
+_cell_angle_alpha   97.73790945
+_cell_angle_beta   97.73790945
+_cell_angle_gamma   43.65529050
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KTiPS5
+_chemical_formula_sum   'K2 Ti2 P2 S10'
+_cell_volume   396.67578486
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Ti4+  4.0
+  P5+  5.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.27352050  0.27352050  0.77570881  1
+  K+  K  1  0.72647950  0.72647950  0.22429119  1
+  Ti4+  Ti  1  0.27361422  0.72638578  0.00000000  1
+  Ti4+  Ti  1  0.72638578  0.27361422  0.00000000  1
+  P5+  P  1  0.13272150  0.13272150  0.21809030  1
+  P5+  P  1  0.86727850  0.86727850  0.78190970  1
+  S2-  S  1  0.91427241  0.91427241  0.10097099  1
+  S2-  S  1  0.43634122  0.43634122  0.17119377  1
+  S2-  S  1  0.68103258  0.14954898  0.66532743  1
+  S2-  S  1  0.08572759  0.08572759  0.89902901  1
+  S2-  S  1  0.31896742  0.85045102  0.33467257  1
+  S2-  S  1  0.14954898  0.68103258  0.66532743  1
+  S2-  S  1  0.56365878  0.56365878  0.82880623  1
+  S2-  S  1  0.24656488  0.24656488  0.26289009  1
+  S2-  S  1  0.85045102  0.31896742  0.33467257  1
+  S2-  S  1  0.75343512  0.75343512  0.73710991  1

@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_YTl(WO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.49293864
+_cell_length_b   7.49293864
+_cell_length_c   7.40313398
+_cell_angle_alpha   117.58834555
+_cell_angle_beta   117.58834555
+_cell_angle_gamma   88.74892608
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YTl(WO4)2
+_chemical_formula_sum   'Y2 Tl2 W4 O16'
+_cell_volume   316.52656621
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Y3+  3.0
+  Tl+  1.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y3+  Y  1  0.22635599  0.77364401  0.75000000  1
+  Y3+  Y  1  0.77364401  0.22635599  0.25000000  1
+  Tl+  Tl  1  0.79050162  0.20949838  0.75000000  1
+  Tl+  Tl  1  0.20949838  0.79050162  0.25000000  1
+  W6+  W  1  0.29965255  0.30786756  0.77569188  1
+  W6+  W  1  0.70034745  0.69213244  0.22430812  1
+  W6+  W  1  0.69213244  0.70034745  0.72430812  1
+  W6+  W  1  0.30786756  0.29965255  0.27569188  1
+  O2-  O  1  0.37932290  0.24247270  0.55629855  1
+  O2-  O  1  0.62067710  0.75752730  0.44370145  1
+  O2-  O  1  0.75752730  0.62067710  0.94370145  1
+  O2-  O  1  0.24247270  0.37932290  0.05629855  1
+  O2-  O  1  0.62330806  0.93777362  0.87672902  1
+  O2-  O  1  0.37669194  0.06222638  0.12327098  1
+  O2-  O  1  0.06222638  0.37669194  0.62327098  1
+  O2-  O  1  0.93777362  0.62330806  0.37672902  1
+  O2-  O  1  0.41129130  0.63042571  0.96833435  1
+  O2-  O  1  0.58870870  0.36957429  0.03166565  1
+  O2-  O  1  0.36957429  0.58870870  0.53166565  1
+  O2-  O  1  0.63042571  0.41129130  0.46833435  1
+  O2-  O  1  0.21499366  0.04383309  0.68927475  1
+  O2-  O  1  0.78500634  0.95616691  0.31072525  1
+  O2-  O  1  0.95616691  0.78500634  0.81072525  1
+  O2-  O  1  0.04383309  0.21499366  0.18927475  1

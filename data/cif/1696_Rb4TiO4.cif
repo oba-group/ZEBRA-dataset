@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Rb4TiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.66994611
+_cell_length_b   6.70703148
+_cell_length_c   9.90263942
+_cell_angle_alpha   71.98852327
+_cell_angle_beta   79.43276574
+_cell_angle_gamma   66.41398410
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb4TiO4
+_chemical_formula_sum   'Rb8 Ti2 O8'
+_cell_volume   385.19021242
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  Ti4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.24562106  0.76854878  0.03134554  1
+  Rb+  Rb  1  0.27784189  0.50995815  0.43854322  1
+  Rb+  Rb  1  0.24758285  0.41327233  0.84056634  1
+  Rb+  Rb  1  0.21894802  0.96349101  0.62196558  1
+  Rb+  Rb  1  0.78105198  0.03650899  0.37803442  1
+  Rb+  Rb  1  0.75241715  0.58672767  0.15943366  1
+  Rb+  Rb  1  0.72215811  0.49004185  0.56145678  1
+  Rb+  Rb  1  0.75437894  0.23145122  0.96865446  1
+  Ti4+  Ti  1  0.26962057  0.15743099  0.24751780  1
+  Ti4+  Ti  1  0.73037943  0.84256901  0.75248220  1
+  O2-  O  1  0.12281508  0.16858307  0.09962827  1
+  O2-  O  1  0.04871075  0.29203547  0.37401662  1
+  O2-  O  1  0.44761311  0.33063224  0.18874181  1
+  O2-  O  1  0.56024523  0.13674502  0.65543200  1
+  O2-  O  1  0.43975477  0.86325498  0.34456800  1
+  O2-  O  1  0.55238689  0.66936776  0.81125819  1
+  O2-  O  1  0.95128925  0.70796453  0.62598338  1
+  O2-  O  1  0.87718492  0.83141693  0.90037173  1

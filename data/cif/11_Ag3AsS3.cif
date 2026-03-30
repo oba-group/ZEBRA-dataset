@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_Ag3AsS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.67664306
+_cell_length_b   6.67664306
+_cell_length_c   16.44186382
+_cell_angle_alpha   108.00369562
+_cell_angle_beta   108.00369562
+_cell_angle_gamma   55.76548138
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ag3AsS3
+_chemical_formula_sum   'Ag12 As4 S12'
+_cell_volume   567.69806157
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ag+  1.0
+  As3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag+  Ag  1  0.46486761  0.87933584  0.78114582  1
+  Ag+  Ag  1  0.12066416  0.53513239  0.71885418  1
+  Ag+  Ag  1  0.78135871  0.17624092  0.86430005  1
+  Ag+  Ag  1  0.21864129  0.82375908  0.13569995  1
+  Ag+  Ag  1  0.68740644  0.05022894  0.06347987  1
+  Ag+  Ag  1  0.05022894  0.68740644  0.56347987  1
+  Ag+  Ag  1  0.53513239  0.12066416  0.21885418  1
+  Ag+  Ag  1  0.94977106  0.31259356  0.43652013  1
+  Ag+  Ag  1  0.82375908  0.21864129  0.63569995  1
+  Ag+  Ag  1  0.31259356  0.94977106  0.93652013  1
+  Ag+  Ag  1  0.87933584  0.46486761  0.28114582  1
+  Ag+  Ag  1  0.17624092  0.78135871  0.36430005  1
+  As3+  As  1  0.13474185  0.51199967  0.93267766  1
+  As3+  As  1  0.48800033  0.86525815  0.56732234  1
+  As3+  As  1  0.51199967  0.13474185  0.43267766  1
+  As3+  As  1  0.86525815  0.48800033  0.06732234  1
+  S2-  S  1  0.12540660  0.23329434  0.58565216  1
+  S2-  S  1  0.05371463  0.24980969  0.82154371  1
+  S2-  S  1  0.45237290  0.64220397  0.63580308  1
+  S2-  S  1  0.35779603  0.54762710  0.86419692  1
+  S2-  S  1  0.75019031  0.94628537  0.67845629  1
+  S2-  S  1  0.54762710  0.35779603  0.36419692  1
+  S2-  S  1  0.64220397  0.45237290  0.13580308  1
+  S2-  S  1  0.94628537  0.75019031  0.17845629  1
+  S2-  S  1  0.23329434  0.12540660  0.08565216  1
+  S2-  S  1  0.76670566  0.87459340  0.91434784  1
+  S2-  S  1  0.87459340  0.76670566  0.41434784  1
+  S2-  S  1  0.24980969  0.05371463  0.32154371  1

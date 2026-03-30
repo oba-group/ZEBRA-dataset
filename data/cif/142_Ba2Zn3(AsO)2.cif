@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ba2Zn3(AsO)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.28502549
+_cell_length_b   10.28502549
+_cell_length_c   10.28502549
+_cell_angle_alpha   156.88752583
+_cell_angle_beta   156.88752583
+_cell_angle_gamma   32.91558177
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2Zn3(AsO)2
+_chemical_formula_sum   'Ba2 Zn3 As2 O2'
+_cell_volume   167.49359579
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Zn2+  2.0
+  As3-  -3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.58983331  0.58983331  0.00000000  1
+  Ba2+  Ba  1  0.41016669  0.41016669  0.00000000  1
+  Zn2+  Zn  1  0.00000000  0.00000000  0.00000000  1
+  Zn2+  Zn  1  0.25000000  0.75000000  0.50000000  1
+  Zn2+  Zn  1  0.75000000  0.25000000  0.50000000  1
+  As3-  As  1  0.17508377  0.17508377  0.00000000  1
+  As3-  As  1  0.82491623  0.82491623  0.00000000  1
+  O2-  O  1  0.50000000  0.00000000  0.50000000  1
+  O2-  O  1  0.00000000  0.50000000  0.50000000  1

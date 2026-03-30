@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Ga2S3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.40044386
+_cell_length_b   6.40044386
+_cell_length_c   6.99224937
+_cell_angle_alpha   116.53868736
+_cell_angle_beta   116.53868736
+_cell_angle_gamma   59.82842448
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ga2S3
+_chemical_formula_sum   'Ga4 S6'
+_cell_volume   212.20030369
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ga3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga3+  Ga  1  0.26911728  0.13605295  0.61942758  1
+  Ga3+  Ga  1  0.13605295  0.26911728  0.11942758  1
+  Ga3+  Ga  1  0.64037791  0.44683216  0.62833286  1
+  Ga3+  Ga  1  0.44683216  0.64037791  0.12833286  1
+  S2-  S  1  0.24364370  0.43780304  0.50533439  1
+  S2-  S  1  0.43780304  0.24364370  0.00533439  1
+  S2-  S  1  0.59416075  0.76160881  0.51336277  1
+  S2-  S  1  0.76160881  0.59416075  0.01336277  1
+  S2-  S  1  0.08290652  0.90949489  0.98254239  1
+  S2-  S  1  0.90949489  0.08290652  0.48254239  1

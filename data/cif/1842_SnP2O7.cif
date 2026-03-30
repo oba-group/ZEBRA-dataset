@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_SnP2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.10185137
+_cell_length_b   6.80837687
+_cell_length_c   8.48378936
+_cell_angle_alpha   68.18332399
+_cell_angle_beta   89.14027713
+_cell_angle_gamma   89.02527065
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SnP2O7
+_chemical_formula_sum   'Sn2 P4 O14'
+_cell_volume   273.52946705
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sn4+  4.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn4+  Sn  1  0.24288634  0.21377915  0.73271147  1
+  Sn4+  Sn  1  0.75711366  0.78622085  0.26728853  1
+  P5+  P  1  0.24959997  0.11588530  0.16192109  1
+  P5+  P  1  0.27484459  0.44766605  0.31578284  1
+  P5+  P  1  0.72515541  0.55233395  0.68421716  1
+  P5+  P  1  0.75040003  0.88411470  0.83807891  1
+  O2-  O  1  0.16923058  0.28447093  0.48123155  1
+  O2-  O  1  0.03809704  0.94080492  0.79452121  1
+  O2-  O  1  0.09673583  0.64025683  0.23764990  1
+  O2-  O  1  0.28362775  0.33959662  0.17849660  1
+  O2-  O  1  0.32506488  0.16012068  0.97888985  1
+  O2-  O  1  0.43547569  0.95755661  0.28750491  1
+  O2-  O  1  0.44246733  0.49096213  0.66939106  1
+  O2-  O  1  0.55753267  0.50903787  0.33060894  1
+  O2-  O  1  0.56452431  0.04244339  0.71249509  1
+  O2-  O  1  0.67493512  0.83987932  0.02111015  1
+  O2-  O  1  0.71637225  0.66040338  0.82150340  1
+  O2-  O  1  0.90326417  0.35974317  0.76235010  1
+  O2-  O  1  0.96190296  0.05919508  0.20547879  1
+  O2-  O  1  0.83076942  0.71552907  0.51876845  1

@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_Rb2LiAsO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.55346884
+_cell_length_b   6.55346884
+_cell_length_c   7.84798477
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   127.41415276
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2LiAsO4
+_chemical_formula_sum   'Rb4 Li2 As2 O8'
+_cell_volume   267.71075428
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  Li+  1.0
+  As5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.94197554  0.05802446  0.84939325  1
+  Rb+  Rb  1  0.05802446  0.94197554  0.34939325  1
+  Rb+  Rb  1  0.39760102  0.60239898  0.49694448  1
+  Rb+  Rb  1  0.60239898  0.39760102  0.99694448  1
+  Li+  Li  1  0.20357244  0.79642756  0.76900320  1
+  Li+  Li  1  0.79642756  0.20357244  0.26900320  1
+  As5+  As  1  0.31222956  0.68777044  0.05561661  1
+  As5+  As  1  0.68777044  0.31222956  0.55561661  1
+  O2-  O  1  0.11985437  0.40105758  0.16130070  1
+  O2-  O  1  0.88014563  0.59894242  0.66130070  1
+  O2-  O  1  0.36697691  0.63302309  0.85176275  1
+  O2-  O  1  0.63302309  0.36697691  0.35176275  1
+  O2-  O  1  0.59894242  0.88014563  0.16130070  1
+  O2-  O  1  0.40105758  0.11985437  0.66130070  1
+  O2-  O  1  0.83322302  0.16677698  0.52557830  1
+  O2-  O  1  0.16677698  0.83322302  0.02557830  1

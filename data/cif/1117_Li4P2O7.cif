@@ -1,0 +1,58 @@
+# generated using pymatgen
+data_Li4P2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.19606370
+_cell_length_b   7.11810583
+_cell_length_c   8.56434595
+_cell_angle_alpha   76.91841321
+_cell_angle_beta   89.99195873
+_cell_angle_gamma   68.88328360
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li4P2O7
+_chemical_formula_sum   'Li8 P4 O14'
+_cell_volume   286.66527450
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.74462407  0.14455535  0.98867415  1
+  Li+  Li  1  0.25537593  0.85544465  0.01132585  1
+  Li+  Li  1  0.39630394  0.58628722  0.75457443  1
+  Li+  Li  1  0.60369606  0.41371278  0.24542557  1
+  Li+  Li  1  0.02761174  0.32622409  0.79104586  1
+  Li+  Li  1  0.97238826  0.67377591  0.20895414  1
+  Li+  Li  1  0.05334063  0.24609345  0.44988394  1
+  Li+  Li  1  0.94665937  0.75390655  0.55011606  1
+  P5+  P  1  0.57237882  0.21510330  0.63080611  1
+  P5+  P  1  0.42762118  0.78489670  0.36919389  1
+  P5+  P  1  0.78482462  0.77777126  0.84605719  1
+  P5+  P  1  0.21517538  0.22222874  0.15394281  1
+  O2-  O  1  0.51737538  0.74065439  0.87484296  1
+  O2-  O  1  0.00925143  0.60153882  0.79272621  1
+  O2-  O  1  0.99074857  0.39846118  0.20727379  1
+  O2-  O  1  0.88315508  0.84917843  0.98284230  1
+  O2-  O  1  0.73672107  0.74262214  0.37684864  1
+  O2-  O  1  0.26327893  0.25737786  0.62315136  1
+  O2-  O  1  0.31785395  0.72632650  0.52922794  1
+  O2-  O  1  0.68214605  0.27367350  0.47077206  1
+  O2-  O  1  0.33786006  0.70253493  0.23560359  1
+  O2-  O  1  0.66213994  0.29746507  0.76439641  1
+  O2-  O  1  0.73469719  0.96183700  0.68196223  1
+  O2-  O  1  0.26530281  0.03816300  0.31803777  1
+  O2-  O  1  0.11684492  0.15082157  0.01715770  1
+  O2-  O  1  0.48262462  0.25934561  0.12515704  1

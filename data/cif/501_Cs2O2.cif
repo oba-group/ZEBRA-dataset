@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Cs2O2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.34445182
+_cell_length_b   5.34445182
+_cell_length_c   5.34445182
+_cell_angle_alpha   132.67477054
+_cell_angle_beta   106.99796925
+_cell_angle_gamma   91.70916863
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2O2
+_chemical_formula_sum   'Cs2 O2'
+_cell_volume   101.53149318
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs0+  0.0
+  O0+  0.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs0+  Cs  1  0.75440933  0.25440933  0.50000000  1
+  Cs0+  Cs  1  0.24559067  0.74559067  0.50000000  1
+  O0+  O  1  0.11741786  0.00000000  0.11741786  1
+  O0+  O  1  0.88258214  0.00000000  0.88258214  1

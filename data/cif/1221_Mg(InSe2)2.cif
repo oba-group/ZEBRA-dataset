@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_Mg(InSe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.07361935
+_cell_length_b   8.17090322
+_cell_length_c   13.53420381
+_cell_angle_alpha   98.83784822
+_cell_angle_beta   95.09976432
+_cell_angle_gamma   89.99867843
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg(InSe2)2
+_chemical_formula_sum   'Mg4 In8 Se16'
+_cell_volume   769.82676822
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Mg2+  2.0
+  In3+  3.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg2+  Mg  1  0.24885859  0.37385770  0.00075856  1
+  Mg2+  Mg  1  0.13272676  0.19844990  0.29765730  1
+  Mg2+  Mg  1  0.75114141  0.62614230  0.99924144  1
+  Mg2+  Mg  1  0.86727324  0.80155010  0.70234270  1
+  In3+  In  1  0.23912598  0.87644136  0.99976572  1
+  In3+  In  1  0.13917930  0.69883204  0.29642674  1
+  In3+  In  1  0.62990017  0.44401919  0.29445485  1
+  In3+  In  1  0.76087402  0.12355864  0.00023428  1
+  In3+  In  1  0.86082070  0.30116796  0.70357326  1
+  In3+  In  1  0.62958045  0.95359285  0.29867794  1
+  In3+  In  1  0.37041955  0.04640715  0.70132206  1
+  In3+  In  1  0.37009983  0.55598081  0.70554515  1
+  Se2-  Se  1  0.18575719  0.28076942  0.61912578  1
+  Se2-  Se  1  0.10670188  0.15621532  0.10686775  1
+  Se2-  Se  1  0.18241293  0.77837820  0.61835314  1
+  Se2-  Se  1  0.09872864  0.64604725  0.10345321  1
+  Se2-  Se  1  0.89329812  0.84378468  0.89313225  1
+  Se2-  Se  1  0.68690300  0.53262922  0.61902740  1
+  Se2-  Se  1  0.81424281  0.71923058  0.38087422  1
+  Se2-  Se  1  0.60067005  0.40225648  0.10113478  1
+  Se2-  Se  1  0.90127136  0.35395275  0.89654679  1
+  Se2-  Se  1  0.68912239  0.02671909  0.61740754  1
+  Se2-  Se  1  0.81758707  0.22162180  0.38164686  1
+  Se2-  Se  1  0.59912786  0.89803044  0.10422013  1
+  Se2-  Se  1  0.40087214  0.10196956  0.89577987  1
+  Se2-  Se  1  0.31087761  0.97328091  0.38259246  1
+  Se2-  Se  1  0.39932995  0.59774352  0.89886522  1
+  Se2-  Se  1  0.31309700  0.46737078  0.38097260  1

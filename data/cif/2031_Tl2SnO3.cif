@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Tl2SnO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.18586141
+_cell_length_b   3.24205839
+_cell_length_c   12.45380228
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tl2SnO3
+_chemical_formula_sum   'Tl8 Sn4 O12'
+_cell_volume   411.26387346
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Tl+  1.0
+  Sn4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl+  Tl  1  0.13420796  0.75000000  0.89537835  1
+  Tl+  Tl  1  0.86579204  0.25000000  0.10462165  1
+  Tl+  Tl  1  0.63420796  0.75000000  0.60462165  1
+  Tl+  Tl  1  0.36579204  0.25000000  0.39537835  1
+  Tl+  Tl  1  0.29366085  0.75000000  0.65217395  1
+  Tl+  Tl  1  0.70633915  0.25000000  0.34782605  1
+  Tl+  Tl  1  0.79366085  0.75000000  0.84782605  1
+  Tl+  Tl  1  0.20633915  0.25000000  0.15217395  1
+  Sn4+  Sn  1  0.46084604  0.25000000  0.88913366  1
+  Sn4+  Sn  1  0.53915396  0.75000000  0.11086634  1
+  Sn4+  Sn  1  0.96084604  0.25000000  0.61086634  1
+  Sn4+  Sn  1  0.03915396  0.75000000  0.38913366  1
+  O2-  O  1  0.39197199  0.75000000  0.98989836  1
+  O2-  O  1  0.60802801  0.25000000  0.01010164  1
+  O2-  O  1  0.89197199  0.75000000  0.51010164  1
+  O2-  O  1  0.10802801  0.25000000  0.48989836  1
+  O2-  O  1  0.04476252  0.75000000  0.69211525  1
+  O2-  O  1  0.95523748  0.25000000  0.30788475  1
+  O2-  O  1  0.54476252  0.75000000  0.80788475  1
+  O2-  O  1  0.45523748  0.25000000  0.19211525  1
+  O2-  O  1  0.28746427  0.25000000  0.80794174  1
+  O2-  O  1  0.71253573  0.75000000  0.19205826  1
+  O2-  O  1  0.78746427  0.25000000  0.69205826  1
+  O2-  O  1  0.21253573  0.75000000  0.30794174  1

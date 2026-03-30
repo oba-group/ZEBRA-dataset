@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_PbSeO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.91312403
+_cell_length_b   7.38613527
+_cell_length_c   8.70582799
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   127.08767361
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PbSeO4
+_chemical_formula_sum   'Pb4 Se4 O16'
+_cell_volume   354.60816288
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Pb4+  4.0
+  Se4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pb4+  Pb  1  0.18955825  0.64761539  0.28324497  1
+  Pb4+  Pb  1  0.81044175  0.14761539  0.21675503  1
+  Pb4+  Pb  1  0.81044175  0.35238461  0.71675503  1
+  Pb4+  Pb  1  0.18955825  0.85238461  0.78324497  1
+  Se4+  Se  1  0.68750596  0.66405106  0.30512777  1
+  Se4+  Se  1  0.31249404  0.16405106  0.19487223  1
+  Se4+  Se  1  0.31249404  0.33594894  0.69487223  1
+  Se4+  Se  1  0.68750596  0.83594894  0.80512777  1
+  O2-  O  1  0.40293757  0.70780116  0.11639952  1
+  O2-  O  1  0.59706243  0.20780116  0.38360048  1
+  O2-  O  1  0.59706243  0.29219884  0.88360048  1
+  O2-  O  1  0.40293757  0.79219884  0.61639952  1
+  O2-  O  1  0.65274163  0.60825674  0.47466200  1
+  O2-  O  1  0.34725837  0.10825674  0.02533800  1
+  O2-  O  1  0.34725837  0.39174326  0.52533800  1
+  O2-  O  1  0.65274163  0.89174326  0.97466200  1
+  O2-  O  1  0.81735790  0.99788703  0.76345863  1
+  O2-  O  1  0.18264210  0.49788703  0.73654137  1
+  O2-  O  1  0.18264210  0.00211297  0.23654137  1
+  O2-  O  1  0.81735790  0.50211297  0.26345863  1
+  O2-  O  1  0.87046922  0.65531212  0.88453438  1
+  O2-  O  1  0.12953078  0.15531212  0.61546562  1
+  O2-  O  1  0.12953078  0.34468788  0.11546562  1
+  O2-  O  1  0.87046922  0.84468788  0.38453438  1

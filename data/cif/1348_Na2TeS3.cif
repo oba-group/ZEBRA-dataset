@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Na2TeS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.69082732
+_cell_length_b   12.04287374
+_cell_length_c   8.20187323
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   92.18703508
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2TeS3
+_chemical_formula_sum   'Na8 Te4 S12'
+_cell_volume   561.69703109
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Te4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.25614074  0.75755944  0.87079866  1
+  Na+  Na  1  0.74385926  0.25755944  0.62920134  1
+  Na+  Na  1  0.74385926  0.24244056  0.12920134  1
+  Na+  Na  1  0.25614074  0.74244056  0.37079866  1
+  Na+  Na  1  0.75248030  0.91605506  0.63407629  1
+  Na+  Na  1  0.24751970  0.41605506  0.86592371  1
+  Na+  Na  1  0.24751970  0.08394494  0.36592371  1
+  Na+  Na  1  0.75248030  0.58394494  0.13407629  1
+  Te4+  Te  1  0.28985915  0.08698798  0.82266964  1
+  Te4+  Te  1  0.71014085  0.58698798  0.67733036  1
+  Te4+  Te  1  0.71014085  0.91301202  0.17733036  1
+  Te4+  Te  1  0.28985915  0.41301202  0.32266964  1
+  S2-  S  1  0.70639762  0.08924539  0.87059517  1
+  S2-  S  1  0.29360238  0.58924539  0.62940483  1
+  S2-  S  1  0.29360238  0.91075461  0.12940483  1
+  S2-  S  1  0.70639762  0.41075461  0.37059517  1
+  S2-  S  1  0.24314042  0.23681929  0.63083158  1
+  S2-  S  1  0.75685958  0.73681929  0.86916842  1
+  S2-  S  1  0.75685958  0.76318071  0.36916842  1
+  S2-  S  1  0.24314042  0.26318071  0.13083158  1
+  S2-  S  1  0.25042158  0.93379295  0.64326322  1
+  S2-  S  1  0.74957842  0.43379295  0.85673678  1
+  S2-  S  1  0.74957842  0.06620705  0.35673678  1
+  S2-  S  1  0.25042158  0.56620705  0.14326322  1

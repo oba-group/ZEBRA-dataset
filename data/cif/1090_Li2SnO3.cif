@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Li2SnO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.30945170
+_cell_length_b   5.30945170
+_cell_length_c   10.00737975
+_cell_angle_alpha   95.11663801
+_cell_angle_beta   95.11663801
+_cell_angle_gamma   120.12078514
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2SnO3
+_chemical_formula_sum   'Li8 Sn4 O12'
+_cell_volume   240.08972318
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  Sn4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.18565324  0.34213174  0.00071384  1
+  Li+  Li  1  0.65786826  0.81434676  0.49928616  1
+  Li+  Li  1  0.81434676  0.65786826  0.99928616  1
+  Li+  Li  1  0.34213174  0.18565324  0.50071384  1
+  Li+  Li  1  0.58485750  0.41514250  0.25000000  1
+  Li+  Li  1  0.41514250  0.58485750  0.75000000  1
+  Li+  Li  1  0.00000000  0.50000000  0.50000000  1
+  Li+  Li  1  0.50000000  0.00000000  0.00000000  1
+  Sn4+  Sn  1  0.91694919  0.08305081  0.25000000  1
+  Sn4+  Sn  1  0.08305081  0.91694919  0.75000000  1
+  Sn4+  Sn  1  0.24951236  0.75048764  0.25000000  1
+  Sn4+  Sn  1  0.75048764  0.24951236  0.75000000  1
+  O2-  O  1  0.02862034  0.19464724  0.63210651  1
+  O2-  O  1  0.80535276  0.97137966  0.86789349  1
+  O2-  O  1  0.97137966  0.80535276  0.36789349  1
+  O2-  O  1  0.19464724  0.02862034  0.13210651  1
+  O2-  O  1  0.89428380  0.37660356  0.13206003  1
+  O2-  O  1  0.62339644  0.10571620  0.36793997  1
+  O2-  O  1  0.10571620  0.62339644  0.86793997  1
+  O2-  O  1  0.37660356  0.89428380  0.63206003  1
+  O2-  O  1  0.27390648  0.45805115  0.37027496  1
+  O2-  O  1  0.54194885  0.72609352  0.12972504  1
+  O2-  O  1  0.72609352  0.54194885  0.62972504  1
+  O2-  O  1  0.45805115  0.27390648  0.87027496  1

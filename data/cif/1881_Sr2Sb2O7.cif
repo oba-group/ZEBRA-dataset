@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_Sr2Sb2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.48321753
+_cell_length_b   7.48321753
+_cell_length_c   7.48321753
+_cell_angle_alpha   119.88974263
+_cell_angle_beta   91.90525125
+_cell_angle_gamma   117.93182851
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2Sb2O7
+_chemical_formula_sum   'Sr4 Sb4 O14'
+_cell_volume   300.90536119
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Sb5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.00000000  0.00000000  0.50000000  1
+  Sr2+  Sr  1  0.00000000  0.50000000  0.00000000  1
+  Sr2+  Sr  1  0.50000000  0.00000000  0.50000000  1
+  Sr2+  Sr  1  0.00000000  0.00000000  0.00000000  1
+  Sb5+  Sb  1  0.50000000  0.50000000  0.50000000  1
+  Sb5+  Sb  1  0.50000000  0.00000000  0.00000000  1
+  Sb5+  Sb  1  0.00000000  0.50000000  0.50000000  1
+  Sb5+  Sb  1  0.50000000  0.50000000  0.00000000  1
+  O2-  O  1  0.81405637  0.63786671  0.58644926  1
+  O2-  O  1  0.18594363  0.77239289  0.82381134  1
+  O2-  O  1  0.55141845  0.22760711  0.91355074  1
+  O2-  O  1  0.44858155  0.36213329  0.67618866  1
+  O2-  O  1  0.18594363  0.36213329  0.41355074  1
+  O2-  O  1  0.81405637  0.22760711  0.17618866  1
+  O2-  O  1  0.44858155  0.77239289  0.08644926  1
+  O2-  O  1  0.55141845  0.63786671  0.32381134  1
+  O2-  O  1  0.40122056  0.15122056  0.25000000  1
+  O2-  O  1  0.59877944  0.84877944  0.75000000  1
+  O2-  O  1  0.12744013  0.71950196  0.40793817  1
+  O2-  O  1  0.87255987  0.28049804  0.59206183  1
+  O2-  O  1  0.81156379  0.71950196  0.09206183  1
+  O2-  O  1  0.18843621  0.28049804  0.90793817  1

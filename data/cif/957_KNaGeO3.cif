@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_KNaGeO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.95234684
+_cell_length_b   10.71149816
+_cell_length_c   4.73495287
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KNaGeO3
+_chemical_formula_sum   'K4 Na4 Ge4 O12'
+_cell_volume   352.61217880
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Na+  1.0
+  Ge4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.88420053  0.73670729  0.52559645  1
+  K+  K  1  0.38420053  0.76329271  0.52559645  1
+  K+  K  1  0.61579947  0.23670729  0.02559645  1
+  K+  K  1  0.11579947  0.26329271  0.02559645  1
+  Na+  Na  1  0.87768612  0.41935345  0.54135193  1
+  Na+  Na  1  0.62231388  0.91935345  0.04135193  1
+  Na+  Na  1  0.37768612  0.08064655  0.54135193  1
+  Na+  Na  1  0.12231388  0.58064655  0.04135193  1
+  Ge4+  Ge  1  0.36984846  0.44824637  0.50276942  1
+  Ge4+  Ge  1  0.63015154  0.55175363  0.00276942  1
+  Ge4+  Ge  1  0.13015154  0.94824637  0.00276942  1
+  Ge4+  Ge  1  0.86984846  0.05175363  0.50276942  1
+  O2-  O  1  0.91220692  0.03131437  0.11813289  1
+  O2-  O  1  0.16012802  0.53738486  0.56076481  1
+  O2-  O  1  0.86725969  0.21189371  0.56608250  1
+  O2-  O  1  0.58779308  0.53131437  0.61813289  1
+  O2-  O  1  0.41220692  0.46868563  0.11813289  1
+  O2-  O  1  0.63274031  0.71189371  0.06608250  1
+  O2-  O  1  0.08779308  0.96868563  0.61813289  1
+  O2-  O  1  0.33987198  0.03738486  0.06076481  1
+  O2-  O  1  0.66012802  0.96261514  0.56076481  1
+  O2-  O  1  0.36725969  0.28810629  0.56608250  1
+  O2-  O  1  0.83987198  0.46261514  0.06076481  1
+  O2-  O  1  0.13274031  0.78810629  0.06608250  1

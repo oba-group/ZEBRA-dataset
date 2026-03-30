@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_CsSO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.43383700
+_cell_length_b   8.45512300
+_cell_length_c   9.83861437
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   125.34857658
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsSO4
+_chemical_formula_sum   'Cs4 S4 O16'
+_cell_volume   436.54233383
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs0+  0.0
+  S0+  0.0
+  O0+  0.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs0+  Cs  1  0.91193000  0.37979000  0.64945700  1
+  Cs0+  Cs  1  0.91193000  0.12021000  0.14945700  1
+  Cs0+  Cs  1  0.08807000  0.62021000  0.35054300  1
+  Cs0+  Cs  1  0.08807000  0.87979000  0.85054300  1
+  S0+  S  1  0.42918500  0.13880800  0.63577500  1
+  S0+  S  1  0.42918500  0.36119200  0.13577500  1
+  S0+  S  1  0.57081500  0.86119200  0.36422500  1
+  S0+  S  1  0.57081500  0.63880800  0.86422500  1
+  O0+  O  1  0.40863800  0.98416800  0.52238800  1
+  O0+  O  1  0.40863800  0.51583200  0.02238800  1
+  O0+  O  1  0.59136200  0.01583200  0.47761200  1
+  O0+  O  1  0.59136200  0.48416800  0.97761200  1
+  O0+  O  1  0.34835800  0.27584400  0.52682800  1
+  O0+  O  1  0.34835800  0.22415600  0.02682800  1
+  O0+  O  1  0.65164200  0.72415600  0.47317200  1
+  O0+  O  1  0.65164200  0.77584400  0.97317200  1
+  O0+  O  1  0.25066900  0.08398400  0.66998900  1
+  O0+  O  1  0.25066900  0.41601600  0.16998900  1
+  O0+  O  1  0.74933100  0.91601600  0.33001100  1
+  O0+  O  1  0.74933100  0.58398400  0.83001100  1
+  O0+  O  1  0.69578700  0.14409300  0.77786400  1
+  O0+  O  1  0.69578700  0.35590700  0.27786400  1
+  O0+  O  1  0.30421300  0.85590700  0.22213600  1
+  O0+  O  1  0.30421300  0.64409300  0.72213600  1

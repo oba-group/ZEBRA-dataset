@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Tl2SiS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.53066874
+_cell_length_b   6.58022485
+_cell_length_c   8.27280681
+_cell_angle_alpha   111.87737989
+_cell_angle_beta   90.46409851
+_cell_angle_gamma   112.27097601
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tl2SiS3
+_chemical_formula_sum   'Tl4 Si2 S6'
+_cell_volume   300.64600845
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Tl+  1.0
+  Si4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl+  Tl  1  0.68243492  0.25873295  0.89018895  1
+  Tl+  Tl  1  0.31756508  0.74126705  0.10981105  1
+  Tl+  Tl  1  0.94178655  0.11309351  0.33021365  1
+  Tl+  Tl  1  0.05821345  0.88690649  0.66978635  1
+  Si4+  Si  1  0.45376390  0.56894015  0.67953785  1
+  Si4+  Si  1  0.54623610  0.43105985  0.32046215  1
+  S2-  S  1  0.29534137  0.24640076  0.09601871  1
+  S2-  S  1  0.70465863  0.75359924  0.90398129  1
+  S2-  S  1  0.12455122  0.48963409  0.72962283  1
+  S2-  S  1  0.87544878  0.51036591  0.27037717  1
+  S2-  S  1  0.52406916  0.75772087  0.50461297  1
+  S2-  S  1  0.47593084  0.24227913  0.49538703  1

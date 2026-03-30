@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_Na3SbSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.86151541
+_cell_length_b   8.86151541
+_cell_length_c   8.86151541
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3SbSe3
+_chemical_formula_sum   'Na12 Sb4 Se12'
+_cell_volume   695.86339428
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Sb3+  3.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.91848713  0.41848713  0.08151287  1
+  Na+  Na  1  0.41848713  0.08151287  0.91848713  1
+  Na+  Na  1  0.08151287  0.91848713  0.41848713  1
+  Na+  Na  1  0.58151287  0.58151287  0.58151287  1
+  Na+  Na  1  0.17618569  0.67618569  0.82381431  1
+  Na+  Na  1  0.67618569  0.82381431  0.17618569  1
+  Na+  Na  1  0.82381431  0.17618569  0.67618569  1
+  Na+  Na  1  0.32381431  0.32381431  0.32381431  1
+  Na+  Na  1  0.68471667  0.18471667  0.31528333  1
+  Na+  Na  1  0.18471667  0.31528333  0.68471667  1
+  Na+  Na  1  0.31528333  0.68471667  0.18471667  1
+  Na+  Na  1  0.81528333  0.81528333  0.81528333  1
+  Sb3+  Sb  1  0.45895171  0.95895171  0.54104829  1
+  Sb3+  Sb  1  0.95895171  0.54104829  0.45895171  1
+  Sb3+  Sb  1  0.54104829  0.45895171  0.95895171  1
+  Sb3+  Sb  1  0.04104829  0.04104829  0.04104829  1
+  Se2-  Se  1  0.99856774  0.76075507  0.11725353  1
+  Se2-  Se  1  0.88274647  0.49856774  0.73924493  1
+  Se2-  Se  1  0.26075507  0.38274647  0.00143226  1
+  Se2-  Se  1  0.49856774  0.73924493  0.88274647  1
+  Se2-  Se  1  0.38274647  0.00143226  0.26075507  1
+  Se2-  Se  1  0.76075507  0.11725353  0.99856774  1
+  Se2-  Se  1  0.00143226  0.26075507  0.38274647  1
+  Se2-  Se  1  0.11725353  0.99856774  0.76075507  1
+  Se2-  Se  1  0.73924493  0.88274647  0.49856774  1
+  Se2-  Se  1  0.50143226  0.23924493  0.61725353  1
+  Se2-  Se  1  0.61725353  0.50143226  0.23924493  1
+  Se2-  Se  1  0.23924493  0.61725353  0.50143226  1

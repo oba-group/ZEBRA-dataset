@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_RbNa2BO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.63767106
+_cell_length_b   6.03588482
+_cell_length_c   5.50810346
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbNa2BO3
+_chemical_formula_sum   'Rb2 Na4 B2 O6'
+_cell_volume   187.43157968
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  Na+  1.0
+  B3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.50000000  0.50000000  0.89291150  1
+  Rb+  Rb  1  0.00000000  0.00000000  0.10708850  1
+  Na+  Na  1  0.50000000  0.76888607  0.36682036  1
+  Na+  Na  1  0.50000000  0.23111393  0.36682036  1
+  Na+  Na  1  0.00000000  0.73111393  0.63317964  1
+  Na+  Na  1  0.00000000  0.26888607  0.63317964  1
+  B3+  B  1  0.50000000  0.00000000  0.78711763  1
+  B3+  B  1  0.00000000  0.50000000  0.21288237  1
+  O2-  O  1  0.28792235  0.00000000  0.65395965  1
+  O2-  O  1  0.21207765  0.50000000  0.34604035  1
+  O2-  O  1  0.50000000  0.00000000  0.03853730  1
+  O2-  O  1  0.00000000  0.50000000  0.96146270  1
+  O2-  O  1  0.78792235  0.50000000  0.34604035  1
+  O2-  O  1  0.71207765  0.00000000  0.65395965  1

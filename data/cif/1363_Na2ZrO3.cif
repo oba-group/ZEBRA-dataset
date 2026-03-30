@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Na2ZrO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.62997027
+_cell_length_b   5.62997027
+_cell_length_c   10.99642299
+_cell_angle_alpha   94.99819474
+_cell_angle_beta   94.99819474
+_cell_angle_gamma   120.07868357
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2ZrO3
+_chemical_formula_sum   'Na8 Zr4 O12'
+_cell_volume   296.98728603
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Zr4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.91517977  0.08482023  0.25000000  1
+  Na+  Na  1  0.08482023  0.91517977  0.75000000  1
+  Na+  Na  1  0.00000000  0.50000000  0.50000000  1
+  Na+  Na  1  0.50000000  0.00000000  0.00000000  1
+  Na+  Na  1  0.84116963  0.68276194  0.00027464  1
+  Na+  Na  1  0.31723806  0.15883037  0.49972536  1
+  Na+  Na  1  0.15883037  0.31723806  0.99972536  1
+  Na+  Na  1  0.68276194  0.84116963  0.50027464  1
+  Zr4+  Zr  1  0.58208994  0.41791006  0.25000000  1
+  Zr4+  Zr  1  0.41791006  0.58208994  0.75000000  1
+  Zr4+  Zr  1  0.75038326  0.24961674  0.75000000  1
+  Zr4+  Zr  1  0.24961674  0.75038326  0.25000000  1
+  O2-  O  1  0.68117936  0.51217321  0.64316806  1
+  O2-  O  1  0.48782679  0.31882064  0.85683194  1
+  O2-  O  1  0.31882064  0.48782679  0.35683194  1
+  O2-  O  1  0.51217321  0.68117936  0.14316806  1
+  O2-  O  1  0.87909829  0.41646037  0.14337251  1
+  O2-  O  1  0.58353963  0.12090171  0.35662749  1
+  O2-  O  1  0.12090171  0.58353963  0.85662749  1
+  O2-  O  1  0.41646037  0.87909829  0.64337251  1
+  O2-  O  1  0.95249843  0.75484256  0.35851303  1
+  O2-  O  1  0.24515744  0.04750157  0.14148697  1
+  O2-  O  1  0.04750157  0.24515744  0.64148697  1
+  O2-  O  1  0.75484256  0.95249843  0.85851303  1

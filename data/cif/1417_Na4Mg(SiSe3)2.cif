@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Na4Mg(SiSe3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.00209658
+_cell_length_b   7.00209658
+_cell_length_c   6.98740942
+_cell_angle_alpha   98.95732571
+_cell_angle_beta   98.95732571
+_cell_angle_gamma   114.15447815
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na4Mg(SiSe3)2
+_chemical_formula_sum   'Na4 Mg1 Si2 Se6'
+_cell_volume   299.49202326
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Mg2+  2.0
+  Si0+  0.0
+  Se-  -1.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.48780033  0.51219967  0.50000000  1
+  Na+  Na  1  0.64182208  0.35817792  0.00000000  1
+  Na+  Na  1  0.31754841  0.68245159  0.00000000  1
+  Na+  Na  1  0.95207321  0.04792679  0.00000000  1
+  Mg2+  Mg  1  0.12815135  0.87184865  0.50000000  1
+  Si0+  Si  1  0.96218838  0.35608583  0.55527138  1
+  Si0+  Si  1  0.64391417  0.03781162  0.44472862  1
+  Se-  Se  1  0.20016590  0.26001934  0.73248206  1
+  Se-  Se  1  0.73998066  0.79983410  0.26751794  1
+  Se-  Se  1  0.05972595  0.47271566  0.28232288  1
+  Se-  Se  1  0.52728434  0.94027405  0.71767712  1
+  Se-  Se  1  0.91766910  0.62148488  0.74789674  1
+  Se-  Se  1  0.37851512  0.08233090  0.25210326  1

@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_Cd2BiAsO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.19944504
+_cell_length_b   7.19944504
+_cell_length_c   5.62746983
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   105.78898233
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cd2BiAsO6
+_chemical_formula_sum   'Cd4 Bi2 As2 O12'
+_cell_volume   280.67796162
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cd2+  2.0
+  Bi3+  3.0
+  As5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd2+  Cd  1  0.40756566  0.18590254  0.36948500  1
+  Cd2+  Cd  1  0.81409746  0.59243434  0.36948500  1
+  Cd2+  Cd  1  0.59243434  0.81409746  0.86948500  1
+  Cd2+  Cd  1  0.18590254  0.40756566  0.86948500  1
+  Bi3+  Bi  1  0.90342942  0.09657058  0.37779328  1
+  Bi3+  Bi  1  0.09657058  0.90342942  0.87779328  1
+  As5+  As  1  0.33305539  0.66694461  0.35424539  1
+  As5+  As  1  0.66694461  0.33305539  0.85424539  1
+  O2-  O  1  0.15816030  0.15279402  0.62185386  1
+  O2-  O  1  0.11432639  0.56612610  0.21629452  1
+  O2-  O  1  0.15279402  0.15816030  0.12185386  1
+  O2-  O  1  0.84720598  0.84183970  0.62185386  1
+  O2-  O  1  0.84183970  0.84720598  0.12185386  1
+  O2-  O  1  0.52028806  0.47971194  0.81090341  1
+  O2-  O  1  0.29776555  0.70223445  0.65320115  1
+  O2-  O  1  0.88567361  0.43387390  0.71629452  1
+  O2-  O  1  0.56612610  0.11432639  0.71629452  1
+  O2-  O  1  0.47971194  0.52028806  0.31090341  1
+  O2-  O  1  0.70223445  0.29776555  0.15320115  1
+  O2-  O  1  0.43387390  0.88567361  0.21629452  1

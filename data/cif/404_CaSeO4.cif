@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_CaSeO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.79920417
+_cell_length_b   6.79920417
+_cell_length_c   6.79920417
+_cell_angle_alpha   136.41353601
+_cell_angle_beta   136.41353601
+_cell_angle_gamma   63.34164596
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaSeO4
+_chemical_formula_sum   'Ca2 Se2 O8'
+_cell_volume   147.48773649
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Se6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.75000000  0.25000000  0.50000000  1
+  Ca2+  Ca  1  0.00000000  0.00000000  0.00000000  1
+  Se6+  Se  1  0.25000000  0.75000000  0.50000000  1
+  Se6+  Se  1  0.50000000  0.50000000  0.00000000  1
+  O2-  O  1  0.30834619  0.91565438  0.87900486  1
+  O2-  O  1  0.03664952  0.42934134  0.12099514  1
+  O2-  O  1  0.17934134  0.55834619  0.89269182  1
+  O2-  O  1  0.66565438  0.28664952  0.10730818  1
+  O2-  O  1  0.44165381  0.33434562  0.62099514  1
+  O2-  O  1  0.71335048  0.82065866  0.37900486  1
+  O2-  O  1  0.57065866  0.69165381  0.60730818  1
+  O2-  O  1  0.08434562  0.96335048  0.39269182  1

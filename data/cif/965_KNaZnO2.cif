@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_KNaZnO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.90581745
+_cell_length_b   5.90581745
+_cell_length_c   5.41359909
+_cell_angle_alpha   109.25752509
+_cell_angle_beta   109.25752509
+_cell_angle_gamma   109.59331044
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KNaZnO2
+_chemical_formula_sum   'K2 Na2 Zn2 O4'
+_cell_volume   145.89691960
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Na+  1.0
+  Zn2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.87722452  0.12277548  0.75000000  1
+  K+  K  1  0.12277548  0.87722452  0.25000000  1
+  Na+  Na  1  0.76884666  0.23115334  0.25000000  1
+  Na+  Na  1  0.23115334  0.76884666  0.75000000  1
+  Zn2+  Zn  1  0.50926829  0.49073171  0.75000000  1
+  Zn2+  Zn  1  0.49073171  0.50926829  0.25000000  1
+  O2-  O  1  0.78494276  0.57239827  0.62550689  1
+  O2-  O  1  0.42760173  0.21505724  0.87449311  1
+  O2-  O  1  0.57239827  0.78494276  0.12550689  1
+  O2-  O  1  0.21505724  0.42760173  0.37449311  1

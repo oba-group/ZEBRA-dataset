@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_NaB(SO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.52229157
+_cell_length_b   7.50663808
+_cell_length_c   7.77475927
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   109.20385338
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaB(SO4)2
+_chemical_formula_sum   'Na2 B2 S4 O16'
+_cell_volume   304.35938703
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  B3+  3.0
+  S6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.50000000  0.56675311  0.75000000  1
+  Na+  Na  1  0.50000000  0.43324689  0.25000000  1
+  B3+  B  1  0.00000000  0.95321800  0.25000000  1
+  B3+  B  1  0.00000000  0.04678200  0.75000000  1
+  S6+  S  1  0.13122803  0.22689591  0.49421665  1
+  S6+  S  1  0.86877197  0.22689591  0.00578335  1
+  S6+  S  1  0.86877197  0.77310409  0.50578335  1
+  S6+  S  1  0.13122803  0.77310409  0.99421665  1
+  O2-  O  1  0.87320253  0.28926572  0.40999120  1
+  O2-  O  1  0.12679747  0.28926572  0.09000880  1
+  O2-  O  1  0.12679747  0.71073428  0.59000880  1
+  O2-  O  1  0.87320253  0.71073428  0.90999120  1
+  O2-  O  1  0.17898902  0.05732340  0.39698629  1
+  O2-  O  1  0.82101098  0.05732340  0.10301371  1
+  O2-  O  1  0.82101098  0.94267660  0.60301371  1
+  O2-  O  1  0.17898902  0.94267660  0.89698629  1
+  O2-  O  1  0.17426339  0.16154268  0.68945836  1
+  O2-  O  1  0.82573661  0.16154268  0.81054164  1
+  O2-  O  1  0.82573661  0.83845732  0.31054164  1
+  O2-  O  1  0.17426339  0.83845732  0.18945836  1
+  O2-  O  1  0.33812123  0.34848528  0.50800707  1
+  O2-  O  1  0.66187877  0.34848528  0.99199293  1
+  O2-  O  1  0.66187877  0.65151472  0.49199293  1
+  O2-  O  1  0.33812123  0.65151472  0.00800707  1

@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_Sn3TePb4O13
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.54406029
+_cell_length_b   7.54406029
+_cell_length_c   7.54406038
+_cell_angle_alpha   59.30628497
+_cell_angle_beta   59.30628497
+_cell_angle_gamma   59.30629058
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sn3TePb4O13
+_chemical_formula_sum   'Sn3 Te1 Pb4 O13'
+_cell_volume   298.80364222
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sn4+  4.0
+  Te6+  6.0
+  Pb2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn4+  Sn  1  0.50052125  0.50052125  0.99972480  1
+  Sn4+  Sn  1  0.50052125  0.99972480  0.50052125  1
+  Sn4+  Sn  1  0.99972480  0.50052125  0.50052125  1
+  Te6+  Te  1  0.50085175  0.50085175  0.50085175  1
+  Pb2+  Pb  1  0.00169652  0.00169652  0.49455393  1
+  Pb2+  Pb  1  0.00169652  0.49455393  0.00169652  1
+  Pb2+  Pb  1  0.49455393  0.00169652  0.00169652  1
+  Pb2+  Pb  1  0.99881994  0.99881994  0.99881994  1
+  O2-  O  1  0.57481057  0.16840276  0.16840276  1
+  O2-  O  1  0.19096455  0.57147895  0.57147895  1
+  O2-  O  1  0.16840276  0.57481057  0.16840276  1
+  O2-  O  1  0.57147895  0.19096455  0.57147895  1
+  O2-  O  1  0.16840276  0.16840276  0.57481057  1
+  O2-  O  1  0.57147895  0.57147895  0.19096455  1
+  O2-  O  1  0.42918014  0.82987513  0.82987513  1
+  O2-  O  1  0.80826990  0.43133871  0.43133871  1
+  O2-  O  1  0.82987513  0.42918014  0.82987513  1
+  O2-  O  1  0.43133871  0.80826990  0.43133871  1
+  O2-  O  1  0.82987513  0.82987513  0.42918014  1
+  O2-  O  1  0.43133871  0.43133871  0.80826990  1
+  O2-  O  1  0.87119675  0.87119675  0.87119675  1

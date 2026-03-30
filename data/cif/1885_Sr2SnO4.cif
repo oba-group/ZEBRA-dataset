@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_Sr2SnO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.80168219
+_cell_length_b   5.80168219
+_cell_length_c   12.38168972
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2SnO4
+_chemical_formula_sum   'Sr8 Sn4 O16'
+_cell_volume   416.76168613
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Sn4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.76456030  0.26456030  0.39661970  1
+  Sr2+  Sr  1  0.26456030  0.23543970  0.60338030  1
+  Sr2+  Sr  1  0.73543970  0.76456030  0.60338030  1
+  Sr2+  Sr  1  0.23543970  0.73543970  0.39661970  1
+  Sr2+  Sr  1  0.73543970  0.23543970  0.10338030  1
+  Sr2+  Sr  1  0.23543970  0.26456030  0.89661970  1
+  Sr2+  Sr  1  0.76456030  0.73543970  0.89661970  1
+  Sr2+  Sr  1  0.26456030  0.76456030  0.10338030  1
+  Sn4+  Sn  1  0.75000000  0.25000000  0.75000000  1
+  Sn4+  Sn  1  0.25000000  0.25000000  0.25000000  1
+  Sn4+  Sn  1  0.75000000  0.75000000  0.25000000  1
+  Sn4+  Sn  1  0.25000000  0.75000000  0.75000000  1
+  O2-  O  1  0.70626408  0.20626408  0.58609417  1
+  O2-  O  1  0.20626408  0.29373592  0.41390583  1
+  O2-  O  1  0.79373592  0.70626408  0.41390583  1
+  O2-  O  1  0.29373592  0.79373592  0.58609417  1
+  O2-  O  1  0.79373592  0.29373592  0.91390583  1
+  O2-  O  1  0.29373592  0.20626408  0.08609417  1
+  O2-  O  1  0.70626408  0.79373592  0.08609417  1
+  O2-  O  1  0.20626408  0.70626408  0.91390583  1
+  O2-  O  1  0.00000000  0.00000000  0.25000000  1
+  O2-  O  1  0.50000000  0.50000000  0.75000000  1
+  O2-  O  1  0.50000000  0.50000000  0.25000000  1
+  O2-  O  1  0.00000000  0.00000000  0.75000000  1
+  O2-  O  1  0.50000000  0.00000000  0.78029651  1
+  O2-  O  1  0.00000000  0.50000000  0.21970349  1
+  O2-  O  1  0.00000000  0.50000000  0.71970349  1
+  O2-  O  1  0.50000000  0.00000000  0.28029651  1

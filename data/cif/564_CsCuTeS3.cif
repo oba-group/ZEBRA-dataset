@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_CsCuTeS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.99512814
+_cell_length_b   8.99512814
+_cell_length_c   8.99512814
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsCuTeS3
+_chemical_formula_sum   'Cs4 Cu4 Te4 S12'
+_cell_volume   727.81677875
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Cu+  1.0
+  Te4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.41808060  0.41808060  0.41808060  1
+  Cs+  Cs  1  0.08191940  0.58191940  0.91808060  1
+  Cs+  Cs  1  0.58191940  0.91808060  0.08191940  1
+  Cs+  Cs  1  0.91808060  0.08191940  0.58191940  1
+  Cu+  Cu  1  0.64543972  0.64543972  0.64543972  1
+  Cu+  Cu  1  0.85456028  0.35456028  0.14543972  1
+  Cu+  Cu  1  0.35456028  0.14543972  0.85456028  1
+  Cu+  Cu  1  0.14543972  0.85456028  0.35456028  1
+  Te4+  Te  1  0.07151772  0.07151772  0.07151772  1
+  Te4+  Te  1  0.42848228  0.92848228  0.57151772  1
+  Te4+  Te  1  0.92848228  0.57151772  0.42848228  1
+  Te4+  Te  1  0.57151772  0.42848228  0.92848228  1
+  S2-  S  1  0.03659030  0.36038329  0.31064906  1
+  S2-  S  1  0.46340970  0.63961671  0.81064906  1
+  S2-  S  1  0.96340970  0.86038329  0.18935094  1
+  S2-  S  1  0.31064906  0.03659030  0.36038329  1
+  S2-  S  1  0.53659030  0.13961671  0.68935094  1
+  S2-  S  1  0.81064906  0.46340970  0.63961671  1
+  S2-  S  1  0.18935094  0.96340970  0.86038329  1
+  S2-  S  1  0.68935094  0.53659030  0.13961671  1
+  S2-  S  1  0.36038329  0.31064906  0.03659030  1
+  S2-  S  1  0.86038329  0.18935094  0.96340970  1
+  S2-  S  1  0.13961671  0.68935094  0.53659030  1
+  S2-  S  1  0.63961671  0.81064906  0.46340970  1

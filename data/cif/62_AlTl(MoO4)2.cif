@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_AlTl(MoO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.59289175
+_cell_length_b   5.59289200
+_cell_length_c   7.28098035
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   119.99999859
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AlTl(MoO4)2
+_chemical_formula_sum   'Al1 Tl1 Mo2 O8'
+_cell_volume   197.23925046
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Al3+  3.0
+  Tl+  1.0
+  Mo6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al3+  Al  1  0.00000000  0.00000000  0.00000000  1
+  Tl+  Tl  1  0.00000000  0.00000000  0.50000000  1
+  Mo6+  Mo  1  0.66666700  0.33333300  0.22952186  1
+  Mo6+  Mo  1  0.33333300  0.66666700  0.77047814  1
+  O2-  O  1  0.84305995  0.15694005  0.15350732  1
+  O2-  O  1  0.84305995  0.68611990  0.15350732  1
+  O2-  O  1  0.31388010  0.15694005  0.15350732  1
+  O2-  O  1  0.68611990  0.84305995  0.84649268  1
+  O2-  O  1  0.33333300  0.66666700  0.53100855  1
+  O2-  O  1  0.66666700  0.33333300  0.46899145  1
+  O2-  O  1  0.15694005  0.84305995  0.84649268  1
+  O2-  O  1  0.15694005  0.31388010  0.84649268  1

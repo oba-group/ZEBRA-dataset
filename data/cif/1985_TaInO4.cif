@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_TaInO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.84949870
+_cell_length_b   5.83866426
+_cell_length_c   5.23664674
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   91.70871332
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TaInO4
+_chemical_formula_sum   'Ta2 In2 O8'
+_cell_volume   148.20759850
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ta5+  5.0
+  In3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta5+  Ta  1  0.00000000  0.83447947  0.75000000  1
+  Ta5+  Ta  1  0.00000000  0.16552053  0.25000000  1
+  In3+  In  1  0.50000000  0.32853466  0.75000000  1
+  In3+  In  1  0.50000000  0.67146534  0.25000000  1
+  O2-  O  1  0.74197006  0.62091825  0.60058475  1
+  O2-  O  1  0.25802994  0.62091825  0.89941525  1
+  O2-  O  1  0.25802994  0.37908175  0.39941525  1
+  O2-  O  1  0.74197006  0.37908175  0.10058475  1
+  O2-  O  1  0.78521914  0.10202613  0.56427527  1
+  O2-  O  1  0.21478086  0.10202613  0.93572473  1
+  O2-  O  1  0.21478086  0.89797387  0.43572473  1
+  O2-  O  1  0.78521914  0.89797387  0.06427527  1

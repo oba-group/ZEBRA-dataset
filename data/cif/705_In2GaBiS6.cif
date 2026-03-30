@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_In2GaBiS6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   11.17359033
+_cell_length_b   3.80240304
+_cell_length_c   12.30850664
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   117.03820207
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   In2GaBiS6
+_chemical_formula_sum   'In4 Ga2 Bi2 S12'
+_cell_volume   465.78926777
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  In3+  3.0
+  Ga3+  3.0
+  Bi3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In3+  In  1  0.26414897  0.25000000  0.22364695  1
+  In3+  In  1  0.73585103  0.75000000  0.77635305  1
+  In3+  In  1  0.94956906  0.75000000  0.35513555  1
+  In3+  In  1  0.05043094  0.25000000  0.64486445  1
+  Ga3+  Ga  1  0.83828684  0.25000000  0.09414040  1
+  Ga3+  Ga  1  0.16171316  0.75000000  0.90585960  1
+  Bi3+  Bi  1  0.59990972  0.75000000  0.39613570  1
+  Bi3+  Bi  1  0.40009028  0.25000000  0.60386430  1
+  S2-  S  1  0.95491757  0.75000000  0.73206266  1
+  S2-  S  1  0.84221381  0.25000000  0.43082040  1
+  S2-  S  1  0.36093596  0.75000000  0.39804983  1
+  S2-  S  1  0.25908600  0.25000000  0.87097214  1
+  S2-  S  1  0.74091400  0.75000000  0.12902786  1
+  S2-  S  1  0.04508243  0.25000000  0.26793734  1
+  S2-  S  1  0.63906404  0.25000000  0.60195017  1
+  S2-  S  1  0.13725561  0.75000000  0.07722477  1
+  S2-  S  1  0.86274439  0.25000000  0.92277523  1
+  S2-  S  1  0.15778619  0.75000000  0.56917960  1
+  S2-  S  1  0.49542320  0.25000000  0.22569929  1
+  S2-  S  1  0.50457680  0.75000000  0.77430071  1

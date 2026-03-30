@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_ScCuSe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.31587966
+_cell_length_b   7.31587966
+_cell_length_c   6.58122017
+_cell_angle_alpha   116.46027615
+_cell_angle_beta   116.46027615
+_cell_angle_gamma   30.47575161
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ScCuSe2
+_chemical_formula_sum   'Sc2 Cu2 Se4'
+_cell_volume   158.45599510
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sc3+  3.0
+  Cu+  1.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sc3+  Sc  1  0.75876134  0.75876134  0.76767186  1
+  Sc3+  Sc  1  0.24123866  0.24123866  0.23232814  1
+  Cu+  Cu  1  0.43685361  0.43685361  0.10326744  1
+  Cu+  Cu  1  0.56314639  0.56314639  0.89673256  1
+  Se2-  Se  1  0.37145322  0.37145322  0.69368594  1
+  Se2-  Se  1  0.87363537  0.87363537  0.22170722  1
+  Se2-  Se  1  0.62854678  0.62854678  0.30631406  1
+  Se2-  Se  1  0.12636463  0.12636463  0.77829278  1

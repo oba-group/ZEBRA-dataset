@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_GeP2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.69467099
+_cell_length_b   6.78216285
+_cell_length_c   7.81638491
+_cell_angle_alpha   91.62155322
+_cell_angle_beta   92.69815340
+_cell_angle_gamma   105.42126537
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GeP2O7
+_chemical_formula_sum   'Ge2 P4 O14'
+_cell_volume   239.43226853
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ge4+  4.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge4+  Ge  1  0.50000000  0.50000000  0.50000000  1
+  Ge4+  Ge  1  0.00000000  0.00000000  0.00000000  1
+  P5+  P  1  0.88761056  0.25390621  0.31043306  1
+  P5+  P  1  0.11238944  0.74609379  0.68956694  1
+  P5+  P  1  0.47735126  0.86094619  0.23699213  1
+  P5+  P  1  0.52264874  0.13905381  0.76300787  1
+  O2-  O  1  0.20282117  0.93416375  0.19456574  1
+  O2-  O  1  0.79717883  0.06583625  0.80543426  1
+  O2-  O  1  0.15249914  0.29294618  0.43911432  1
+  O2-  O  1  0.84750086  0.70705382  0.56088568  1
+  O2-  O  1  0.69396963  0.03298865  0.36259001  1
+  O2-  O  1  0.30603037  0.96701135  0.63740999  1
+  O2-  O  1  0.30070756  0.59500557  0.67632336  1
+  O2-  O  1  0.69929244  0.40499443  0.32367664  1
+  O2-  O  1  0.61771941  0.32898448  0.65915372  1
+  O2-  O  1  0.38228059  0.67101552  0.34084628  1
+  O2-  O  1  0.04169531  0.76464619  0.87770780  1
+  O2-  O  1  0.95830469  0.23535381  0.12229220  1
+  O2-  O  1  0.35583988  0.16788165  0.92094997  1
+  O2-  O  1  0.64416012  0.83211835  0.07905003  1

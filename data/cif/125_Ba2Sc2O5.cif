@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Ba2Sc2O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.93550377
+_cell_length_b   11.74635833
+_cell_length_c   3.97667346
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2Sc2O5
+_chemical_formula_sum   'Ba4 Sc4 O10'
+_cell_volume   277.25587731
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Sc3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.23308395  0.87255531  0.50000000  1
+  Ba2+  Ba  1  0.26691605  0.37255531  0.50000000  1
+  Ba2+  Ba  1  0.73308395  0.62744469  0.50000000  1
+  Ba2+  Ba  1  0.76691605  0.12744469  0.50000000  1
+  Sc3+  Sc  1  0.26303300  0.63189926  0.00000000  1
+  Sc3+  Sc  1  0.23696700  0.13189926  0.00000000  1
+  Sc3+  Sc  1  0.76303300  0.86810074  0.00000000  1
+  Sc3+  Sc  1  0.73696700  0.36810074  0.00000000  1
+  O2-  O  1  0.00000000  0.00000000  0.00000000  1
+  O2-  O  1  0.01888062  0.25758399  0.00000000  1
+  O2-  O  1  0.19214063  0.59873107  0.50000000  1
+  O2-  O  1  0.30785937  0.09873107  0.50000000  1
+  O2-  O  1  0.48111938  0.75758399  0.00000000  1
+  O2-  O  1  0.50000000  0.50000000  0.00000000  1
+  O2-  O  1  0.51888062  0.24241601  0.00000000  1
+  O2-  O  1  0.69214063  0.90126893  0.50000000  1
+  O2-  O  1  0.80785937  0.40126893  0.50000000  1
+  O2-  O  1  0.98111938  0.74241601  0.00000000  1

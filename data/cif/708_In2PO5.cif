@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_In2PO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.27720015
+_cell_length_b   6.39482765
+_cell_length_c   6.81464303
+_cell_angle_alpha   107.34866024
+_cell_angle_beta   109.61856863
+_cell_angle_gamma   95.54963056
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   In2PO5
+_chemical_formula_sum   'In4 P2 O10'
+_cell_volume   201.75214747
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  In2.50+  2.5
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In2.50+  In  1  0.57125741  0.79065161  0.01490319  1
+  In2.50+  In  1  0.42874259  0.20934839  0.98509681  1
+  In2.50+  In  1  0.17050232  0.63020088  0.27223279  1
+  In2.50+  In  1  0.82949768  0.36979912  0.72776721  1
+  P5+  P  1  0.16502384  0.17869715  0.39526397  1
+  P5+  P  1  0.83497616  0.82130285  0.60473603  1
+  O2-  O  1  0.39521296  0.18853107  0.61362271  1
+  O2-  O  1  0.60478704  0.81146893  0.38637729  1
+  O2-  O  1  0.91806133  0.26791362  0.43070526  1
+  O2-  O  1  0.08193867  0.73208638  0.56929474  1
+  O2-  O  1  0.30020182  0.32257495  0.29217326  1
+  O2-  O  1  0.69979818  0.67742505  0.70782674  1
+  O2-  O  1  0.05494788  0.93567009  0.22214997  1
+  O2-  O  1  0.94505212  0.06432991  0.77785003  1
+  O2-  O  1  0.24514170  0.51232230  0.96342584  1
+  O2-  O  1  0.75485830  0.48767770  0.03657416  1

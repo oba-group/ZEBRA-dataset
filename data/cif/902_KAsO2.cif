@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_KAsO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.19372621
+_cell_length_b   7.45377136
+_cell_length_c   5.43431392
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KAsO2
+_chemical_formula_sum   'K4 As4 O8'
+_cell_volume   291.39003392
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  As3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.36379874  0.40847674  0.25000000  1
+  K+  K  1  0.36379874  0.09152326  0.75000000  1
+  K+  K  1  0.63620126  0.59152326  0.75000000  1
+  K+  K  1  0.63620126  0.90847674  0.25000000  1
+  As3+  As  1  0.85983262  0.37688266  0.25000000  1
+  As3+  As  1  0.14016738  0.62311734  0.75000000  1
+  As3+  As  1  0.85983262  0.12311734  0.75000000  1
+  As3+  As  1  0.14016738  0.87688266  0.25000000  1
+  O2-  O  1  0.25939396  0.75000000  0.50000000  1
+  O2-  O  1  0.74060604  0.25000000  0.00000000  1
+  O2-  O  1  0.74060604  0.25000000  0.50000000  1
+  O2-  O  1  0.25939396  0.75000000  0.00000000  1
+  O2-  O  1  0.71560499  0.55941054  0.25000000  1
+  O2-  O  1  0.28439501  0.05941054  0.25000000  1
+  O2-  O  1  0.71560499  0.94058946  0.75000000  1
+  O2-  O  1  0.28439501  0.44058946  0.75000000  1

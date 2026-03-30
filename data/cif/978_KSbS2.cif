@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_KSbS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.31270739
+_cell_length_b   6.31270739
+_cell_length_c   6.85922953
+_cell_angle_alpha   111.23836771
+_cell_angle_beta   111.23836771
+_cell_angle_gamma   92.08301113
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KSbS2
+_chemical_formula_sum   'K2 Sb2 S4'
+_cell_volume   233.01377108
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Sb3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.14202730  0.85797270  0.25000000  1
+  K+  K  1  0.85797270  0.14202730  0.75000000  1
+  Sb3+  Sb  1  0.40761130  0.59238870  0.75000000  1
+  Sb3+  Sb  1  0.59238870  0.40761130  0.25000000  1
+  S2-  S  1  0.78055027  0.62793821  0.71908622  1
+  S2-  S  1  0.37206179  0.21944973  0.78091378  1
+  S2-  S  1  0.62793821  0.78055027  0.21908622  1
+  S2-  S  1  0.21944973  0.37206179  0.28091378  1

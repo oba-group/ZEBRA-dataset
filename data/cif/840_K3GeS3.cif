@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_K3GeS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.57014399
+_cell_length_b   7.57014399
+_cell_length_c   8.17240330
+_cell_angle_alpha   104.77697921
+_cell_angle_beta   104.77697921
+_cell_angle_gamma   109.88259971
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K3GeS3
+_chemical_formula_sum   'K6 Ge2 S6'
+_cell_volume   394.62145084
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Ge3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.50000000  0.00000000  0.00000000  1
+  K+  K  1  0.00000000  0.50000000  0.00000000  1
+  K+  K  1  0.78492647  0.78492647  0.31561991  1
+  K+  K  1  0.21507353  0.21507353  0.68438009  1
+  K+  K  1  0.33371624  0.66628376  0.50000000  1
+  K+  K  1  0.66628376  0.33371624  0.50000000  1
+  Ge3+  Ge  1  0.88111480  0.88111480  0.84369528  1
+  Ge3+  Ge  1  0.11888520  0.11888520  0.15630472  1
+  S2-  S  1  0.63013164  0.63013164  0.86005218  1
+  S2-  S  1  0.36986836  0.36986836  0.13994782  1
+  S2-  S  1  0.05028531  0.75449665  0.69806668  1
+  S2-  S  1  0.24550335  0.94971469  0.30193332  1
+  S2-  S  1  0.94971469  0.24550335  0.30193332  1
+  S2-  S  1  0.75449665  0.05028531  0.69806668  1

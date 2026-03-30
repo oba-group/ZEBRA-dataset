@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_SnWO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.54434009
+_cell_length_b   11.77914573
+_cell_length_c   4.94916795
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SnWO4
+_chemical_formula_sum   'Sn4 W4 O16'
+_cell_volume   323.21823081
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sn2+  2.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn2+  Sn  1  0.25000000  0.50000000  0.22414758  1
+  Sn2+  Sn  1  0.25000000  0.00000000  0.27585242  1
+  Sn2+  Sn  1  0.75000000  0.50000000  0.77585242  1
+  Sn2+  Sn  1  0.75000000  0.00000000  0.72414758  1
+  W6+  W  1  0.63607180  0.75000000  0.25000000  1
+  W6+  W  1  0.86392820  0.25000000  0.25000000  1
+  W6+  W  1  0.36392820  0.25000000  0.75000000  1
+  W6+  W  1  0.13607180  0.75000000  0.75000000  1
+  O2-  O  1  0.59236570  0.60372650  0.09756336  1
+  O2-  O  1  0.90763430  0.39627350  0.09756336  1
+  O2-  O  1  0.59236570  0.89627350  0.40243664  1
+  O2-  O  1  0.90763430  0.10372650  0.40243664  1
+  O2-  O  1  0.40763430  0.39627350  0.90243664  1
+  O2-  O  1  0.09236570  0.60372650  0.90243664  1
+  O2-  O  1  0.40763430  0.10372650  0.59756336  1
+  O2-  O  1  0.09236570  0.89627350  0.59756336  1
+  O2-  O  1  0.35936209  0.79794939  0.00245223  1
+  O2-  O  1  0.14063791  0.20205061  0.00245223  1
+  O2-  O  1  0.35936209  0.70205061  0.49754777  1
+  O2-  O  1  0.14063791  0.29794939  0.49754777  1
+  O2-  O  1  0.64063791  0.20205061  0.99754777  1
+  O2-  O  1  0.85936209  0.79794939  0.99754777  1
+  O2-  O  1  0.64063791  0.29794939  0.50245223  1
+  O2-  O  1  0.85936209  0.70205061  0.50245223  1

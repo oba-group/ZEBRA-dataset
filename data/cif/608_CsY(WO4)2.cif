@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_CsY(WO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.55173869
+_cell_length_b   7.55173869
+_cell_length_c   7.47288879
+_cell_angle_alpha   117.40194185
+_cell_angle_beta   117.40194185
+_cell_angle_gamma   88.85354564
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsY(WO4)2
+_chemical_formula_sum   'Cs2 Y2 W4 O16'
+_cell_volume   325.80446373
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Y3+  3.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.80240638  0.19759362  0.75000000  1
+  Cs+  Cs  1  0.19759362  0.80240638  0.25000000  1
+  Y3+  Y  1  0.22522704  0.77477296  0.75000000  1
+  Y3+  Y  1  0.77477296  0.22522704  0.25000000  1
+  W6+  W  1  0.30227579  0.31222981  0.78053411  1
+  W6+  W  1  0.69772421  0.68777019  0.21946589  1
+  W6+  W  1  0.68777019  0.69772421  0.71946589  1
+  W6+  W  1  0.31222981  0.30227579  0.28053411  1
+  O2-  O  1  0.37909674  0.25092430  0.56456256  1
+  O2-  O  1  0.62090326  0.74907570  0.43543744  1
+  O2-  O  1  0.74907570  0.62090326  0.93543744  1
+  O2-  O  1  0.25092430  0.37909674  0.06456256  1
+  O2-  O  1  0.62990241  0.93925274  0.87530544  1
+  O2-  O  1  0.37009759  0.06074726  0.12469456  1
+  O2-  O  1  0.06074726  0.37009759  0.62469456  1
+  O2-  O  1  0.93925274  0.62990241  0.37530544  1
+  O2-  O  1  0.40909485  0.62790068  0.96412785  1
+  O2-  O  1  0.59090515  0.37209932  0.03587215  1
+  O2-  O  1  0.37209932  0.59090515  0.53587215  1
+  O2-  O  1  0.62790068  0.40909485  0.46412785  1
+  O2-  O  1  0.22239190  0.05090482  0.70302620  1
+  O2-  O  1  0.77760810  0.94909518  0.29697380  1
+  O2-  O  1  0.94909518  0.77760810  0.79697380  1
+  O2-  O  1  0.05090482  0.22239190  0.20302620  1

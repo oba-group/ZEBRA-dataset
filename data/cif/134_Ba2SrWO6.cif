@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Ba2SrWO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.01060007
+_cell_length_b   6.01060007
+_cell_length_c   6.12764256
+_cell_angle_alpha   119.72007473
+_cell_angle_beta   119.72007473
+_cell_angle_gamma   60.03907221
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2SrWO6
+_chemical_formula_sum   'Ba2 Sr1 W1 O6'
+_cell_volume   157.24175137
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Sr2+  2.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.75252341  0.75252341  0.76017442  1
+  Ba2+  Ba  1  0.24747659  0.24747659  0.23982558  1
+  Sr2+  Sr  1  0.00000000  0.00000000  0.50000000  1
+  W6+  W  1  0.50000000  0.50000000  0.00000000  1
+  O2-  O  1  0.76786925  0.31491677  0.82340961  1
+  O2-  O  1  0.68508323  0.23213075  0.17659039  1
+  O2-  O  1  0.23213075  0.68508323  0.17659039  1
+  O2-  O  1  0.31491677  0.76786925  0.82340961  1
+  O2-  O  1  0.28075147  0.28075147  0.70734701  1
+  O2-  O  1  0.71924853  0.71924853  0.29265299  1

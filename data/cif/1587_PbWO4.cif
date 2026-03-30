@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_PbWO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.53144643
+_cell_length_b   5.00428530
+_cell_length_c   13.53890124
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   108.69350279
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PbWO4
+_chemical_formula_sum   'Pb4 W4 O16'
+_cell_volume   354.99910714
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Pb2+  2.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pb2+  Pb  1  0.83765853  0.70292631  0.34575396  1
+  Pb2+  Pb  1  0.16234147  0.20292631  0.15424604  1
+  Pb2+  Pb  1  0.16234147  0.29707369  0.65424604  1
+  Pb2+  Pb  1  0.83765853  0.79707369  0.84575396  1
+  W6+  W  1  0.39638152  0.25031012  0.42378176  1
+  W6+  W  1  0.60361848  0.75031012  0.07621824  1
+  W6+  W  1  0.60361848  0.74968988  0.57621824  1
+  W6+  W  1  0.39638152  0.24968988  0.92378176  1
+  O2-  O  1  0.26866079  0.55062988  0.47806758  1
+  O2-  O  1  0.73133921  0.05062988  0.02193242  1
+  O2-  O  1  0.73133921  0.44937012  0.52193242  1
+  O2-  O  1  0.26866079  0.94937012  0.97806758  1
+  O2-  O  1  0.61490651  0.93962722  0.44047678  1
+  O2-  O  1  0.38509349  0.43962722  0.05952322  1
+  O2-  O  1  0.38509349  0.06037278  0.55952322  1
+  O2-  O  1  0.61490651  0.56037278  0.94047678  1
+  O2-  O  1  0.09229165  0.12043753  0.34573013  1
+  O2-  O  1  0.90770835  0.62043753  0.15426987  1
+  O2-  O  1  0.90770835  0.87956247  0.65426987  1
+  O2-  O  1  0.09229165  0.37956247  0.84573013  1
+  O2-  O  1  0.47477336  0.38878391  0.31397349  1
+  O2-  O  1  0.52522664  0.88878391  0.18602651  1
+  O2-  O  1  0.52522664  0.61121609  0.68602651  1
+  O2-  O  1  0.47477336  0.11121609  0.81397349  1

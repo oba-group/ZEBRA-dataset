@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_Cs2MoS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.06893029
+_cell_length_b   7.11876630
+_cell_length_c   12.63395226
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2MoS4
+_chemical_formula_sum   'Cs8 Mo4 S16'
+_cell_volume   905.58099885
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Mo6+  6.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.96252754  0.75000000  0.16743941  1
+  Cs+  Cs  1  0.53747246  0.25000000  0.66743941  1
+  Cs+  Cs  1  0.46252754  0.75000000  0.33256059  1
+  Cs+  Cs  1  0.03747246  0.25000000  0.83256059  1
+  Cs+  Cs  1  0.65559993  0.75000000  0.89605596  1
+  Cs+  Cs  1  0.84440007  0.25000000  0.39605596  1
+  Cs+  Cs  1  0.15559993  0.75000000  0.60394404  1
+  Cs+  Cs  1  0.34440007  0.25000000  0.10394404  1
+  Mo6+  Mo  1  0.74783531  0.75000000  0.57771609  1
+  Mo6+  Mo  1  0.75216469  0.25000000  0.07771609  1
+  Mo6+  Mo  1  0.24783531  0.75000000  0.92228391  1
+  Mo6+  Mo  1  0.25216469  0.25000000  0.42228391  1
+  S2-  S  1  0.78731677  0.75000000  0.40710636  1
+  S2-  S  1  0.71268323  0.25000000  0.90710636  1
+  S2-  S  1  0.28731677  0.75000000  0.09289364  1
+  S2-  S  1  0.21268323  0.25000000  0.59289364  1
+  S2-  S  1  0.03274295  0.75000000  0.89202418  1
+  S2-  S  1  0.46725705  0.25000000  0.39202418  1
+  S2-  S  1  0.53274295  0.75000000  0.60797582  1
+  S2-  S  1  0.96725705  0.25000000  0.10797582  1
+  S2-  S  1  0.66252936  0.50035510  0.14829375  1
+  S2-  S  1  0.83747064  0.49964490  0.64829375  1
+  S2-  S  1  0.16252936  0.99964490  0.35170625  1
+  S2-  S  1  0.33747064  0.00035510  0.85170625  1
+  S2-  S  1  0.33747064  0.49964490  0.85170625  1
+  S2-  S  1  0.16252936  0.50035510  0.35170625  1
+  S2-  S  1  0.83747064  0.00035510  0.64829375  1
+  S2-  S  1  0.66252936  0.99964490  0.14829375  1

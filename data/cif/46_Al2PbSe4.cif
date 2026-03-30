@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Al2PbSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.17941809
+_cell_length_b   6.17941809
+_cell_length_c   10.72432894
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   119.79325132
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al2PbSe4
+_chemical_formula_sum   'Al4 Pb2 Se8'
+_cell_volume   355.38323423
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Al3+  3.0
+  Pb2+  2.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al3+  Al  1  0.23827830  0.75884151  0.50000000  1
+  Al3+  Al  1  0.24115849  0.76172170  0.00000000  1
+  Al3+  Al  1  0.75884151  0.23827830  0.00000000  1
+  Al3+  Al  1  0.76172170  0.24115849  0.50000000  1
+  Pb2+  Pb  1  0.50000000  0.50000000  0.75000000  1
+  Pb2+  Pb  1  0.50000000  0.50000000  0.25000000  1
+  Se2-  Se  1  0.00000000  0.50000000  0.67276906  1
+  Se2-  Se  1  0.18745145  0.34417668  0.00000000  1
+  Se2-  Se  1  0.50000000  0.00000000  0.82723094  1
+  Se2-  Se  1  0.34417668  0.18745145  0.50000000  1
+  Se2-  Se  1  0.65582332  0.81254855  0.50000000  1
+  Se2-  Se  1  0.50000000  0.00000000  0.17276906  1
+  Se2-  Se  1  0.81254855  0.65582332  0.00000000  1
+  Se2-  Se  1  0.00000000  0.50000000  0.32723094  1

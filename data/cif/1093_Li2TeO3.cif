@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Li2TeO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.40169063
+_cell_length_b   5.40169063
+_cell_length_c   13.25157343
+_cell_angle_alpha   92.42532953
+_cell_angle_beta   92.42532953
+_cell_angle_gamma   124.77079245
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2TeO3
+_chemical_formula_sum   'Li8 Te4 O12'
+_cell_volume   316.28985285
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  Te4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.54349518  0.03916786  0.17862685  1
+  Li+  Li  1  0.96083214  0.45650482  0.32137315  1
+  Li+  Li  1  0.45650482  0.96083214  0.82137315  1
+  Li+  Li  1  0.03916786  0.54349518  0.67862685  1
+  Li+  Li  1  0.14308260  0.27551572  0.81765735  1
+  Li+  Li  1  0.72448428  0.85691740  0.68234265  1
+  Li+  Li  1  0.85691740  0.72448428  0.18234265  1
+  Li+  Li  1  0.27551572  0.14308260  0.31765735  1
+  Te4+  Te  1  0.16627908  0.34940002  0.08332629  1
+  Te4+  Te  1  0.65059998  0.83372092  0.41667371  1
+  Te4+  Te  1  0.83372092  0.65059998  0.91667371  1
+  Te4+  Te  1  0.34940002  0.16627908  0.58332629  1
+  O2-  O  1  0.54633400  0.72382427  0.10289719  1
+  O2-  O  1  0.12209659  0.23858964  0.66750943  1
+  O2-  O  1  0.87790341  0.76141036  0.33249057  1
+  O2-  O  1  0.23858964  0.12209659  0.16750943  1
+  O2-  O  1  0.42477092  0.94537958  0.67040795  1
+  O2-  O  1  0.05462042  0.57522908  0.82959205  1
+  O2-  O  1  0.57522908  0.05462042  0.32959205  1
+  O2-  O  1  0.94537958  0.42477092  0.17040795  1
+  O2-  O  1  0.45366600  0.27617573  0.89710281  1
+  O2-  O  1  0.72382427  0.54633400  0.60289719  1
+  O2-  O  1  0.76141036  0.87790341  0.83249057  1
+  O2-  O  1  0.27617573  0.45366600  0.39710281  1

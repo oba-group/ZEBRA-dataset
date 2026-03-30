@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_Sr2MgSi2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.01233089
+_cell_length_b   8.01233089
+_cell_length_c   5.15027287
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2MgSi2O7
+_chemical_formula_sum   'Sr4 Mg2 Si4 O14'
+_cell_volume   330.63436596
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Mg2+  2.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.66536445  0.16536445  0.50774560  1
+  Sr2+  Sr  1  0.83463555  0.66536445  0.49225440  1
+  Sr2+  Sr  1  0.16536445  0.33463555  0.49225440  1
+  Sr2+  Sr  1  0.33463555  0.83463555  0.50774560  1
+  Mg2+  Mg  1  0.00000000  0.00000000  0.00000000  1
+  Mg2+  Mg  1  0.50000000  0.50000000  0.00000000  1
+  Si4+  Si  1  0.86083009  0.36083009  0.94340584  1
+  Si4+  Si  1  0.13916991  0.63916991  0.94340584  1
+  Si4+  Si  1  0.63916991  0.86083009  0.05659416  1
+  Si4+  Si  1  0.36083009  0.13916991  0.05659416  1
+  O2-  O  1  0.68882811  0.42057348  0.79877551  1
+  O2-  O  1  0.31117189  0.57942652  0.79877551  1
+  O2-  O  1  0.42057348  0.31117189  0.20122449  1
+  O2-  O  1  0.57942652  0.68882811  0.20122449  1
+  O2-  O  1  0.92057348  0.18882811  0.79877551  1
+  O2-  O  1  0.81117189  0.92057348  0.20122449  1
+  O2-  O  1  0.18882811  0.07942652  0.20122449  1
+  O2-  O  1  0.07942652  0.81117189  0.79877551  1
+  O2-  O  1  0.86016739  0.36016739  0.25708125  1
+  O2-  O  1  0.63983261  0.86016739  0.74291875  1
+  O2-  O  1  0.50000000  0.00000000  0.16634039  1
+  O2-  O  1  0.00000000  0.50000000  0.83365961  1
+  O2-  O  1  0.13983261  0.63983261  0.25708125  1
+  O2-  O  1  0.36016739  0.13983261  0.74291875  1

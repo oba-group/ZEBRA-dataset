@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_SrSeO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.85609048
+_cell_length_b   7.34990867
+_cell_length_c   8.63718347
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   126.82155602
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrSeO4
+_chemical_formula_sum   'Sr4 Se4 O16'
+_cell_volume   348.41367385
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Se6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.18092555  0.65601073  0.28020690  1
+  Sr2+  Sr  1  0.81907445  0.15601073  0.21979310  1
+  Sr2+  Sr  1  0.81907445  0.34398927  0.71979310  1
+  Sr2+  Sr  1  0.18092555  0.84398927  0.78020690  1
+  Se6+  Se  1  0.69273702  0.66443905  0.30687937  1
+  Se6+  Se  1  0.30726298  0.16443905  0.19312063  1
+  Se6+  Se  1  0.30726298  0.33556095  0.69312063  1
+  Se6+  Se  1  0.69273702  0.83556095  0.80687937  1
+  O2-  O  1  0.40873411  0.71506498  0.12256050  1
+  O2-  O  1  0.59126589  0.21506498  0.37743950  1
+  O2-  O  1  0.59126589  0.28493502  0.87743950  1
+  O2-  O  1  0.40873411  0.78493502  0.62256050  1
+  O2-  O  1  0.66859047  0.60917055  0.48183512  1
+  O2-  O  1  0.33140953  0.10917055  0.01816488  1
+  O2-  O  1  0.33140953  0.39082945  0.51816488  1
+  O2-  O  1  0.66859047  0.89082945  0.98183512  1
+  O2-  O  1  0.81315610  0.99719530  0.75336100  1
+  O2-  O  1  0.18684390  0.49719530  0.74663900  1
+  O2-  O  1  0.18684390  0.00280470  0.24663900  1
+  O2-  O  1  0.81315610  0.50280470  0.25336100  1
+  O2-  O  1  0.88804113  0.66108312  0.88749930  1
+  O2-  O  1  0.11195887  0.16108312  0.61250070  1
+  O2-  O  1  0.11195887  0.33891688  0.11250070  1
+  O2-  O  1  0.88804113  0.83891688  0.38749930  1

@@ -1,0 +1,58 @@
+# generated using pymatgen
+data_YTa3O9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.26361273
+_cell_length_b   7.47055200
+_cell_length_c   8.23498685
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   93.03572455
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YTa3O9
+_chemical_formula_sum   'Y2 Ta6 O18'
+_cell_volume   323.36250595
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Y3+  3.0
+  Ta5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y3+  Y  1  0.03485852  0.25000000  0.43377938  1
+  Y3+  Y  1  0.96514148  0.75000000  0.56622062  1
+  Ta5+  Ta  1  0.00000000  0.00000000  0.00000000  1
+  Ta5+  Ta  1  0.00000000  0.50000000  0.00000000  1
+  Ta5+  Ta  1  0.46829556  0.49381383  0.69485550  1
+  Ta5+  Ta  1  0.46829556  0.00618617  0.69485550  1
+  Ta5+  Ta  1  0.53170444  0.99381383  0.30514450  1
+  Ta5+  Ta  1  0.53170444  0.50618617  0.30514450  1
+  O2-  O  1  0.10046259  0.25000000  0.97786703  1
+  O2-  O  1  0.14508303  0.93361436  0.78343346  1
+  O2-  O  1  0.14508303  0.56638564  0.78343346  1
+  O2-  O  1  0.25716656  0.95577259  0.46858708  1
+  O2-  O  1  0.25716656  0.54422741  0.46858708  1
+  O2-  O  1  0.33139828  0.25000000  0.65346844  1
+  O2-  O  1  0.32770771  0.94337777  0.11985161  1
+  O2-  O  1  0.32770771  0.55662223  0.11985161  1
+  O2-  O  1  0.41730023  0.25000000  0.31251607  1
+  O2-  O  1  0.58269977  0.75000000  0.68748393  1
+  O2-  O  1  0.67229229  0.05662223  0.88014839  1
+  O2-  O  1  0.67229229  0.44337777  0.88014839  1
+  O2-  O  1  0.66860172  0.75000000  0.34653156  1
+  O2-  O  1  0.74283344  0.04422741  0.53141292  1
+  O2-  O  1  0.74283344  0.45577259  0.53141292  1
+  O2-  O  1  0.85491697  0.06638564  0.21656654  1
+  O2-  O  1  0.85491697  0.43361436  0.21656654  1
+  O2-  O  1  0.89953741  0.75000000  0.02213297  1

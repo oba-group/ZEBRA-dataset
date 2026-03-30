@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_ZrS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.09909099
+_cell_length_b   3.65222480
+_cell_length_c   9.08206167
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   97.39057490
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrS3
+_chemical_formula_sum   'Zr2 S6'
+_cell_volume   167.73035503
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Zr4+  4.0
+  S1.33-  -1.3333333333333333
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr4+  Zr  1  0.28522693  0.25000000  0.65394747  1
+  Zr4+  Zr  1  0.71477307  0.75000000  0.34605253  1
+  S1.33-  S  1  0.12174427  0.75000000  0.82860451  1
+  S1.33-  S  1  0.87825573  0.25000000  0.17139549  1
+  S1.33-  S  1  0.53015757  0.75000000  0.82798080  1
+  S1.33-  S  1  0.46984243  0.25000000  0.17201920  1
+  S1.33-  S  1  0.23750934  0.75000000  0.44562657  1
+  S1.33-  S  1  0.76249066  0.25000000  0.55437343  1

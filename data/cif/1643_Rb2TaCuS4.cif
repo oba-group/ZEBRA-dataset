@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_Rb2TaCuS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   13.58423273
+_cell_length_b   12.12768510
+_cell_length_c   7.27850618
+_cell_angle_alpha   84.95461846
+_cell_angle_beta   62.78759734
+_cell_angle_gamma   32.25778420
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2TaCuS4
+_chemical_formula_sum   'Rb4 Ta2 Cu2 S8'
+_cell_volume   442.26544891
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  Ta5+  5.0
+  Cu+  1.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.32148287  0.32148287  0.67851713  1
+  Rb+  Rb  1  0.67851713  0.67851713  0.32148287  1
+  Rb+  Rb  1  0.92851713  0.92851713  0.57148287  1
+  Rb+  Rb  1  0.57148287  0.57148287  0.92851713  1
+  Ta5+  Ta  1  0.50000000  0.50000000  0.50000000  1
+  Ta5+  Ta  1  0.75000000  0.75000000  0.75000000  1
+  Cu+  Cu  1  0.00000000  0.00000000  0.00000000  1
+  Cu+  Cu  1  0.25000000  0.25000000  0.25000000  1
+  S2-  S  1  0.29733055  0.59313339  0.89824224  1
+  S2-  S  1  0.21129382  0.89824224  0.59313339  1
+  S2-  S  1  0.89824224  0.21129382  0.29733055  1
+  S2-  S  1  0.59313339  0.29733055  0.21129382  1
+  S2-  S  1  0.65686661  0.95266945  0.03870618  1
+  S2-  S  1  0.35175776  0.03870618  0.95266945  1
+  S2-  S  1  0.03870618  0.35175776  0.65686661  1
+  S2-  S  1  0.95266945  0.65686661  0.35175776  1

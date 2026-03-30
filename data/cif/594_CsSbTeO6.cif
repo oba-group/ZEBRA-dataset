@@ -1,0 +1,51 @@
+# generated using pymatgen
+data_CsSbTeO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.25893604
+_cell_length_b   7.25893604
+_cell_length_c   7.25893604
+_cell_angle_alpha   120.30408994
+_cell_angle_beta   119.79411682
+_cell_angle_gamma   89.91553970
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsSbTeO6
+_chemical_formula_sum   'Cs2 Sb2 Te2 O12'
+_cell_volume   270.25278380
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Sb5+  5.0
+  Te6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.37395003  0.62395003  0.75000000  1
+  Cs+  Cs  1  0.62604997  0.37604997  0.25000000  1
+  Sb5+  Sb  1  0.00000000  0.00000000  0.50000000  1
+  Sb5+  Sb  1  0.00000000  0.50000000  0.00000000  1
+  Te6+  Te  1  0.00000000  0.00000000  0.00000000  1
+  Te6+  Te  1  0.50000000  0.00000000  0.50000000  1
+  O2-  O  1  0.32034000  0.07034000  0.25000000  1
+  O2-  O  1  0.92477205  0.67477205  0.25000000  1
+  O2-  O  1  0.32805249  0.68256030  0.25682611  1
+  O2-  O  1  0.92573419  0.07122738  0.24317389  1
+  O2-  O  1  0.32805249  0.07122738  0.64549319  1
+  O2-  O  1  0.92573419  0.68256030  0.85450681  1
+  O2-  O  1  0.67966000  0.92966000  0.75000000  1
+  O2-  O  1  0.07522795  0.32522795  0.75000000  1
+  O2-  O  1  0.67194751  0.31743970  0.74317389  1
+  O2-  O  1  0.07426581  0.92877262  0.75682611  1
+  O2-  O  1  0.67194751  0.92877262  0.35450681  1
+  O2-  O  1  0.07426581  0.31743970  0.14549319  1

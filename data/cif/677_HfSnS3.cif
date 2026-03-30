@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_HfSnS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.14612501
+_cell_length_b   3.71395238
+_cell_length_c   13.78907173
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HfSnS3
+_chemical_formula_sum   'Hf4 Sn4 S12'
+_cell_volume   468.39094948
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Hf4+  4.0
+  Sn2+  2.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf4+  Hf  1  0.83712904  0.75000000  0.95009415  1
+  Hf4+  Hf  1  0.16287096  0.25000000  0.04990585  1
+  Hf4+  Hf  1  0.33712904  0.75000000  0.54990585  1
+  Hf4+  Hf  1  0.66287096  0.25000000  0.45009415  1
+  Sn2+  Sn  1  0.46517987  0.75000000  0.16994562  1
+  Sn2+  Sn  1  0.53482013  0.25000000  0.83005438  1
+  Sn2+  Sn  1  0.96517987  0.75000000  0.33005438  1
+  Sn2+  Sn  1  0.03482013  0.25000000  0.66994562  1
+  S2-  S  1  0.51293438  0.25000000  0.60856722  1
+  S2-  S  1  0.48706562  0.75000000  0.39143278  1
+  S2-  S  1  0.01293438  0.25000000  0.89143278  1
+  S2-  S  1  0.98706562  0.75000000  0.10856722  1
+  S2-  S  1  0.66693293  0.25000000  0.00806426  1
+  S2-  S  1  0.33306707  0.75000000  0.99193574  1
+  S2-  S  1  0.16693293  0.25000000  0.49193574  1
+  S2-  S  1  0.83306707  0.75000000  0.50806426  1
+  S2-  S  1  0.72467820  0.75000000  0.78315407  1
+  S2-  S  1  0.27532180  0.25000000  0.21684593  1
+  S2-  S  1  0.22467820  0.75000000  0.71684593  1
+  S2-  S  1  0.77532180  0.25000000  0.28315407  1

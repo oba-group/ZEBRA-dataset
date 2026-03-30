@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_Ba2CdGe2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.67327690
+_cell_length_b   8.67327690
+_cell_length_c   5.55601886
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2CdGe2O7
+_chemical_formula_sum   'Ba4 Cd2 Ge4 O14'
+_cell_volume   417.95558677
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Cd2+  2.0
+  Ge4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.16514994  0.33485006  0.50649776  1
+  Ba2+  Ba  1  0.83485006  0.66514994  0.50649776  1
+  Ba2+  Ba  1  0.66514994  0.16514994  0.49350224  1
+  Ba2+  Ba  1  0.33485006  0.83485006  0.49350224  1
+  Cd2+  Cd  1  0.00000000  0.00000000  0.00000000  1
+  Cd2+  Cd  1  0.50000000  0.50000000  0.00000000  1
+  Ge4+  Ge  1  0.63828176  0.86171824  0.94793669  1
+  Ge4+  Ge  1  0.36171824  0.13828176  0.94793669  1
+  Ge4+  Ge  1  0.13828176  0.63828176  0.05206331  1
+  Ge4+  Ge  1  0.86171824  0.36171824  0.05206331  1
+  O2-  O  1  0.00000000  0.50000000  0.17315154  1
+  O2-  O  1  0.50000000  0.00000000  0.82684846  1
+  O2-  O  1  0.63912403  0.86087597  0.26378589  1
+  O2-  O  1  0.36087597  0.13912403  0.26378589  1
+  O2-  O  1  0.13912403  0.63912403  0.73621411  1
+  O2-  O  1  0.86087597  0.36087597  0.73621411  1
+  O2-  O  1  0.07722805  0.80622417  0.21399289  1
+  O2-  O  1  0.92277195  0.19377583  0.21399289  1
+  O2-  O  1  0.19377583  0.07722805  0.78600711  1
+  O2-  O  1  0.42277195  0.30622417  0.78600711  1
+  O2-  O  1  0.80622417  0.92277195  0.78600711  1
+  O2-  O  1  0.57722805  0.69377583  0.78600711  1
+  O2-  O  1  0.30622417  0.57722805  0.21399289  1
+  O2-  O  1  0.69377583  0.42277195  0.21399289  1

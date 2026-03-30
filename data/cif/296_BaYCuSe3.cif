@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_BaYCuSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.20711019
+_cell_length_b   7.20711019
+_cell_length_c   10.50319605
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   146.65538500
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaYCuSe3
+_chemical_formula_sum   'Ba2 Y2 Cu2 Se6'
+_cell_volume   299.88074253
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Y3+  3.0
+  Cu+  1.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.25318718  0.74681282  0.25000000  1
+  Ba2+  Ba  1  0.74681282  0.25318718  0.75000000  1
+  Y3+  Y  1  0.00000000  0.00000000  0.50000000  1
+  Y3+  Y  1  0.00000000  0.00000000  0.00000000  1
+  Cu+  Cu  1  0.53182050  0.46817950  0.25000000  1
+  Cu+  Cu  1  0.46817950  0.53182050  0.75000000  1
+  Se2-  Se  1  0.63496497  0.36503503  0.43898399  1
+  Se2-  Se  1  0.36503503  0.63496497  0.56101601  1
+  Se2-  Se  1  0.63496497  0.36503503  0.06101601  1
+  Se2-  Se  1  0.36503503  0.63496497  0.93898399  1
+  Se2-  Se  1  0.93142570  0.06857430  0.25000000  1
+  Se2-  Se  1  0.06857430  0.93142570  0.75000000  1

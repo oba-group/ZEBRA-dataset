@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_ZrTlCuS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.17347263
+_cell_length_b   7.17347263
+_cell_length_c   9.73647177
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   150.00375848
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrTlCuS3
+_chemical_formula_sum   'Zr2 Tl2 Cu2 S6'
+_cell_volume   250.48467302
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Zr4+  4.0
+  Tl+  1.0
+  Cu+  1.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr4+  Zr  1  0.00000000  0.00000000  0.50000000  1
+  Zr4+  Zr  1  0.00000000  0.00000000  0.00000000  1
+  Tl+  Tl  1  0.74371087  0.25628913  0.25000000  1
+  Tl+  Tl  1  0.25628913  0.74371087  0.75000000  1
+  Cu+  Cu  1  0.53790467  0.46209533  0.75000000  1
+  Cu+  Cu  1  0.46209533  0.53790467  0.25000000  1
+  S2-  S  1  0.37471902  0.62528098  0.05201966  1
+  S2-  S  1  0.62528098  0.37471902  0.94798034  1
+  S2-  S  1  0.62528098  0.37471902  0.55201966  1
+  S2-  S  1  0.37471902  0.62528098  0.44798034  1
+  S2-  S  1  0.93706261  0.06293739  0.75000000  1
+  S2-  S  1  0.06293739  0.93706261  0.25000000  1

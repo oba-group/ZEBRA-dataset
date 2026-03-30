@@ -1,0 +1,61 @@
+# generated using pymatgen
+data_KGaGeS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.88336755
+_cell_length_b   16.01522519
+_cell_length_c   7.16790947
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   109.60273345
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KGaGeS4
+_chemical_formula_sum   'K4 Ga4 Ge4 S16'
+_cell_volume   744.38314764
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Ga3+  3.0
+  Ge4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.97518642  0.39224369  0.82216737  1
+  K+  K  1  0.02481358  0.89224369  0.17783263  1
+  K+  K  1  0.50372327  0.60367633  0.16863784  1
+  K+  K  1  0.49627673  0.10367633  0.83136216  1
+  Ga3+  Ga  1  0.14783867  0.58469232  0.51199009  1
+  Ga3+  Ga  1  0.85216133  0.08469232  0.48800991  1
+  Ga3+  Ga  1  0.61254473  0.27422154  0.29970028  1
+  Ga3+  Ga  1  0.38745527  0.77422154  0.70029972  1
+  Ge4+  Ge  1  0.33907664  0.42089431  0.47146382  1
+  Ge4+  Ge  1  0.66092336  0.92089431  0.52853618  1
+  Ge4+  Ge  1  0.89116811  0.72284943  0.71777149  1
+  Ge4+  Ge  1  0.10883189  0.22284943  0.28222851  1
+  S2-  S  1  0.86250462  0.59232499  0.60493973  1
+  S2-  S  1  0.13749538  0.09232499  0.39506027  1
+  S2-  S  1  0.62124664  0.41224358  0.38691955  1
+  S2-  S  1  0.37875336  0.91224358  0.61308045  1
+  S2-  S  1  0.76725904  0.79942788  0.43807181  1
+  S2-  S  1  0.23274096  0.29942788  0.56192819  1
+  S2-  S  1  0.74052112  0.20274277  0.58182404  1
+  S2-  S  1  0.25947888  0.70274277  0.41817596  1
+  S2-  S  1  0.20616143  0.75949515  0.91264725  1
+  S2-  S  1  0.79383857  0.25949515  0.08735275  1
+  S2-  S  1  0.29239861  0.24091442  0.08301864  1
+  S2-  S  1  0.70760139  0.74091442  0.91698136  1
+  S2-  S  1  0.90592391  0.99378010  0.75348390  1
+  S2-  S  1  0.09407609  0.49378010  0.24651610  1
+  S2-  S  1  0.61450852  0.00048948  0.26094688  1
+  S2-  S  1  0.38549148  0.50048948  0.73905312  1

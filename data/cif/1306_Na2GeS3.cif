@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Na2GeS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.78759641
+_cell_length_b   15.31668096
+_cell_length_c   5.74468952
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   113.23103489
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2GeS3
+_chemical_formula_sum   'Na8 Ge4 S12'
+_cell_volume   548.81478719
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Ge4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.45120462  0.66807577  0.48529344  1
+  Na+  Na  1  0.54879538  0.16807577  0.01470656  1
+  Na+  Na  1  0.54879538  0.33192423  0.51470656  1
+  Na+  Na  1  0.45120462  0.83192423  0.98529344  1
+  Na+  Na  1  0.22072165  0.02873941  0.33342357  1
+  Na+  Na  1  0.22072165  0.47126059  0.83342357  1
+  Na+  Na  1  0.77927835  0.52873941  0.16657643  1
+  Na+  Na  1  0.77927835  0.97126059  0.66657643  1
+  Ge4+  Ge  1  0.95163439  0.32965326  0.14258159  1
+  Ge4+  Ge  1  0.04836561  0.82965326  0.35741841  1
+  Ge4+  Ge  1  0.04836561  0.67034674  0.85741841  1
+  Ge4+  Ge  1  0.95163439  0.17034674  0.64258159  1
+  S2-  S  1  0.39006947  0.85571655  0.45443710  1
+  S2-  S  1  0.60993053  0.35571655  0.04556290  1
+  S2-  S  1  0.60993053  0.14428345  0.54556290  1
+  S2-  S  1  0.39006947  0.64428345  0.95443710  1
+  S2-  S  1  0.02306663  0.19096822  0.28986845  1
+  S2-  S  1  0.97693337  0.69096822  0.21013155  1
+  S2-  S  1  0.97693337  0.80903178  0.71013155  1
+  S2-  S  1  0.02306663  0.30903178  0.78986845  1
+  S2-  S  1  0.82180942  0.93472731  0.17425158  1
+  S2-  S  1  0.17819058  0.43472731  0.32574842  1
+  S2-  S  1  0.17819058  0.06527269  0.82574842  1
+  S2-  S  1  0.82180942  0.56527269  0.67425158  1

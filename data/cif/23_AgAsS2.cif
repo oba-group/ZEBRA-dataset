@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_AgAsS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.46633190
+_cell_length_b   8.46633191
+_cell_length_c   8.46633215
+_cell_angle_alpha   108.12452067
+_cell_angle_beta   108.12452066
+_cell_angle_gamma   108.12452655
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AgAsS2
+_chemical_formula_sum   'Ag6 As6 S12'
+_cell_volume   489.06479926
+_cell_formula_units_Z   6
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ag+  1.0
+  As3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag+  Ag  1  0.73875296  0.91029839  0.32070010  1
+  Ag+  Ag  1  0.91029839  0.32070010  0.73875296  1
+  Ag+  Ag  1  0.32070010  0.73875296  0.91029839  1
+  Ag+  Ag  1  0.26124704  0.08970161  0.67929990  1
+  Ag+  Ag  1  0.08970161  0.67929990  0.26124704  1
+  Ag+  Ag  1  0.67929990  0.26124704  0.08970161  1
+  As3+  As  1  0.36134209  0.43254256  0.14770818  1
+  As3+  As  1  0.85229182  0.63865791  0.56745744  1
+  As3+  As  1  0.63865791  0.56745744  0.85229182  1
+  As3+  As  1  0.43254256  0.14770818  0.36134209  1
+  As3+  As  1  0.14770818  0.36134209  0.43254256  1
+  As3+  As  1  0.56745744  0.85229182  0.63865791  1
+  S2-  S  1  0.06876569  0.34831841  0.14178592  1
+  S2-  S  1  0.34831841  0.14178592  0.06876569  1
+  S2-  S  1  0.14178592  0.06876569  0.34831841  1
+  S2-  S  1  0.93123431  0.65168159  0.85821408  1
+  S2-  S  1  0.65168159  0.85821408  0.93123431  1
+  S2-  S  1  0.85821408  0.93123431  0.65168159  1
+  S2-  S  1  0.25254653  0.39104338  0.85267666  1
+  S2-  S  1  0.39104338  0.85267666  0.25254653  1
+  S2-  S  1  0.14732334  0.74745347  0.60895662  1
+  S2-  S  1  0.74745347  0.60895662  0.14732334  1
+  S2-  S  1  0.60895662  0.14732334  0.74745347  1
+  S2-  S  1  0.85267666  0.25254653  0.39104338  1

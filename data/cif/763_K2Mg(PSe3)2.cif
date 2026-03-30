@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_K2Mg(PSe3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.50139407
+_cell_length_b   12.77763366
+_cell_length_c   8.74619415
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   123.30771413
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2Mg(PSe3)2
+_chemical_formula_sum   'K4 Mg2 P4 Se12'
+_cell_volume   607.21684952
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Mg2+  2.0
+  P4+  4.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.34957790  0.20054570  0.06405065  1
+  K+  K  1  0.65042210  0.70054570  0.43594935  1
+  K+  K  1  0.65042210  0.79945430  0.93594935  1
+  K+  K  1  0.34957790  0.29945430  0.56405065  1
+  Mg2+  Mg  1  0.00000000  0.00000000  0.50000000  1
+  Mg2+  Mg  1  0.00000000  0.50000000  0.00000000  1
+  P4+  P  1  0.65303394  0.47387644  0.14100683  1
+  P4+  P  1  0.34696606  0.52612356  0.85899317  1
+  P4+  P  1  0.65303394  0.02612356  0.64100683  1
+  P4+  P  1  0.34696606  0.97387644  0.35899317  1
+  Se2-  Se  1  0.53526555  0.54855374  0.71696978  1
+  Se2-  Se  1  0.46473445  0.04855374  0.78303022  1
+  Se2-  Se  1  0.46473445  0.45144626  0.28303022  1
+  Se2-  Se  1  0.53526555  0.95144626  0.21696978  1
+  Se2-  Se  1  0.92769503  0.59986052  0.24596166  1
+  Se2-  Se  1  0.07230497  0.09986052  0.25403834  1
+  Se2-  Se  1  0.07230497  0.40013948  0.75403834  1
+  Se2-  Se  1  0.92769503  0.90013948  0.74596166  1
+  Se2-  Se  1  0.81412261  0.33438503  0.09797300  1
+  Se2-  Se  1  0.18587739  0.83438503  0.40202700  1
+  Se2-  Se  1  0.18587739  0.66561497  0.90202700  1
+  Se2-  Se  1  0.81412261  0.16561497  0.59797300  1

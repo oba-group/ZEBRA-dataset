@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_LaZrNO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.77552849
+_cell_length_b   8.47866204
+_cell_length_c   5.73629411
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaZrNO2
+_chemical_formula_sum   'La4 Zr4 N4 O8'
+_cell_volume   280.89917611
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  La3+  3.0
+  Zr4+  4.0
+  N3-  -3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La3+  La  1  0.53336505  0.25000000  0.48834949  1
+  La3+  La  1  0.03336505  0.25000000  0.01165051  1
+  La3+  La  1  0.46663495  0.75000000  0.51165051  1
+  La3+  La  1  0.96663495  0.75000000  0.98834949  1
+  Zr4+  Zr  1  0.00000000  0.00000000  0.50000000  1
+  Zr4+  Zr  1  0.50000000  0.50000000  0.00000000  1
+  Zr4+  Zr  1  0.00000000  0.50000000  0.50000000  1
+  Zr4+  Zr  1  0.50000000  0.00000000  0.00000000  1
+  N3-  N  1  0.96987621  0.25000000  0.42187813  1
+  N3-  N  1  0.46987621  0.25000000  0.07812187  1
+  N3-  N  1  0.03012379  0.75000000  0.57812187  1
+  N3-  N  1  0.53012379  0.75000000  0.92187813  1
+  O2-  O  1  0.82042125  0.03454064  0.82088058  1
+  O2-  O  1  0.32042125  0.46545936  0.67911942  1
+  O2-  O  1  0.17957875  0.53454064  0.17911942  1
+  O2-  O  1  0.67957875  0.96545936  0.32088058  1
+  O2-  O  1  0.17957875  0.96545936  0.17911942  1
+  O2-  O  1  0.67957875  0.53454064  0.32088058  1
+  O2-  O  1  0.82042125  0.46545936  0.82088058  1
+  O2-  O  1  0.32042125  0.03454064  0.67911942  1

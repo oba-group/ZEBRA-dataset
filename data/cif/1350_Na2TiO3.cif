@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Na2TiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.33154170
+_cell_length_b   5.33154170
+_cell_length_c   10.80416496
+_cell_angle_alpha   94.83321778
+_cell_angle_beta   94.83321778
+_cell_angle_gamma   120.01978076
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2TiO3
+_chemical_formula_sum   'Na8 Ti4 O12'
+_cell_volume   262.10886537
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Ti4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.15882453  0.31771471  0.99990233  1
+  Na+  Na  1  0.00000000  0.50000000  0.50000000  1
+  Na+  Na  1  0.08520792  0.91479208  0.75000000  1
+  Na+  Na  1  0.68228529  0.84117547  0.50009767  1
+  Na+  Na  1  0.50000000  0.00000000  0.00000000  1
+  Na+  Na  1  0.31771471  0.15882453  0.49990233  1
+  Na+  Na  1  0.91479208  0.08520792  0.25000000  1
+  Na+  Na  1  0.84117547  0.68228529  0.00009767  1
+  Ti4+  Ti  1  0.24906806  0.75093194  0.25000000  1
+  Ti4+  Ti  1  0.41850182  0.58149818  0.75000000  1
+  Ti4+  Ti  1  0.58149818  0.41850182  0.25000000  1
+  Ti4+  Ti  1  0.75093194  0.24906806  0.75000000  1
+  O2-  O  1  0.04961342  0.25053306  0.64498961  1
+  O2-  O  1  0.32225717  0.49264528  0.35373755  1
+  O2-  O  1  0.12025611  0.57697293  0.85332242  1
+  O2-  O  1  0.50735472  0.67774283  0.14626245  1
+  O2-  O  1  0.25053306  0.04961342  0.14498961  1
+  O2-  O  1  0.57697293  0.12025611  0.35332242  1
+  O2-  O  1  0.42302707  0.87974389  0.64667758  1
+  O2-  O  1  0.74946694  0.95038658  0.85501039  1
+  O2-  O  1  0.49264528  0.32225717  0.85373755  1
+  O2-  O  1  0.87974389  0.42302707  0.14667758  1
+  O2-  O  1  0.67774283  0.50735472  0.64626245  1
+  O2-  O  1  0.95038658  0.74946694  0.35501039  1

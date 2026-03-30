@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ca2PbO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.81862520
+_cell_length_b   9.77715875
+_cell_length_c   3.37379810
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2PbO4
+_chemical_formula_sum   'Ca4 Pb2 O8'
+_cell_volume   191.93409958
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Pb4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.42788352  0.81805175  0.50000000  1
+  Ca2+  Ca  1  0.57211648  0.18194825  0.50000000  1
+  Ca2+  Ca  1  0.92788352  0.68194825  0.50000000  1
+  Ca2+  Ca  1  0.07211648  0.31805175  0.50000000  1
+  Pb4+  Pb  1  0.50000000  0.50000000  0.00000000  1
+  Pb4+  Pb  1  0.00000000  0.00000000  0.00000000  1
+  O2-  O  1  0.14198586  0.79646918  0.00000000  1
+  O2-  O  1  0.85801414  0.20353082  0.00000000  1
+  O2-  O  1  0.64198586  0.70353082  0.00000000  1
+  O2-  O  1  0.35801414  0.29646918  0.00000000  1
+  O2-  O  1  0.25778465  0.54740180  0.50000000  1
+  O2-  O  1  0.74221535  0.45259820  0.50000000  1
+  O2-  O  1  0.24221535  0.04740180  0.50000000  1
+  O2-  O  1  0.75778465  0.95259820  0.50000000  1

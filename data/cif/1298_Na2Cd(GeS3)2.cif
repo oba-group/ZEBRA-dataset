@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_Na2Cd(GeS3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.29017671
+_cell_length_b   7.29017671
+_cell_length_c   11.53219881
+_cell_angle_alpha   94.41832742
+_cell_angle_beta   94.41832742
+_cell_angle_gamma   120.26553611
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2Cd(GeS3)2
+_chemical_formula_sum   'Na4 Cd2 Ge4 S12'
+_cell_volume   522.98687856
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Cd2+  2.0
+  Ge4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.76268464  0.16369017  0.87645273  1
+  Na+  Na  1  0.16369017  0.76268464  0.37645273  1
+  Na+  Na  1  0.56252321  0.57920086  0.01275876  1
+  Na+  Na  1  0.57920086  0.56252321  0.51275876  1
+  Cd2+  Cd  1  0.15207765  0.65165021  0.72038395  1
+  Cd2+  Cd  1  0.65165021  0.15207765  0.22038395  1
+  Ge4+  Ge  1  0.18914881  0.23562929  0.24741818  1
+  Ge4+  Ge  1  0.23562929  0.18914881  0.74741818  1
+  Ge4+  Ge  1  0.88584150  0.16440196  0.49887997  1
+  Ge4+  Ge  1  0.16440196  0.88584150  0.99887997  1
+  S2-  S  1  0.03482463  0.41002889  0.19282219  1
+  S2-  S  1  0.41002889  0.03482463  0.69282219  1
+  S2-  S  1  0.60466721  0.91646212  0.37908529  1
+  S2-  S  1  0.91646212  0.60466721  0.87908529  1
+  S2-  S  1  0.88202610  0.01838449  0.66598798  1
+  S2-  S  1  0.01838449  0.88202610  0.16598798  1
+  S2-  S  1  0.48111169  0.91554559  0.02527457  1
+  S2-  S  1  0.91554559  0.48111169  0.52527457  1
+  S2-  S  1  0.42210117  0.53457333  0.73822454  1
+  S2-  S  1  0.53457333  0.42210117  0.23822454  1
+  S2-  S  1  0.18297122  0.17815425  0.43928182  1
+  S2-  S  1  0.17815425  0.18297122  0.93928182  1

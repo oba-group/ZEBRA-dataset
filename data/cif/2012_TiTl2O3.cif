@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_TiTl2O3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.44567030
+_cell_length_b   3.84904562
+_cell_length_c   9.60215118
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiTl2O3
+_chemical_formula_sum   'Ti4 Tl8 O12'
+_cell_volume   459.98099648
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ti4+  4.0
+  Tl+  1.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti4+  Ti  1  0.90500818  0.75000000  0.45576837  1
+  Ti4+  Ti  1  0.59499182  0.25000000  0.95576837  1
+  Ti4+  Ti  1  0.09499182  0.25000000  0.54423163  1
+  Ti4+  Ti  1  0.40500818  0.75000000  0.04423163  1
+  Tl+  Tl  1  0.34384095  0.25000000  0.74776512  1
+  Tl+  Tl  1  0.84384095  0.25000000  0.75223488  1
+  Tl+  Tl  1  0.15615905  0.75000000  0.24776512  1
+  Tl+  Tl  1  0.65615905  0.75000000  0.25223488  1
+  Tl+  Tl  1  0.40446076  0.25000000  0.37249833  1
+  Tl+  Tl  1  0.59553924  0.75000000  0.62750167  1
+  Tl+  Tl  1  0.09553924  0.75000000  0.87249833  1
+  Tl+  Tl  1  0.90446076  0.25000000  0.12750167  1
+  O2-  O  1  0.44640369  0.25000000  0.04663459  1
+  O2-  O  1  0.55359631  0.75000000  0.95336541  1
+  O2-  O  1  0.05359631  0.75000000  0.54663459  1
+  O2-  O  1  0.94640369  0.25000000  0.45336541  1
+  O2-  O  1  0.20193498  0.25000000  0.41431336  1
+  O2-  O  1  0.79806502  0.75000000  0.58568664  1
+  O2-  O  1  0.29806502  0.75000000  0.91431336  1
+  O2-  O  1  0.84739422  0.75000000  0.27674157  1
+  O2-  O  1  0.34739422  0.75000000  0.22325843  1
+  O2-  O  1  0.65260578  0.25000000  0.77674157  1
+  O2-  O  1  0.15260578  0.25000000  0.72325843  1
+  O2-  O  1  0.70193498  0.25000000  0.08568664  1

@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_TlAgS
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.03327933
+_cell_length_b   4.41019354
+_cell_length_c   7.16877344
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TlAgS
+_chemical_formula_sum   'Tl4 Ag4 S4'
+_cell_volume   253.97757511
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Tl+  1.0
+  Ag+  1.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl+  Tl  1  0.99555558  0.75000000  0.17763561  1
+  Tl+  Tl  1  0.00444442  0.25000000  0.82236439  1
+  Tl+  Tl  1  0.49555558  0.75000000  0.32236439  1
+  Tl+  Tl  1  0.50444442  0.25000000  0.67763561  1
+  Ag+  Ag  1  0.67259841  0.25000000  0.08508855  1
+  Ag+  Ag  1  0.32740159  0.75000000  0.91491145  1
+  Ag+  Ag  1  0.17259841  0.25000000  0.41491145  1
+  Ag+  Ag  1  0.82740159  0.75000000  0.58508855  1
+  S2-  S  1  0.18010805  0.75000000  0.60223420  1
+  S2-  S  1  0.81989195  0.25000000  0.39776580  1
+  S2-  S  1  0.68010805  0.75000000  0.89776580  1
+  S2-  S  1  0.31989195  0.25000000  0.10223420  1

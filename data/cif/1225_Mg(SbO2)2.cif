@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_Mg(SbO2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.41486753
+_cell_length_b   8.41486753
+_cell_length_c   5.99120761
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg(SbO2)2
+_chemical_formula_sum   'Mg4 Sb8 O16'
+_cell_volume   424.23738419
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Mg2+  2.0
+  Sb3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg2+  Mg  1  0.50000000  0.00000000  0.25000000  1
+  Mg2+  Mg  1  0.00000000  0.50000000  0.75000000  1
+  Mg2+  Mg  1  0.50000000  0.00000000  0.75000000  1
+  Mg2+  Mg  1  0.00000000  0.50000000  0.25000000  1
+  Sb3+  Sb  1  0.33534898  0.32746132  0.00000000  1
+  Sb3+  Sb  1  0.32746132  0.66465102  0.50000000  1
+  Sb3+  Sb  1  0.67253868  0.33534898  0.50000000  1
+  Sb3+  Sb  1  0.16465102  0.82746132  0.00000000  1
+  Sb3+  Sb  1  0.83534898  0.17253868  0.00000000  1
+  Sb3+  Sb  1  0.66465102  0.67253868  0.00000000  1
+  Sb3+  Sb  1  0.82746132  0.83534898  0.50000000  1
+  Sb3+  Sb  1  0.17253868  0.16465102  0.50000000  1
+  O2-  O  1  0.36075760  0.09650806  0.00000000  1
+  O2-  O  1  0.09650806  0.63924240  0.50000000  1
+  O2-  O  1  0.90349194  0.36075760  0.50000000  1
+  O2-  O  1  0.13924240  0.59650806  0.00000000  1
+  O2-  O  1  0.86075760  0.40349194  0.00000000  1
+  O2-  O  1  0.63924240  0.90349194  0.00000000  1
+  O2-  O  1  0.59650806  0.86075760  0.50000000  1
+  O2-  O  1  0.40349194  0.13924240  0.50000000  1
+  O2-  O  1  0.67566591  0.17566591  0.25000000  1
+  O2-  O  1  0.17566591  0.32433409  0.75000000  1
+  O2-  O  1  0.82433409  0.67566591  0.75000000  1
+  O2-  O  1  0.32433409  0.82433409  0.25000000  1
+  O2-  O  1  0.32433409  0.82433409  0.75000000  1
+  O2-  O  1  0.82433409  0.67566591  0.25000000  1
+  O2-  O  1  0.17566591  0.32433409  0.25000000  1
+  O2-  O  1  0.67566591  0.17566591  0.75000000  1

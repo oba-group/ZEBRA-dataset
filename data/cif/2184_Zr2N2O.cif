@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_Zr2N2O
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.03752472
+_cell_length_b   7.03752472
+_cell_length_c   8.29946117
+_cell_angle_alpha   99.98569744
+_cell_angle_beta   99.98569744
+_cell_angle_gamma   27.24900569
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr2N2O
+_chemical_formula_sum   'Zr6 N6 O3'
+_cell_volume   185.18071925
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Zr4+  4.0
+  N3-  -3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr4+  Zr  1  0.03085283  0.03085283  0.80874134  1
+  Zr4+  Zr  1  0.63037102  0.63037102  0.47569891  1
+  Zr4+  Zr  1  0.69384100  0.69384100  0.13163817  1
+  Zr4+  Zr  1  0.30615900  0.30615900  0.86836183  1
+  Zr4+  Zr  1  0.36962898  0.36962898  0.52430109  1
+  Zr4+  Zr  1  0.96914717  0.96914717  0.19125866  1
+  N3-  N  1  0.53413407  0.53413407  0.65614382  1
+  N3-  N  1  0.17199263  0.17199263  0.96445748  1
+  N3-  N  1  0.12789098  0.12789098  0.28533591  1
+  N3-  N  1  0.87210902  0.87210902  0.71466409  1
+  N3-  N  1  0.82800737  0.82800737  0.03554252  1
+  N3-  N  1  0.46586593  0.46586593  0.34385618  1
+  O2-  O  1  0.20983142  0.20983142  0.61717044  1
+  O2-  O  1  0.79016858  0.79016858  0.38282956  1
+  O2-  O  1  0.50000000  0.50000000  0.00000000  1

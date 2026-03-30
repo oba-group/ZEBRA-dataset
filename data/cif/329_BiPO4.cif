@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_BiPO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.45920056
+_cell_length_b   6.94639074
+_cell_length_c   8.13602912
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   126.43465292
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BiPO4
+_chemical_formula_sum   'Bi4 P4 O16'
+_cell_volume   293.69413749
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Bi3+  3.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi3+  Bi  1  0.19560213  0.35465445  0.78314844  1
+  Bi3+  Bi  1  0.19560213  0.14534555  0.28314844  1
+  Bi3+  Bi  1  0.80439787  0.64534555  0.21685156  1
+  Bi3+  Bi  1  0.80439787  0.85465445  0.71685156  1
+  P5+  P  1  0.68674979  0.33819615  0.79953102  1
+  P5+  P  1  0.68674979  0.16180385  0.29953102  1
+  P5+  P  1  0.31325021  0.66180385  0.20046898  1
+  P5+  P  1  0.31325021  0.83819615  0.70046898  1
+  O2-  O  1  0.82040760  0.49516169  0.75997388  1
+  O2-  O  1  0.82040760  0.00483831  0.25997388  1
+  O2-  O  1  0.17959240  0.50483831  0.24002612  1
+  O2-  O  1  0.17959240  0.99516169  0.74002612  1
+  O2-  O  1  0.86463823  0.15815065  0.88002560  1
+  O2-  O  1  0.86463823  0.34184935  0.38002560  1
+  O2-  O  1  0.13536177  0.84184935  0.11997440  1
+  O2-  O  1  0.13536177  0.65815065  0.61997440  1
+  O2-  O  1  0.64686146  0.39837744  0.96498567  1
+  O2-  O  1  0.64686146  0.10162256  0.46498567  1
+  O2-  O  1  0.35313854  0.60162256  0.03501433  1
+  O2-  O  1  0.35313854  0.89837744  0.53501433  1
+  O2-  O  1  0.40601703  0.29516576  0.61537394  1
+  O2-  O  1  0.40601703  0.20483424  0.11537394  1
+  O2-  O  1  0.59398297  0.70483424  0.38462606  1
+  O2-  O  1  0.59398297  0.79516576  0.88462606  1

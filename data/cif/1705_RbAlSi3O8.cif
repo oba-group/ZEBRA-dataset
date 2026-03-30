@@ -1,0 +1,59 @@
+# generated using pymatgen
+data_RbAlSi3O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.29912617
+_cell_length_b   7.74365182
+_cell_length_c   8.01880847
+_cell_angle_alpha   111.70715415
+_cell_angle_beta   104.45868827
+_cell_angle_gamma   103.97041320
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbAlSi3O8
+_chemical_formula_sum   'Rb2 Al2 Si6 O16'
+_cell_volume   378.66066892
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  Al3+  3.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.13873947  0.29507420  0.28422270  1
+  Rb+  Rb  1  0.86126053  0.70492580  0.71577730  1
+  Al3+  Al  1  0.21729586  0.81988710  0.20312554  1
+  Al3+  Al  1  0.78270414  0.18011290  0.79687446  1
+  Si4+  Si  1  0.23262039  0.19712672  0.82765623  1
+  Si4+  Si  1  0.76737961  0.80287328  0.17234377  1
+  Si4+  Si  1  0.34095143  0.59919992  0.84287333  1
+  Si4+  Si  1  0.35159083  0.83286731  0.60154080  1
+  Si4+  Si  1  0.65904857  0.40080008  0.15712667  1
+  Si4+  Si  1  0.64840917  0.16713269  0.39845920  1
+  O2-  O  1  0.28241390  0.65184826  0.66182469  1
+  O2-  O  1  0.71758610  0.34815174  0.33817531  1
+  O2-  O  1  0.40422151  0.05966182  0.30520707  1
+  O2-  O  1  0.41097191  0.29717089  0.04414076  1
+  O2-  O  1  0.59577849  0.94033818  0.69479293  1
+  O2-  O  1  0.58902809  0.70282911  0.95585924  1
+  O2-  O  1  0.25422521  0.72194970  0.36788219  1
+  O2-  O  1  0.27334861  0.35455559  0.73693345  1
+  O2-  O  1  0.74577479  0.27805030  0.63211781  1
+  O2-  O  1  0.72665139  0.64544441  0.26306655  1
+  O2-  O  1  0.22075665  0.66707888  0.98124717  1
+  O2-  O  1  0.24038849  0.98793610  0.68561080  1
+  O2-  O  1  0.77924335  0.33292112  0.01875283  1
+  O2-  O  1  0.75961151  0.01206390  0.31438920  1
+  O2-  O  1  0.98276776  0.85056347  0.14766887  1
+  O2-  O  1  0.01723224  0.14943653  0.85233113  1

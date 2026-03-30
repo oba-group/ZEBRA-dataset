@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_Ag2P2PbO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.36672100
+_cell_length_b   6.95310847
+_cell_length_c   10.10815161
+_cell_angle_alpha   71.20079571
+_cell_angle_beta   89.46054800
+_cell_angle_gamma   67.72686666
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ag2P2PbO7
+_chemical_formula_sum   'Ag4 P4 Pb2 O14'
+_cell_volume   327.67919773
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ag+  1.0
+  P5+  5.0
+  Pb2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag+  Ag  1  0.23508100  0.09413900  0.20310100  1
+  Ag+  Ag  1  0.27902000  0.77204600  0.96291800  1
+  Ag+  Ag  1  0.72098000  0.22795400  0.03708200  1
+  Ag+  Ag  1  0.76491900  0.90586100  0.79689900  1
+  P5+  P  1  0.85778500  0.63589300  0.15329600  1
+  P5+  P  1  0.14221500  0.36410700  0.84670400  1
+  P5+  P  1  0.13000500  0.15905700  0.63448900  1
+  P5+  P  1  0.86999500  0.84094300  0.36551100  1
+  Pb2+  Pb  1  0.51184800  0.61548500  0.63727500  1
+  Pb2+  Pb  1  0.48815200  0.38451500  0.36272500  1
+  O2-  O  1  0.32037800  0.91831600  0.72284200  1
+  O2-  O  1  0.17065400  0.14887200  0.96233900  1
+  O2-  O  1  0.16915000  0.79133000  0.34445600  1
+  O2-  O  1  0.34846600  0.45880100  0.86812800  1
+  O2-  O  1  0.67962200  0.08168400  0.27715800  1
+  O2-  O  1  0.84881500  0.53997500  0.81490300  1
+  O2-  O  1  0.15118500  0.46002500  0.18509700  1
+  O2-  O  1  0.22080200  0.31035200  0.70225500  1
+  O2-  O  1  0.77919800  0.68964800  0.29774500  1
+  O2-  O  1  0.18030800  0.22428700  0.48202700  1
+  O2-  O  1  0.81969200  0.77571300  0.51797300  1
+  O2-  O  1  0.83085000  0.20867000  0.65554400  1
+  O2-  O  1  0.65153400  0.54119900  0.13187200  1
+  O2-  O  1  0.82934600  0.85112800  0.03766100  1

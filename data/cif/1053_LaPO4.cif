@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_LaPO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.46795635
+_cell_length_b   7.05740660
+_cell_length_c   8.23722917
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   126.27664157
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaPO4
+_chemical_formula_sum   'La4 P4 O16'
+_cell_volume   303.12361307
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  La3+  3.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La3+  La  1  0.81841240  0.34076158  0.21739227  1
+  La3+  La  1  0.18158760  0.84076158  0.28260773  1
+  La3+  La  1  0.18158760  0.65923842  0.78260773  1
+  La3+  La  1  0.81841240  0.15923842  0.71739227  1
+  P5+  P  1  0.30789507  0.33653220  0.19540695  1
+  P5+  P  1  0.69210493  0.83653220  0.30459305  1
+  P5+  P  1  0.69210493  0.66346780  0.80459305  1
+  P5+  P  1  0.30789507  0.16346780  0.69540695  1
+  O2-  O  1  0.33155121  0.39305895  0.02523074  1
+  O2-  O  1  0.66844879  0.89305895  0.47476926  1
+  O2-  O  1  0.66844879  0.60694105  0.97476926  1
+  O2-  O  1  0.33155121  0.10694105  0.52523074  1
+  O2-  O  1  0.11470273  0.16828079  0.11837074  1
+  O2-  O  1  0.88529727  0.66828079  0.38162926  1
+  O2-  O  1  0.88529727  0.83171921  0.88162926  1
+  O2-  O  1  0.11470273  0.33171921  0.61837074  1
+  O2-  O  1  0.58425081  0.21491951  0.87273372  1
+  O2-  O  1  0.41574919  0.71491951  0.62726628  1
+  O2-  O  1  0.41574919  0.78508049  0.12726628  1
+  O2-  O  1  0.58425081  0.28508049  0.37273372  1
+  O2-  O  1  0.19384385  0.00573876  0.75081822  1
+  O2-  O  1  0.80615615  0.50573876  0.74918178  1
+  O2-  O  1  0.80615615  0.99426124  0.24918178  1
+  O2-  O  1  0.19384385  0.49426124  0.25081822  1

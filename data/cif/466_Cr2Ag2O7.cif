@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_Cr2Ag2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.50954738
+_cell_length_b   6.80491293
+_cell_length_c   7.05080351
+_cell_angle_alpha   92.17601849
+_cell_angle_beta   111.82797005
+_cell_angle_gamma   94.33058643
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cr2Ag2O7
+_chemical_formula_sum   'Cr4 Ag4 O14'
+_cell_volume   288.37153740
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cr6+  6.0
+  Ag+  1.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr6+  Cr  1  0.75591647  0.66075777  0.97986999  1
+  Cr6+  Cr  1  0.24408353  0.33924223  0.02013001  1
+  Cr6+  Cr  1  0.19898409  0.84297415  0.31510053  1
+  Cr6+  Cr  1  0.80101591  0.15702585  0.68489947  1
+  Ag+  Ag  1  0.75510428  0.15567377  0.18004341  1
+  Ag+  Ag  1  0.73123565  0.63076249  0.45354261  1
+  Ag+  Ag  1  0.24489572  0.84432623  0.81995659  1
+  Ag+  Ag  1  0.26876435  0.36923751  0.54645739  1
+  O2-  O  1  0.84665731  0.29781647  0.51625098  1
+  O2-  O  1  0.62866412  0.85506941  0.99763669  1
+  O2-  O  1  0.27047724  0.49785953  0.85927035  1
+  O2-  O  1  0.04144169  0.74247276  0.06098573  1
+  O2-  O  1  0.54378356  0.14061862  0.66093181  1
+  O2-  O  1  0.88815832  0.94033092  0.66417061  1
+  O2-  O  1  0.66370415  0.56528791  0.74495786  1
+  O2-  O  1  0.37133588  0.14493059  0.00236331  1
+  O2-  O  1  0.72952276  0.50214047  0.14072965  1
+  O2-  O  1  0.11184168  0.05966908  0.33582939  1
+  O2-  O  1  0.45621644  0.85938138  0.33906819  1
+  O2-  O  1  0.95855831  0.25752724  0.93901427  1
+  O2-  O  1  0.15334269  0.70218353  0.48374902  1
+  O2-  O  1  0.33629585  0.43471209  0.25504214  1

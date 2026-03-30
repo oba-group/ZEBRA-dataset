@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_BaPSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.98525003
+_cell_length_b   7.82743243
+_cell_length_c   12.32018407
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   123.66150351
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaPSe3
+_chemical_formula_sum   'Ba4 P4 Se12'
+_cell_volume   560.67645850
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  P4+  4.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.70893384  0.90894654  0.24898196  1
+  Ba2+  Ba  1  0.29106616  0.40894654  0.25101804  1
+  Ba2+  Ba  1  0.29106616  0.09105346  0.75101804  1
+  Ba2+  Ba  1  0.70893384  0.59105346  0.74898196  1
+  P4+  P  1  0.39519591  0.88784447  0.43940552  1
+  P4+  P  1  0.60480409  0.38784447  0.06059448  1
+  P4+  P  1  0.60480409  0.11215553  0.56059448  1
+  P4+  P  1  0.39519591  0.61215553  0.93940552  1
+  Se2-  Se  1  0.17379890  0.51605853  0.73941916  1
+  Se2-  Se  1  0.82620110  0.01605853  0.76058084  1
+  Se2-  Se  1  0.82620110  0.48394147  0.26058084  1
+  Se2-  Se  1  0.17379890  0.98394147  0.23941916  1
+  Se2-  Se  1  0.21402505  0.70943919  0.02675158  1
+  Se2-  Se  1  0.78597495  0.20943919  0.47324842  1
+  Se2-  Se  1  0.78597495  0.29056081  0.97324842  1
+  Se2-  Se  1  0.21402505  0.79056081  0.52675158  1
+  Se2-  Se  1  0.65142194  0.79816954  0.96411601  1
+  Se2-  Se  1  0.34857806  0.29816954  0.53588399  1
+  Se2-  Se  1  0.34857806  0.20183046  0.03588399  1
+  Se2-  Se  1  0.65142194  0.70183046  0.46411601  1

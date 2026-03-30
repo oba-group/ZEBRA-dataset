@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_BaCa2Mg(SiO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.41759035
+_cell_length_b   5.41758979
+_cell_length_c   6.78721026
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   119.99999738
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaCa2Mg(SiO4)2
+_chemical_formula_sum   'Ba1 Ca2 Mg1 Si2 O8'
+_cell_volume   172.51792558
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Ca2+  2.0
+  Mg2+  2.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.00000000  0.00000000  0.50000000  1
+  Ca2+  Ca  1  0.33333300  0.66666700  0.84163871  1
+  Ca2+  Ca  1  0.66666700  0.33333300  0.15836129  1
+  Mg2+  Mg  1  0.00000000  0.00000000  0.00000000  1
+  Si4+  Si  1  0.33333300  0.66666700  0.27378895  1
+  Si4+  Si  1  0.66666700  0.33333300  0.72621105  1
+  O2-  O  1  0.33333300  0.66666700  0.51163867  1
+  O2-  O  1  0.66666700  0.33333300  0.48836133  1
+  O2-  O  1  0.64680114  0.88800482  0.17503760  1
+  O2-  O  1  0.11199518  0.75879731  0.17503760  1
+  O2-  O  1  0.24120269  0.35319886  0.17503760  1
+  O2-  O  1  0.35319886  0.11199518  0.82496240  1
+  O2-  O  1  0.88800482  0.24120269  0.82496240  1
+  O2-  O  1  0.75879731  0.64680114  0.82496240  1

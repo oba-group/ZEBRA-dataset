@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_CaPS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.48465563
+_cell_length_b   7.21395069
+_cell_length_c   10.93169981
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   124.19976560
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaPS3
+_chemical_formula_sum   'Ca4 P4 S12'
+_cell_volume   422.95757993
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  P4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.28651591  0.38133384  0.24748601  1
+  Ca2+  Ca  1  0.28651591  0.11866616  0.74748601  1
+  Ca2+  Ca  1  0.71348409  0.88133384  0.25251399  1
+  Ca2+  Ca  1  0.71348409  0.61866616  0.75251399  1
+  P4+  P  1  0.36360951  0.88985563  0.43288868  1
+  P4+  P  1  0.63639049  0.11014437  0.56711132  1
+  P4+  P  1  0.63639049  0.38985563  0.06711132  1
+  P4+  P  1  0.36360951  0.61014437  0.93288868  1
+  S2-  S  1  0.11312346  0.00674563  0.23480202  1
+  S2-  S  1  0.77900228  0.19651377  0.45242278  1
+  S2-  S  1  0.22099772  0.69651377  0.04757722  1
+  S2-  S  1  0.22099772  0.80348623  0.54757722  1
+  S2-  S  1  0.58667096  0.80974007  0.93523241  1
+  S2-  S  1  0.41332904  0.30974007  0.56476759  1
+  S2-  S  1  0.41332904  0.19025993  0.06476759  1
+  S2-  S  1  0.58667096  0.69025993  0.43523241  1
+  S2-  S  1  0.88687654  0.50674563  0.26519798  1
+  S2-  S  1  0.88687654  0.99325437  0.76519798  1
+  S2-  S  1  0.11312346  0.49325437  0.73480202  1
+  S2-  S  1  0.77900228  0.30348623  0.95242278  1

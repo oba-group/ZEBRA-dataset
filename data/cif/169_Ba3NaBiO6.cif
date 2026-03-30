@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_Ba3NaBiO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.24069528
+_cell_length_b   7.24069528
+_cell_length_c   7.24069502
+_cell_angle_alpha   91.88702405
+_cell_angle_beta   91.88702405
+_cell_angle_gamma   91.88702809
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3NaBiO6
+_chemical_formula_sum   'Ba6 Na2 Bi2 O12'
+_cell_volume   378.98125003
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Na+  1.0
+  Bi5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.89816256  0.60183744  0.25000000  1
+  Ba2+  Ba  1  0.10183744  0.39816256  0.75000000  1
+  Ba2+  Ba  1  0.60183744  0.25000000  0.89816256  1
+  Ba2+  Ba  1  0.75000000  0.10183744  0.39816256  1
+  Ba2+  Ba  1  0.39816256  0.75000000  0.10183744  1
+  Ba2+  Ba  1  0.25000000  0.89816256  0.60183744  1
+  Na+  Na  1  0.75000000  0.75000000  0.75000000  1
+  Na+  Na  1  0.25000000  0.25000000  0.25000000  1
+  Bi5+  Bi  1  0.00000000  0.00000000  0.00000000  1
+  Bi5+  Bi  1  0.50000000  0.50000000  0.50000000  1
+  O2-  O  1  0.91720205  0.05159812  0.71951688  1
+  O2-  O  1  0.71951688  0.91720205  0.05159812  1
+  O2-  O  1  0.94840188  0.28048312  0.08279795  1
+  O2-  O  1  0.05159812  0.71951688  0.91720205  1
+  O2-  O  1  0.58279795  0.78048312  0.44840188  1
+  O2-  O  1  0.78048312  0.44840188  0.58279795  1
+  O2-  O  1  0.08279795  0.94840188  0.28048312  1
+  O2-  O  1  0.28048312  0.08279795  0.94840188  1
+  O2-  O  1  0.55159812  0.41720205  0.21951688  1
+  O2-  O  1  0.41720205  0.21951688  0.55159812  1
+  O2-  O  1  0.21951688  0.55159812  0.41720205  1
+  O2-  O  1  0.44840188  0.58279795  0.78048312  1

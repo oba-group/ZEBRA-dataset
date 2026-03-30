@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_In2Si(AgS3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.02685899
+_cell_length_b   7.02685899
+_cell_length_c   12.07530396
+_cell_angle_alpha   107.01992581
+_cell_angle_beta   107.01992581
+_cell_angle_gamma   60.59113582
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   In2Si(AgS3)2
+_chemical_formula_sum   'In4 Si2 Ag4 S12'
+_cell_volume   488.65063037
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  In3+  3.0
+  Si4+  4.0
+  Ag+  1.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In3+  In  1  0.68284366  0.48058548  0.93782085  1
+  In3+  In  1  0.48058548  0.68284366  0.43782085  1
+  In3+  In  1  0.83041895  0.69867396  0.74001139  1
+  In3+  In  1  0.69867396  0.83041895  0.24001139  1
+  Si4+  Si  1  0.06559691  0.59630389  0.49834007  1
+  Si4+  Si  1  0.59630389  0.06559691  0.99834007  1
+  Ag+  Ag  1  0.60785721  0.19245939  0.58465245  1
+  Ag+  Ag  1  0.00950995  0.20147176  0.24827076  1
+  Ag+  Ag  1  0.19245939  0.60785721  0.08465245  1
+  Ag+  Ag  1  0.20147176  0.00950995  0.74827076  1
+  S2-  S  1  0.40435821  0.88800044  0.95223957  1
+  S2-  S  1  0.90986141  0.90049683  0.94551112  1
+  S2-  S  1  0.83473067  0.34659940  0.75256116  1
+  S2-  S  1  0.90049683  0.90986141  0.44551112  1
+  S2-  S  1  0.94929768  0.47492655  0.12800812  1
+  S2-  S  1  0.63936655  0.17321962  0.18368907  1
+  S2-  S  1  0.88800044  0.40435821  0.45223957  1
+  S2-  S  1  0.34659940  0.83473067  0.25256116  1
+  S2-  S  1  0.47492655  0.94929768  0.62800812  1
+  S2-  S  1  0.39709462  0.35072385  0.91599444  1
+  S2-  S  1  0.35072385  0.39709462  0.41599444  1
+  S2-  S  1  0.17321962  0.63936655  0.68368907  1

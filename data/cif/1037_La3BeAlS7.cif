@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_La3BeAlS7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.89135168
+_cell_length_b   9.89135251
+_cell_length_c   6.25738822
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000023
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La3BeAlS7
+_chemical_formula_sum   'La6 Be2 Al2 S14'
+_cell_volume   530.19429936
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  La3+  3.0
+  Be2+  2.0
+  Al3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La3+  La  1  0.15253433  0.77754344  0.23311916  1
+  La3+  La  1  0.22245656  0.37499089  0.23311916  1
+  La3+  La  1  0.84746567  0.22245656  0.73311916  1
+  La3+  La  1  0.62500911  0.84746567  0.23311916  1
+  La3+  La  1  0.77754344  0.62500911  0.73311916  1
+  La3+  La  1  0.37499089  0.15253433  0.73311916  1
+  Be2+  Be  1  0.00000000  0.00000000  0.82803990  1
+  Be2+  Be  1  0.00000000  0.00000000  0.32803990  1
+  Al3+  Al  1  0.66666700  0.33333300  0.15456281  1
+  Al3+  Al  1  0.33333300  0.66666700  0.65456281  1
+  S2-  S  1  0.66666700  0.33333300  0.51236437  1
+  S2-  S  1  0.33333300  0.66666700  0.01236437  1
+  S2-  S  1  0.52359216  0.43069984  0.01162660  1
+  S2-  S  1  0.56930016  0.09289232  0.01162660  1
+  S2-  S  1  0.47640784  0.56930016  0.51162660  1
+  S2-  S  1  0.90710768  0.47640784  0.01162660  1
+  S2-  S  1  0.43069984  0.90710768  0.51162660  1
+  S2-  S  1  0.09289232  0.52359216  0.51162660  1
+  S2-  S  1  0.23434973  0.09677329  0.30059720  1
+  S2-  S  1  0.90322671  0.13757644  0.30059720  1
+  S2-  S  1  0.76565027  0.90322671  0.80059720  1
+  S2-  S  1  0.86242356  0.76565027  0.30059720  1
+  S2-  S  1  0.09677329  0.86242356  0.80059720  1
+  S2-  S  1  0.13757644  0.23434973  0.80059720  1

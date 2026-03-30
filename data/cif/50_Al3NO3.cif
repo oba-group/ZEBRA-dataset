@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_Al3NO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.67741355
+_cell_length_b   5.62573030
+_cell_length_c   8.01254342
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al3NO3
+_chemical_formula_sum   'Al12 N4 O12'
+_cell_volume   255.91741126
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Al3+  3.0
+  N3-  -3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al3+  Al  1  0.00687963  0.25000000  0.61760474  1
+  Al3+  Al  1  0.49312037  0.75000000  0.11760474  1
+  Al3+  Al  1  0.74997634  0.25000000  0.24318404  1
+  Al3+  Al  1  0.99312037  0.75000000  0.38239526  1
+  Al3+  Al  1  0.00000000  0.00000000  0.00000000  1
+  Al3+  Al  1  0.24997634  0.25000000  0.25681596  1
+  Al3+  Al  1  0.25002366  0.75000000  0.75681596  1
+  Al3+  Al  1  0.50000000  0.00000000  0.50000000  1
+  Al3+  Al  1  0.50000000  0.50000000  0.50000000  1
+  Al3+  Al  1  0.50687963  0.25000000  0.88239526  1
+  Al3+  Al  1  0.75002366  0.75000000  0.74318404  1
+  Al3+  Al  1  0.00000000  0.50000000  0.00000000  1
+  N3-  N  1  0.77320092  0.25000000  0.00838538  1
+  N3-  N  1  0.27320092  0.25000000  0.49161462  1
+  N3-  N  1  0.72679908  0.75000000  0.50838538  1
+  N3-  N  1  0.22679908  0.75000000  0.99161462  1
+  O2-  O  1  0.00174364  0.01336996  0.24606047  1
+  O2-  O  1  0.24031008  0.25000000  0.01260778  1
+  O2-  O  1  0.25968992  0.75000000  0.51260778  1
+  O2-  O  1  0.50174364  0.01336996  0.25393953  1
+  O2-  O  1  0.49825636  0.98663004  0.74606047  1
+  O2-  O  1  0.49825636  0.51336996  0.74606047  1
+  O2-  O  1  0.74031008  0.25000000  0.48739222  1
+  O2-  O  1  0.75968992  0.75000000  0.98739222  1
+  O2-  O  1  0.99825636  0.51336996  0.75393953  1
+  O2-  O  1  0.99825636  0.98663004  0.75393953  1
+  O2-  O  1  0.00174364  0.48663004  0.24606047  1
+  O2-  O  1  0.50174364  0.48663004  0.25393953  1

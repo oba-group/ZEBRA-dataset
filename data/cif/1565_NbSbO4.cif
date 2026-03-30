@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_NbSbO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.56844807
+_cell_length_b   4.97118980
+_cell_length_c   11.89542148
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NbSbO4
+_chemical_formula_sum   'Nb4 Sb4 O16'
+_cell_volume   329.28682401
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Nb5+  5.0
+  Sb3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb5+  Nb  1  0.62362203  0.50808159  0.49940415  1
+  Nb5+  Nb  1  0.37637797  0.49191841  0.99940415  1
+  Nb5+  Nb  1  0.12362203  0.99191841  0.49940415  1
+  Nb5+  Nb  1  0.87637797  0.00808159  0.99940415  1
+  Sb3+  Sb  1  0.97212780  0.45237883  0.25089874  1
+  Sb3+  Sb  1  0.02787220  0.54762117  0.75089874  1
+  Sb3+  Sb  1  0.47212780  0.04762117  0.25089874  1
+  Sb3+  Sb  1  0.52787220  0.95237883  0.75089874  1
+  O2-  O  1  0.86573500  0.21769794  0.54624150  1
+  O2-  O  1  0.13426500  0.78230206  0.04624150  1
+  O2-  O  1  0.36573500  0.28230206  0.54624150  1
+  O2-  O  1  0.63426500  0.71769794  0.04624150  1
+  O2-  O  1  0.65180975  0.33462311  0.33902081  1
+  O2-  O  1  0.34819025  0.66537689  0.83902081  1
+  O2-  O  1  0.15180975  0.16537689  0.33902081  1
+  O2-  O  1  0.84819025  0.83462311  0.83902081  1
+  O2-  O  1  0.81197556  0.16760638  0.15133440  1
+  O2-  O  1  0.18802444  0.83239362  0.65133440  1
+  O2-  O  1  0.31197556  0.33239362  0.15133440  1
+  O2-  O  1  0.68802444  0.66760638  0.65133440  1
+  O2-  O  1  0.56945866  0.19901892  0.93820039  1
+  O2-  O  1  0.43054134  0.80098108  0.43820039  1
+  O2-  O  1  0.06945866  0.30098108  0.93820039  1
+  O2-  O  1  0.93054134  0.69901892  0.43820039  1

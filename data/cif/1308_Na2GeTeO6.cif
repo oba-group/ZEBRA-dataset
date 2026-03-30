@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Na2GeTeO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.03817226
+_cell_length_b   6.03817226
+_cell_length_c   6.03817223
+_cell_angle_alpha   50.35752276
+_cell_angle_beta   50.35752270
+_cell_angle_gamma   50.35752376
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2GeTeO6
+_chemical_formula_sum   'Na2 Ge1 Te1 O6'
+_cell_volume   120.23092613
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Ge4+  4.0
+  Te6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.14122322  0.14122322  0.14122322  1
+  Na+  Na  1  0.86042675  0.86042675  0.86042675  1
+  Ge4+  Ge  1  0.33858785  0.33858785  0.33858785  1
+  Te6+  Te  1  0.66179920  0.66179920  0.66179920  1
+  O2-  O  1  0.54043509  0.94102717  0.30832481  1
+  O2-  O  1  0.94102717  0.30832481  0.54043509  1
+  O2-  O  1  0.30832481  0.54043509  0.94102717  1
+  O2-  O  1  0.45657395  0.06343784  0.68816512  1
+  O2-  O  1  0.06343784  0.68816512  0.45657395  1
+  O2-  O  1  0.68816512  0.45657395  0.06343784  1

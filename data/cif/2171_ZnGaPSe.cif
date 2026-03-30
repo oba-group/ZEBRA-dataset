@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_ZnGaPSe
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.78580025
+_cell_length_b   6.78580025
+_cell_length_c   6.78580033
+_cell_angle_alpha   33.26443095
+_cell_angle_beta   33.26443095
+_cell_angle_gamma   33.26442746
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnGaPSe
+_chemical_formula_sum   'Zn1 Ga1 P1 Se1'
+_cell_volume   83.69454265
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Zn2+  2.0
+  Ga3+  3.0
+  P3-  -3.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn2+  Zn  1  0.99525826  0.99525826  0.99525826  1
+  Ga3+  Ga  1  0.50418808  0.50418808  0.50418808  1
+  P3-  P  1  0.87471270  0.87471270  0.87471270  1
+  Se2-  Se  1  0.37584196  0.37584196  0.37584196  1

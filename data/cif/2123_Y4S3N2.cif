@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Y4S3N2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.66195323
+_cell_length_b   6.66195323
+_cell_length_c   9.75979616
+_cell_angle_alpha   126.62496761
+_cell_angle_beta   126.62496761
+_cell_angle_gamma   33.06143238
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y4S3N2
+_chemical_formula_sum   'Y4 S3 N2'
+_cell_volume   184.97361945
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Y3+  3.0
+  S2-  -2.0
+  N3-  -3.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y3+  Y  1  0.24045199  0.24045199  0.35107692  1
+  Y3+  Y  1  0.75954801  0.75954801  0.64892308  1
+  Y3+  Y  1  0.56439105  0.56439105  0.85633721  1
+  Y3+  Y  1  0.43560895  0.43560895  0.14366279  1
+  S2-  S  1  0.00000000  0.00000000  0.00000000  1
+  S2-  S  1  0.82589603  0.82589603  0.21582470  1
+  S2-  S  1  0.17410397  0.17410397  0.78417530  1
+  N3-  N  1  0.35601786  0.35601786  0.63935872  1
+  N3-  N  1  0.64398214  0.64398214  0.36064128  1

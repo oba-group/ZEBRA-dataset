@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_SiAg2S3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.53125581
+_cell_length_b   6.54554495
+_cell_length_c   12.94914603
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   118.14629292
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SiAg2S3
+_chemical_formula_sum   'Si4 Ag8 S12'
+_cell_volume   488.12060251
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Si4+  4.0
+  Ag+  1.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si4+  Si  1  0.83890960  0.15503806  0.99537541  1
+  Si4+  Si  1  0.16109040  0.65503806  0.50462459  1
+  Si4+  Si  1  0.16109040  0.84496194  0.00462459  1
+  Si4+  Si  1  0.83890960  0.34496194  0.49537541  1
+  Ag+  Ag  1  0.22859075  0.53119750  0.24881183  1
+  Ag+  Ag  1  0.77140925  0.03119750  0.25118817  1
+  Ag+  Ag  1  0.77140925  0.46880250  0.75118817  1
+  Ag+  Ag  1  0.22859075  0.96880250  0.74881183  1
+  Ag+  Ag  1  0.48402985  0.38159562  0.12270661  1
+  Ag+  Ag  1  0.51597015  0.88159562  0.37729339  1
+  Ag+  Ag  1  0.51597015  0.61840438  0.87729339  1
+  Ag+  Ag  1  0.48402985  0.11840438  0.62270661  1
+  S2-  S  1  0.87835074  0.30791247  0.14563415  1
+  S2-  S  1  0.12164926  0.80791247  0.35436585  1
+  S2-  S  1  0.12164926  0.69208753  0.85436585  1
+  S2-  S  1  0.87835074  0.19208753  0.64563415  1
+  S2-  S  1  0.84689844  0.82559552  0.02343024  1
+  S2-  S  1  0.15310156  0.32559552  0.47656976  1
+  S2-  S  1  0.15310156  0.17440448  0.97656976  1
+  S2-  S  1  0.84689844  0.67440448  0.52343024  1
+  S2-  S  1  0.54689714  0.24751218  0.84041242  1
+  S2-  S  1  0.45310286  0.74751218  0.65958758  1
+  S2-  S  1  0.45310286  0.75248782  0.15958758  1
+  S2-  S  1  0.54689714  0.25248782  0.34041242  1

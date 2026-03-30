@@ -1,0 +1,58 @@
+# generated using pymatgen
+data_NaLiZnP2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.25784358
+_cell_length_b   7.25784358
+_cell_length_c   6.20942301
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   116.84559215
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLiZnP2O7
+_chemical_formula_sum   'Na2 Li2 Zn2 P4 O14'
+_cell_volume   291.83790449
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Li+  1.0
+  Zn2+  2.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.25379214  0.25379214  0.50000000  1
+  Na+  Na  1  0.74620786  0.74620786  0.00000000  1
+  Li+  Li  1  0.78705724  0.21294276  0.75000000  1
+  Li+  Li  1  0.21294276  0.78705724  0.25000000  1
+  Zn2+  Zn  1  0.21482154  0.78517846  0.75000000  1
+  Zn2+  Zn  1  0.78517846  0.21482154  0.25000000  1
+  P5+  P  1  0.81190307  0.57850894  0.49204690  1
+  P5+  P  1  0.57850894  0.81190307  0.50795310  1
+  P5+  P  1  0.42149106  0.18809693  0.00795310  1
+  P5+  P  1  0.18809693  0.42149106  0.99204690  1
+  O2-  O  1  0.92549435  0.68219371  0.70031514  1
+  O2-  O  1  0.67768314  0.92102785  0.71422940  1
+  O2-  O  1  0.59275809  0.59275809  0.50000000  1
+  O2-  O  1  0.73837174  0.34327227  0.49863361  1
+  O2-  O  1  0.34327227  0.73837174  0.50136639  1
+  O2-  O  1  0.92102785  0.67768314  0.28577060  1
+  O2-  O  1  0.68219371  0.92549435  0.29968486  1
+  O2-  O  1  0.32231686  0.07897215  0.21422940  1
+  O2-  O  1  0.07450565  0.31780629  0.20031514  1
+  O2-  O  1  0.65672773  0.26162826  0.00136639  1
+  O2-  O  1  0.40724191  0.40724191  0.00000000  1
+  O2-  O  1  0.26162826  0.65672773  0.99863361  1
+  O2-  O  1  0.31780629  0.07450565  0.79968486  1
+  O2-  O  1  0.07897215  0.32231686  0.78577060  1

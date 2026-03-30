@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_Na2Te3Mo3O16
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.59070932
+_cell_length_b   7.59070932
+_cell_length_c   7.22836315
+_cell_angle_alpha   114.74694578
+_cell_angle_beta   114.74694578
+_cell_angle_gamma   95.62151347
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2Te3Mo3O16
+_chemical_formula_sum   'Na2 Te3 Mo3 O16'
+_cell_volume   324.11459123
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Te4+  4.0
+  Mo6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.08721276  0.91278724  0.50000000  1
+  Na+  Na  1  0.48768338  0.51231662  0.00000000  1
+  Te4+  Te  1  0.99783171  0.00216829  0.00000000  1
+  Te4+  Te  1  0.60550434  0.94660721  0.49992392  1
+  Te4+  Te  1  0.05339279  0.39449566  0.50007608  1
+  Mo6+  Mo  1  0.50959337  0.02490293  0.01393373  1
+  Mo6+  Mo  1  0.97509707  0.49040663  0.98606627  1
+  Mo6+  Mo  1  0.57859031  0.42140969  0.50000000  1
+  O2-  O  1  0.84794712  0.60301825  0.77286240  1
+  O2-  O  1  0.83138305  0.55849339  0.12558015  1
+  O2-  O  1  0.39698175  0.15205288  0.22713760  1
+  O2-  O  1  0.44150661  0.16861695  0.87441985  1
+  O2-  O  1  0.19275178  0.71368419  0.19040851  1
+  O2-  O  1  0.75415207  0.29373028  0.33520149  1
+  O2-  O  1  0.53828582  0.57545174  0.36825022  1
+  O2-  O  1  0.70626972  0.24584793  0.66479851  1
+  O2-  O  1  0.04654242  0.29148028  0.08349442  1
+  O2-  O  1  0.28631581  0.80724822  0.80959149  1
+  O2-  O  1  0.70851972  0.95345758  0.91650558  1
+  O2-  O  1  0.87914459  0.93799298  0.65673801  1
+  O2-  O  1  0.06200702  0.12085541  0.34326199  1
+  O2-  O  1  0.42454826  0.46171418  0.63174978  1
+  O2-  O  1  0.61756950  0.88546896  0.22615045  1
+  O2-  O  1  0.11453104  0.38243050  0.77384955  1

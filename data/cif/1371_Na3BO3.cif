@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_Na3BO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.63128301
+_cell_length_b   7.33284897
+_cell_length_c   9.51334140
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   123.31096908
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3BO3
+_chemical_formula_sum   'Na12 B4 O12'
+_cell_volume   328.29535752
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  B3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.95265199  0.65032958  0.57100040  1
+  Na+  Na  1  0.04734801  0.15032958  0.92899960  1
+  Na+  Na  1  0.04734801  0.34967042  0.42899960  1
+  Na+  Na  1  0.95265199  0.84967042  0.07100040  1
+  Na+  Na  1  0.79183901  0.02746021  0.54401445  1
+  Na+  Na  1  0.20816099  0.52746021  0.95598555  1
+  Na+  Na  1  0.20816099  0.97253979  0.45598555  1
+  Na+  Na  1  0.79183901  0.47253979  0.04401445  1
+  Na+  Na  1  0.40031979  0.27972423  0.27502186  1
+  Na+  Na  1  0.59968021  0.77972423  0.22497814  1
+  Na+  Na  1  0.59968021  0.72027577  0.72497814  1
+  Na+  Na  1  0.40031979  0.22027577  0.77502186  1
+  B3+  B  1  0.27914755  0.83902916  0.84695191  1
+  B3+  B  1  0.27914755  0.66097084  0.34695191  1
+  B3+  B  1  0.72085245  0.16097084  0.15304809  1
+  B3+  B  1  0.72085245  0.33902916  0.65304809  1
+  O2-  O  1  0.75004051  0.08352646  0.29550148  1
+  O2-  O  1  0.51734075  0.73263533  0.95484311  1
+  O2-  O  1  0.51734075  0.76736467  0.45484311  1
+  O2-  O  1  0.48265925  0.23263533  0.54515689  1
+  O2-  O  1  0.94354223  0.35122588  0.62869249  1
+  O2-  O  1  0.05645777  0.85122588  0.87130751  1
+  O2-  O  1  0.05645777  0.64877412  0.37130751  1
+  O2-  O  1  0.94354223  0.14877412  0.12869249  1
+  O2-  O  1  0.24995949  0.58352646  0.20449852  1
+  O2-  O  1  0.24995949  0.91647354  0.70449852  1
+  O2-  O  1  0.75004051  0.41647354  0.79550148  1
+  O2-  O  1  0.48265925  0.26736467  0.04515689  1

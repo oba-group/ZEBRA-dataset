@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_CaMg(SiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.60524634
+_cell_length_b   6.60524634
+_cell_length_c   5.26592681
+_cell_angle_alpha   101.78003664
+_cell_angle_beta   101.78003664
+_cell_angle_gamma   84.56466636
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaMg(SiO3)2
+_chemical_formula_sum   'Ca2 Mg2 Si4 O12'
+_cell_volume   219.83531989
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Mg2+  2.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.30079371  0.69920629  0.75000000  1
+  Ca2+  Ca  1  0.69920629  0.30079371  0.25000000  1
+  Mg2+  Mg  1  0.90917377  0.09082623  0.75000000  1
+  Mg2+  Mg  1  0.09082623  0.90917377  0.25000000  1
+  Si4+  Si  1  0.19198304  0.38076337  0.23154836  1
+  Si4+  Si  1  0.80801696  0.61923663  0.76845164  1
+  Si4+  Si  1  0.61923663  0.80801696  0.26845164  1
+  Si4+  Si  1  0.38076337  0.19198304  0.73154836  1
+  O2-  O  1  0.63045015  0.66649521  0.50231480  1
+  O2-  O  1  0.33350479  0.36954985  0.99768520  1
+  O2-  O  1  0.36954985  0.33350479  0.49768520  1
+  O2-  O  1  0.66649521  0.63045015  0.00231480  1
+  O2-  O  1  0.38515879  0.88997200  0.17672731  1
+  O2-  O  1  0.11002800  0.61484121  0.32327269  1
+  O2-  O  1  0.61484121  0.11002800  0.82327269  1
+  O2-  O  1  0.88997200  0.38515879  0.67672731  1
+  O2-  O  1  0.97415114  0.79653530  0.85738078  1
+  O2-  O  1  0.20346470  0.02584886  0.64261922  1
+  O2-  O  1  0.02584886  0.20346470  0.14261922  1
+  O2-  O  1  0.79653530  0.97415114  0.35738078  1

@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_BaGa4S7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   14.63484860
+_cell_length_b   6.19044158
+_cell_length_c   5.89388732
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaGa4S7
+_chemical_formula_sum   'Ba2 Ga8 S14'
+_cell_volume   533.96364878
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Ga3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.50000000  0.66208245  0.45581823  1
+  Ba2+  Ba  1  0.00000000  0.33791755  0.95581823  1
+  Ga3+  Ga  1  0.11946886  0.82868873  0.34027200  1
+  Ga3+  Ga  1  0.38053114  0.17131127  0.84027200  1
+  Ga3+  Ga  1  0.61946886  0.17131127  0.84027200  1
+  Ga3+  Ga  1  0.88053114  0.82868873  0.34027200  1
+  Ga3+  Ga  1  0.24821794  0.31325003  0.35684086  1
+  Ga3+  Ga  1  0.25178206  0.68674997  0.85684086  1
+  Ga3+  Ga  1  0.74821794  0.68674997  0.85684086  1
+  Ga3+  Ga  1  0.75178206  0.31325003  0.35684086  1
+  S2-  S  1  0.24436854  0.32542123  0.96088795  1
+  S2-  S  1  0.25563146  0.67457877  0.46088795  1
+  S2-  S  1  0.74436854  0.67457877  0.46088795  1
+  S2-  S  1  0.75563146  0.32542123  0.96088795  1
+  S2-  S  1  0.11380165  0.80832648  0.95566207  1
+  S2-  S  1  0.38619835  0.19167352  0.45566207  1
+  S2-  S  1  0.61380165  0.19167352  0.45566207  1
+  S2-  S  1  0.88619835  0.80832648  0.95566207  1
+  S2-  S  1  0.11169713  0.17756060  0.44896515  1
+  S2-  S  1  0.38830287  0.82243940  0.94896515  1
+  S2-  S  1  0.00000000  0.62912875  0.45933471  1
+  S2-  S  1  0.50000000  0.37087125  0.95933471  1
+  S2-  S  1  0.88830287  0.17756060  0.44896515  1
+  S2-  S  1  0.61169713  0.82243940  0.94896515  1

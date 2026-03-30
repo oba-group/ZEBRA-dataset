@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_KYSiS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.32449010
+_cell_length_b   6.53796328
+_cell_length_c   8.59569511
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   107.79101502
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KYSiS4
+_chemical_formula_sum   'K2 Y2 Si2 S8'
+_cell_volume   338.42842181
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Y3+  3.0
+  Si4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.26795205  0.97876203  0.06482902  1
+  K+  K  1  0.73204795  0.47876203  0.93517098  1
+  Y3+  Y  1  0.77105069  0.49859473  0.45077565  1
+  Y3+  Y  1  0.22894931  0.99859473  0.54922435  1
+  Si4+  Si  1  0.21993644  0.46252863  0.32590976  1
+  Si4+  Si  1  0.78006356  0.96252863  0.67409024  1
+  S2-  S  1  0.41789316  0.46364556  0.16936857  1
+  S2-  S  1  0.97450483  0.22800919  0.27915144  1
+  S2-  S  1  0.01940808  0.73059684  0.29811179  1
+  S2-  S  1  0.57754088  0.90486402  0.43082586  1
+  S2-  S  1  0.42245912  0.40486402  0.56917414  1
+  S2-  S  1  0.98059192  0.23059684  0.70188821  1
+  S2-  S  1  0.02549517  0.72800919  0.72084856  1
+  S2-  S  1  0.58210684  0.96364556  0.83063143  1

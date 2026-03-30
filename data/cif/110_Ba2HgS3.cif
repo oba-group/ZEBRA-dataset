@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Ba2HgS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.88866484
+_cell_length_b   4.32604055
+_cell_length_c   17.16420006
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2HgS3
+_chemical_formula_sum   'Ba8 Hg4 S12'
+_cell_volume   660.01025674
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Hg2+  2.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.25917298  0.25000000  0.03949621  1
+  Ba2+  Ba  1  0.42315227  0.25000000  0.78466022  1
+  Ba2+  Ba  1  0.07684773  0.75000000  0.28466022  1
+  Ba2+  Ba  1  0.92315227  0.25000000  0.71533978  1
+  Ba2+  Ba  1  0.75917298  0.25000000  0.46050379  1
+  Ba2+  Ba  1  0.24082702  0.75000000  0.53949621  1
+  Ba2+  Ba  1  0.74082702  0.75000000  0.96050379  1
+  Ba2+  Ba  1  0.57684773  0.75000000  0.21533978  1
+  Hg2+  Hg  1  0.62412314  0.75000000  0.63296531  1
+  Hg2+  Hg  1  0.37587686  0.25000000  0.36703469  1
+  Hg2+  Hg  1  0.12412314  0.75000000  0.86703469  1
+  Hg2+  Hg  1  0.87587686  0.25000000  0.13296531  1
+  S2-  S  1  0.81217146  0.25000000  0.27827956  1
+  S2-  S  1  0.18782854  0.75000000  0.72172044  1
+  S2-  S  1  0.31217146  0.25000000  0.22172044  1
+  S2-  S  1  0.68782854  0.75000000  0.77827956  1
+  S2-  S  1  0.98560472  0.25000000  0.90456079  1
+  S2-  S  1  0.01439528  0.75000000  0.09543921  1
+  S2-  S  1  0.48560472  0.25000000  0.59543921  1
+  S2-  S  1  0.51439528  0.75000000  0.40456079  1
+  S2-  S  1  0.61490372  0.25000000  0.07198229  1
+  S2-  S  1  0.88509628  0.75000000  0.57198229  1
+  S2-  S  1  0.11490372  0.25000000  0.42801771  1
+  S2-  S  1  0.38509628  0.75000000  0.92801771  1

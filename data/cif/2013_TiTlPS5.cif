@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_TiTlPS5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.47376060
+_cell_length_b   9.47376060
+_cell_length_c   6.34884316
+_cell_angle_alpha   99.29494011
+_cell_angle_beta   99.29494011
+_cell_angle_gamma   43.24772369
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiTlPS5
+_chemical_formula_sum   'Ti2 Tl2 P2 S10'
+_cell_volume   384.47811813
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ti4+  4.0
+  Tl+  1.0
+  P5+  5.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti4+  Ti  1  0.27089494  0.72910506  0.50000000  1
+  Ti4+  Ti  1  0.72910506  0.27089494  0.50000000  1
+  Tl+  Tl  1  0.28565758  0.28565758  0.29021376  1
+  Tl+  Tl  1  0.71434242  0.71434242  0.70978624  1
+  P5+  P  1  0.13554432  0.13554432  0.73059532  1
+  P5+  P  1  0.86445568  0.86445568  0.26940468  1
+  S2-  S  1  0.84934515  0.32312876  0.84501037  1
+  S2-  S  1  0.43387206  0.43387206  0.66411632  1
+  S2-  S  1  0.91266463  0.91266463  0.59530872  1
+  S2-  S  1  0.08733537  0.08733537  0.40469128  1
+  S2-  S  1  0.32312876  0.84934515  0.84501037  1
+  S2-  S  1  0.75027865  0.75027865  0.21746873  1
+  S2-  S  1  0.56612794  0.56612794  0.33588368  1
+  S2-  S  1  0.24972135  0.24972135  0.78253127  1
+  S2-  S  1  0.67687124  0.15065485  0.15498963  1
+  S2-  S  1  0.15065485  0.67687124  0.15498963  1

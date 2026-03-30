@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Tl4GeS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.35341375
+_cell_length_b   8.35341375
+_cell_length_c   7.47692628
+_cell_angle_alpha   106.71471652
+_cell_angle_beta   106.71471652
+_cell_angle_gamma   82.83802149
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tl4GeS4
+_chemical_formula_sum   'Tl8 Ge2 S8'
+_cell_volume   478.07869192
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Tl+  1.0
+  Ge4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl+  Tl  1  0.79591067  0.78005598  0.91404745  1
+  Tl+  Tl  1  0.78005598  0.79591067  0.41404745  1
+  Tl+  Tl  1  0.97973973  0.40210540  0.93277848  1
+  Tl+  Tl  1  0.40210540  0.97973973  0.43277848  1
+  Tl+  Tl  1  0.25232667  0.99189042  0.91320523  1
+  Tl+  Tl  1  0.99189042  0.25232667  0.41320523  1
+  Tl+  Tl  1  0.36741034  0.60033869  0.00009362  1
+  Tl+  Tl  1  0.60033869  0.36741034  0.50009362  1
+  Ge4+  Ge  1  0.20075176  0.62243831  0.46059653  1
+  Ge4+  Ge  1  0.62243831  0.20075176  0.96059653  1
+  S2-  S  1  0.80273396  0.07936244  0.78530684  1
+  S2-  S  1  0.07936244  0.80273396  0.28530684  1
+  S2-  S  1  0.36767048  0.25070473  0.77497679  1
+  S2-  S  1  0.25070473  0.36767048  0.27497679  1
+  S2-  S  1  0.44367540  0.72414542  0.65611118  1
+  S2-  S  1  0.72414542  0.44367540  0.15611118  1
+  S2-  S  1  0.04268147  0.60765913  0.64958389  1
+  S2-  S  1  0.60765913  0.04268147  0.14958389  1

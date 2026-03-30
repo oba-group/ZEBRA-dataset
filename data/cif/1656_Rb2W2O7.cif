@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_Rb2W2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.86389474
+_cell_length_b   14.16418340
+_cell_length_c   6.14675950
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.20134307
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2W2O7
+_chemical_formula_sum   'Rb4 W4 O14'
+_cell_volume   336.40339365
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.50574906  0.82944510  0.83526633  1
+  Rb+  Rb  1  0.49425094  0.32944510  0.66473367  1
+  Rb+  Rb  1  0.49425094  0.17055490  0.16473367  1
+  Rb+  Rb  1  0.50574906  0.67055490  0.33526633  1
+  W6+  W  1  0.97270381  0.43898989  0.21532022  1
+  W6+  W  1  0.02729619  0.93898989  0.28467978  1
+  W6+  W  1  0.02729619  0.56101011  0.78467978  1
+  W6+  W  1  0.97270381  0.06101011  0.71532022  1
+  O2-  O  1  0.99742711  0.18029220  0.80180271  1
+  O2-  O  1  0.00257289  0.68029220  0.69819729  1
+  O2-  O  1  0.00257289  0.81970780  0.19819729  1
+  O2-  O  1  0.99742711  0.31970780  0.30180271  1
+  O2-  O  1  0.00310979  0.92043474  0.58631271  1
+  O2-  O  1  0.99689021  0.42043474  0.91368729  1
+  O2-  O  1  0.99689021  0.07956526  0.41368729  1
+  O2-  O  1  0.00310979  0.57956526  0.08631271  1
+  O2-  O  1  0.00000000  0.50000000  0.50000000  1
+  O2-  O  1  0.00000000  0.00000000  0.00000000  1
+  O2-  O  1  0.49325277  0.44960056  0.22308138  1
+  O2-  O  1  0.49325277  0.05039944  0.72308138  1
+  O2-  O  1  0.50674723  0.55039944  0.77691862  1
+  O2-  O  1  0.50674723  0.94960056  0.27691862  1

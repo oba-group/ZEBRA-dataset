@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ba2SiSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.85906099
+_cell_length_b   6.99114454
+_cell_length_c   9.15994138
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   109.14206166
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2SiSe4
+_chemical_formula_sum   'Ba4 Si2 Se8'
+_cell_volume   414.95732618
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Si4+  4.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.29074063  0.75000000  0.07933619  1
+  Ba2+  Ba  1  0.70925937  0.25000000  0.92066381  1
+  Ba2+  Ba  1  0.21126808  0.75000000  0.54315297  1
+  Ba2+  Ba  1  0.78873192  0.25000000  0.45684703  1
+  Si4+  Si  1  0.80068896  0.75000000  0.71407367  1
+  Si4+  Si  1  0.19931104  0.25000000  0.28592633  1
+  Se2-  Se  1  0.01312554  0.00711861  0.77610340  1
+  Se2-  Se  1  0.98687446  0.50711861  0.22389660  1
+  Se2-  Se  1  0.35518820  0.25000000  0.54847940  1
+  Se2-  Se  1  0.64481180  0.75000000  0.45152060  1
+  Se2-  Se  1  0.40886625  0.25000000  0.13754958  1
+  Se2-  Se  1  0.59113375  0.75000000  0.86245042  1
+  Se2-  Se  1  0.01312554  0.49288139  0.77610340  1
+  Se2-  Se  1  0.98687446  0.99288139  0.22389660  1

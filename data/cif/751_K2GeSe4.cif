@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_K2GeSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   11.93542611
+_cell_length_b   8.10343918
+_cell_length_c   9.10225344
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   104.95852102
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2GeSe4
+_chemical_formula_sum   'K8 Ge4 Se16'
+_cell_volume   850.51921554
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Ge4+  4.0
+  Se1.50-  -1.5
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.84808886  0.91592663  0.69216607  1
+  K+  K  1  0.54692031  0.92414600  0.22194476  1
+  K+  K  1  0.45307969  0.42414600  0.27805524  1
+  K+  K  1  0.45307969  0.07585400  0.77805524  1
+  K+  K  1  0.15191114  0.41592663  0.80783393  1
+  K+  K  1  0.54692031  0.57585400  0.72194476  1
+  K+  K  1  0.15191114  0.08407337  0.30783393  1
+  K+  K  1  0.84808886  0.58407337  0.19216607  1
+  Ge4+  Ge  1  0.75533359  0.35982253  0.53896359  1
+  Ge4+  Ge  1  0.24466641  0.85982253  0.96103641  1
+  Ge4+  Ge  1  0.24466641  0.64017747  0.46103641  1
+  Ge4+  Ge  1  0.75533359  0.14017747  0.03896359  1
+  Se1.50-  Se  1  0.85366021  0.45976020  0.79123365  1
+  Se1.50-  Se  1  0.07698818  0.73178422  0.54781123  1
+  Se1.50-  Se  1  0.92301182  0.23178422  0.95218877  1
+  Se1.50-  Se  1  0.92301182  0.26821578  0.45218877  1
+  Se1.50-  Se  1  0.70163578  0.87174386  0.95972475  1
+  Se1.50-  Se  1  0.29836422  0.37174386  0.54027525  1
+  Se1.50-  Se  1  0.29836422  0.12825614  0.04027525  1
+  Se1.50-  Se  1  0.70163578  0.62825614  0.45972475  1
+  Se1.50-  Se  1  0.14633979  0.95976020  0.70876635  1
+  Se1.50-  Se  1  0.14633979  0.54023980  0.20876635  1
+  Se1.50-  Se  1  0.85366021  0.04023980  0.29123365  1
+  Se1.50-  Se  1  0.61987211  0.15801246  0.53305487  1
+  Se1.50-  Se  1  0.38012789  0.65801246  0.96694513  1
+  Se1.50-  Se  1  0.38012789  0.84198754  0.46694513  1
+  Se1.50-  Se  1  0.61987211  0.34198754  0.03305487  1
+  Se1.50-  Se  1  0.07698818  0.76821578  0.04781123  1

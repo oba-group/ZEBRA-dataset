@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Cs2BeO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.15157800
+_cell_length_b   6.03060700
+_cell_length_c   11.76090106
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   131.79457985
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2BeO2
+_chemical_formula_sum   'Cs8 Be4 O8'
+_cell_volume   431.03616318
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Be2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.88198100  0.95817200  0.77545900  1
+  Cs+  Cs  1  0.30300000  0.59259400  0.12110700  1
+  Cs+  Cs  1  0.69700000  0.09259400  0.37889300  1
+  Cs+  Cs  1  0.11801900  0.45817200  0.72454100  1
+  Cs+  Cs  1  0.88198100  0.54182800  0.27545900  1
+  Cs+  Cs  1  0.30300000  0.90740600  0.62110700  1
+  Cs+  Cs  1  0.69700000  0.40740600  0.87889300  1
+  Cs+  Cs  1  0.11801900  0.04182800  0.22454100  1
+  Be2+  Be  1  0.59242400  0.55791400  0.47613700  1
+  Be2+  Be  1  0.40757600  0.05791400  0.02386300  1
+  Be2+  Be  1  0.59242400  0.94208600  0.97613700  1
+  Be2+  Be  1  0.40757600  0.44208600  0.52386300  1
+  O2-  O  1  0.66524400  0.41226800  0.61701500  1
+  O2-  O  1  0.27470700  0.12763300  0.06462500  1
+  O2-  O  1  0.72529300  0.62763300  0.43537500  1
+  O2-  O  1  0.33475600  0.91226800  0.88298500  1
+  O2-  O  1  0.66524400  0.08773200  0.11701500  1
+  O2-  O  1  0.27470700  0.37236700  0.56462500  1
+  O2-  O  1  0.72529300  0.87236700  0.93537500  1
+  O2-  O  1  0.33475600  0.58773200  0.38298500  1

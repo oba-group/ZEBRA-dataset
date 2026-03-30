@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_Sr2ZnWO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.59009778
+_cell_length_b   5.56358470
+_cell_length_c   9.64619406
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   125.46654633
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2ZnWO6
+_chemical_formula_sum   'Sr4 Zn2 W2 O12'
+_cell_volume   244.34130993
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Zn2+  2.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.75357544  0.01438754  0.75055128  1
+  Sr2+  Sr  1  0.75357544  0.48561246  0.25055128  1
+  Sr2+  Sr  1  0.24642456  0.98561246  0.24944872  1
+  Sr2+  Sr  1  0.24642456  0.51438754  0.74944872  1
+  Zn2+  Zn  1  0.00000000  0.00000000  0.50000000  1
+  Zn2+  Zn  1  0.00000000  0.50000000  0.00000000  1
+  W6+  W  1  0.50000000  0.50000000  0.50000000  1
+  W6+  W  1  0.50000000  0.00000000  0.00000000  1
+  O2-  O  1  0.74956876  0.76135291  0.52751190  1
+  O2-  O  1  0.74956876  0.73864709  0.02751190  1
+  O2-  O  1  0.25043124  0.23864709  0.47248810  1
+  O2-  O  1  0.25043124  0.26135291  0.97248810  1
+  O2-  O  1  0.78643241  0.27617415  0.52703666  1
+  O2-  O  1  0.78643241  0.22382585  0.02703666  1
+  O2-  O  1  0.21356759  0.72382585  0.47296334  1
+  O2-  O  1  0.21356759  0.77617415  0.97296334  1
+  O2-  O  1  0.68932430  0.49479648  0.74173186  1
+  O2-  O  1  0.68932430  0.00520352  0.24173186  1
+  O2-  O  1  0.31067570  0.50520352  0.25826814  1
+  O2-  O  1  0.31067570  0.99479648  0.75826814  1

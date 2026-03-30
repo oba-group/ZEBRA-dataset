@@ -1,0 +1,58 @@
+# generated using pymatgen
+data_Hg4P2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.12203646
+_cell_length_b   4.90654815
+_cell_length_c   12.13783907
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   128.38559575
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hg4P2O7
+_chemical_formula_sum   'Hg8 P4 O14'
+_cell_volume   425.83561325
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Hg2+  2.0
+  P3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hg2+  Hg  1  0.93673244  0.44226274  0.12163248  1
+  Hg2+  Hg  1  0.06326756  0.44226274  0.37836752  1
+  Hg2+  Hg  1  0.06326756  0.55773726  0.87836752  1
+  Hg2+  Hg  1  0.93673244  0.55773726  0.62163248  1
+  Hg2+  Hg  1  0.41551525  0.67484948  0.40099464  1
+  Hg2+  Hg  1  0.58448475  0.67484948  0.09900536  1
+  Hg2+  Hg  1  0.58448475  0.32515052  0.59900536  1
+  Hg2+  Hg  1  0.41551525  0.32515052  0.90099464  1
+  P3+  P  1  0.70709129  0.09801619  0.35642448  1
+  P3+  P  1  0.29290871  0.09801619  0.14357552  1
+  P3+  P  1  0.29290871  0.90198381  0.64357552  1
+  P3+  P  1  0.70709129  0.90198381  0.85642448  1
+  O2-  O  1  0.16319202  0.34735632  0.07727825  1
+  O2-  O  1  0.83680798  0.34735632  0.42272175  1
+  O2-  O  1  0.83680798  0.65264368  0.92272175  1
+  O2-  O  1  0.16319202  0.65264368  0.57727825  1
+  O2-  O  1  0.50000000  0.23554742  0.25000000  1
+  O2-  O  1  0.50000000  0.76445258  0.75000000  1
+  O2-  O  1  0.70621334  0.92174234  0.45905933  1
+  O2-  O  1  0.29378666  0.92174234  0.04094067  1
+  O2-  O  1  0.29378666  0.07825766  0.54094067  1
+  O2-  O  1  0.70621334  0.07825766  0.95905933  1
+  O2-  O  1  0.75038844  0.95218465  0.26752766  1
+  O2-  O  1  0.24961156  0.95218465  0.23247234  1
+  O2-  O  1  0.75038844  0.04781535  0.76752766  1
+  O2-  O  1  0.24961156  0.04781535  0.73247234  1

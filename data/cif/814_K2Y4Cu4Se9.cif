@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_K2Y4Cu4Se9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.33718972
+_cell_length_b   7.33718972
+_cell_length_c   16.28037304
+_cell_angle_alpha   108.51904351
+_cell_angle_beta   108.51904351
+_cell_angle_gamma   32.13740382
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2Y4Cu4Se9
+_chemical_formula_sum   'K2 Y4 Cu4 Se9'
+_cell_volume   440.02077991
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Y3+  3.0
+  Cu+  1.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.96779317  0.96779317  0.73081928  1
+  K+  K  1  0.03220683  0.03220683  0.26918072  1
+  Y3+  Y  1  0.76750338  0.76750338  0.89642740  1
+  Y3+  Y  1  0.65481303  0.65481303  0.55520457  1
+  Y3+  Y  1  0.34518697  0.34518697  0.44479543  1
+  Y3+  Y  1  0.23249662  0.23249662  0.10357260  1
+  Cu+  Cu  1  0.57386878  0.57386878  0.97047250  1
+  Cu+  Cu  1  0.24264000  0.24264000  0.73030229  1
+  Cu+  Cu  1  0.75736000  0.75736000  0.26969771  1
+  Cu+  Cu  1  0.42613122  0.42613122  0.02952750  1
+  Se2-  Se  1  0.13528042  0.13528042  0.92247498  1
+  Se2-  Se  1  0.39382590  0.39382590  0.87090490  1
+  Se2-  Se  1  0.64553577  0.64553577  0.72260877  1
+  Se2-  Se  1  0.30168885  0.30168885  0.60473705  1
+  Se2-  Se  1  0.00000000  0.00000000  0.50000000  1
+  Se2-  Se  1  0.69831115  0.69831115  0.39526295  1
+  Se2-  Se  1  0.35446423  0.35446423  0.27739123  1
+  Se2-  Se  1  0.60617410  0.60617410  0.12909510  1
+  Se2-  Se  1  0.86471958  0.86471958  0.07752502  1

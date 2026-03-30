@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_Ca2SiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   11.17260901
+_cell_length_b   6.71346411
+_cell_length_c   5.06543218
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2SiO4
+_chemical_formula_sum   'Ca8 Si4 O16'
+_cell_volume   379.94241363
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.00000000  0.50000000  0.00000000  1
+  Ca2+  Ca  1  0.50000000  0.00000000  0.50000000  1
+  Ca2+  Ca  1  0.00000000  0.00000000  0.00000000  1
+  Ca2+  Ca  1  0.50000000  0.50000000  0.50000000  1
+  Ca2+  Ca  1  0.78036061  0.75000000  0.49120132  1
+  Ca2+  Ca  1  0.28036061  0.75000000  0.00879868  1
+  Ca2+  Ca  1  0.21963939  0.25000000  0.50879868  1
+  Ca2+  Ca  1  0.71963939  0.25000000  0.99120132  1
+  Si4+  Si  1  0.59616468  0.75000000  0.92732220  1
+  Si4+  Si  1  0.09616468  0.75000000  0.57267780  1
+  Si4+  Si  1  0.40383532  0.25000000  0.07267780  1
+  Si4+  Si  1  0.90383532  0.25000000  0.42732220  1
+  O2-  O  1  0.59270884  0.75000000  0.25025318  1
+  O2-  O  1  0.09270884  0.75000000  0.24974682  1
+  O2-  O  1  0.40729116  0.25000000  0.74974682  1
+  O2-  O  1  0.90729116  0.25000000  0.75025318  1
+  O2-  O  1  0.45955914  0.75000000  0.79552655  1
+  O2-  O  1  0.95955914  0.75000000  0.70447345  1
+  O2-  O  1  0.54044086  0.25000000  0.20447345  1
+  O2-  O  1  0.04044086  0.25000000  0.29552655  1
+  O2-  O  1  0.66264501  0.55346629  0.79500616  1
+  O2-  O  1  0.16264501  0.94653371  0.70499384  1
+  O2-  O  1  0.33735499  0.05346629  0.20499384  1
+  O2-  O  1  0.83735499  0.44653371  0.29500616  1
+  O2-  O  1  0.33735499  0.44653371  0.20499384  1
+  O2-  O  1  0.83735499  0.05346629  0.29500616  1
+  O2-  O  1  0.66264501  0.94653371  0.79500616  1
+  O2-  O  1  0.16264501  0.55346629  0.70499384  1

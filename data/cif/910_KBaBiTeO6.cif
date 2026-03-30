@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_KBaBiTeO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.99496609
+_cell_length_b   5.98757758
+_cell_length_c   8.50614176
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.02261569
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KBaBiTeO6
+_chemical_formula_sum   'K2 Ba2 Bi2 Te2 O12'
+_cell_volume   305.33069542
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Ba2+  2.0
+  Bi3+  3.0
+  Te6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.24695978  0.75000000  0.99979568  1
+  K+  K  1  0.75304022  0.25000000  0.00020432  1
+  Ba2+  Ba  1  0.24712243  0.75000000  0.50004092  1
+  Ba2+  Ba  1  0.75287757  0.25000000  0.49995908  1
+  Bi3+  Bi  1  0.25119423  0.25000000  0.23703561  1
+  Bi3+  Bi  1  0.74880577  0.75000000  0.76296439  1
+  Te6+  Te  1  0.74915201  0.75000000  0.25664426  1
+  Te6+  Te  1  0.25084799  0.25000000  0.74335574  1
+  O2-  O  1  0.73154665  0.75000000  0.03067326  1
+  O2-  O  1  0.76594151  0.75000000  0.48913477  1
+  O2-  O  1  0.23405849  0.25000000  0.51086523  1
+  O2-  O  1  0.26845335  0.25000000  0.96932674  1
+  O2-  O  1  0.51957572  0.52000814  0.27514170  1
+  O2-  O  1  0.97902045  0.98041207  0.25862794  1
+  O2-  O  1  0.97902045  0.51958793  0.25862794  1
+  O2-  O  1  0.51957572  0.97999186  0.27514170  1
+  O2-  O  1  0.02097955  0.01958793  0.74137206  1
+  O2-  O  1  0.48042428  0.47999186  0.72485830  1
+  O2-  O  1  0.48042428  0.02000814  0.72485830  1
+  O2-  O  1  0.02097955  0.48041207  0.74137206  1

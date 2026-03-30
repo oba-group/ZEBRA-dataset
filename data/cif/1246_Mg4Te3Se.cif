@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Mg4Te3Se
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.48049444
+_cell_length_b   4.48049444
+_cell_length_c   12.52534708
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg4Te3Se
+_chemical_formula_sum   'Mg4 Te3 Se1'
+_cell_volume   251.44421867
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Mg2+  2.0
+  Te2-  -2.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg2+  Mg  1  0.50000000  0.00000000  0.60731622  1
+  Mg2+  Mg  1  0.00000000  0.50000000  0.39268378  1
+  Mg2+  Mg  1  0.50000000  0.00000000  0.13135120  1
+  Mg2+  Mg  1  0.00000000  0.50000000  0.86864880  1
+  Te2-  Te  1  0.50000000  0.50000000  0.26228281  1
+  Te2-  Te  1  0.00000000  0.00000000  0.00000000  1
+  Te2-  Te  1  0.50000000  0.50000000  0.73771719  1
+  Se2-  Se  1  0.00000000  0.00000000  0.50000000  1

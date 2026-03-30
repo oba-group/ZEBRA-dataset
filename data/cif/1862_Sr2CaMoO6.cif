@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_Sr2CaMoO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.72637994
+_cell_length_b   5.87303604
+_cell_length_c   9.94926328
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   124.96194068
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2CaMoO6
+_chemical_formula_sum   'Sr4 Ca2 Mo2 O12'
+_cell_volume   274.22063039
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Ca2+  2.0
+  Mo6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.74087417  0.54674934  0.25181442  1
+  Sr2+  Sr  1  0.25912583  0.04674934  0.24818558  1
+  Sr2+  Sr  1  0.74087417  0.95325066  0.75181442  1
+  Sr2+  Sr  1  0.25912583  0.45325066  0.74818558  1
+  Ca2+  Ca  1  0.00000000  0.00000000  0.50000000  1
+  Ca2+  Ca  1  0.00000000  0.50000000  0.00000000  1
+  Mo6+  Mo  1  0.50000000  0.00000000  0.00000000  1
+  Mo6+  Mo  1  0.50000000  0.50000000  0.50000000  1
+  O2-  O  1  0.81430184  0.52936814  0.72844207  1
+  O2-  O  1  0.18569816  0.02936814  0.77155793  1
+  O2-  O  1  0.18569816  0.47063186  0.27155793  1
+  O2-  O  1  0.81430184  0.97063186  0.22844207  1
+  O2-  O  1  0.63372955  0.77008902  0.44987741  1
+  O2-  O  1  0.36627045  0.27008902  0.05012259  1
+  O2-  O  1  0.36627045  0.22991098  0.55012259  1
+  O2-  O  1  0.63372955  0.72991098  0.94987741  1
+  O2-  O  1  0.73048208  0.18779171  0.95868687  1
+  O2-  O  1  0.26951792  0.68779171  0.54131313  1
+  O2-  O  1  0.26951792  0.81220829  0.04131313  1
+  O2-  O  1  0.73048208  0.31220829  0.45868687  1

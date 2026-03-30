@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_In2Ge2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.93973892
+_cell_length_b   6.93973892
+_cell_length_c   6.93973892
+_cell_angle_alpha   60.00000000
+_cell_angle_beta   60.00000000
+_cell_angle_gamma   60.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   In2Ge2O7
+_chemical_formula_sum   'In4 Ge4 O14'
+_cell_volume   236.32757502
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  In3+  3.0
+  Ge4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In3+  In  1  0.62500000  0.62500000  0.12500000  1
+  In3+  In  1  0.62500000  0.12500000  0.62500000  1
+  In3+  In  1  0.62500000  0.62500000  0.62500000  1
+  In3+  In  1  0.12500000  0.62500000  0.62500000  1
+  Ge4+  Ge  1  0.12500000  0.62500000  0.12500000  1
+  Ge4+  Ge  1  0.62500000  0.12500000  0.12500000  1
+  Ge4+  Ge  1  0.12500000  0.12500000  0.62500000  1
+  Ge4+  Ge  1  0.12500000  0.12500000  0.12500000  1
+  O2-  O  1  0.04437912  0.45562088  0.04437912  1
+  O2-  O  1  0.20562088  0.79437912  0.79437912  1
+  O2-  O  1  0.45562088  0.04437912  0.04437912  1
+  O2-  O  1  0.45562088  0.04437912  0.45562088  1
+  O2-  O  1  0.45562088  0.45562088  0.04437912  1
+  O2-  O  1  0.20562088  0.79437912  0.20562088  1
+  O2-  O  1  0.50000000  0.50000000  0.50000000  1
+  O2-  O  1  0.04437912  0.45562088  0.45562088  1
+  O2-  O  1  0.20562088  0.20562088  0.79437912  1
+  O2-  O  1  0.79437912  0.20562088  0.20562088  1
+  O2-  O  1  0.75000000  0.75000000  0.75000000  1
+  O2-  O  1  0.79437912  0.79437912  0.20562088  1
+  O2-  O  1  0.79437912  0.20562088  0.79437912  1
+  O2-  O  1  0.04437912  0.04437912  0.45562088  1

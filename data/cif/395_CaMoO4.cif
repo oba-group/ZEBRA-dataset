@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_CaMoO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.75837870
+_cell_length_b   6.75837870
+_cell_length_c   6.75837870
+_cell_angle_alpha   134.59775565
+_cell_angle_beta   134.59775565
+_cell_angle_gamma   66.15584296
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaMoO4
+_chemical_formula_sum   'Ca2 Mo2 O8'
+_cell_volume   154.09858622
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Mo6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.25000000  0.75000000  0.50000000  1
+  Ca2+  Ca  1  0.50000000  0.50000000  0.00000000  1
+  Mo6+  Mo  1  0.75000000  0.25000000  0.50000000  1
+  Mo6+  Mo  1  0.00000000  0.00000000  0.00000000  1
+  O2-  O  1  0.81793934  0.40829696  0.89889780  1
+  O2-  O  1  0.50939816  0.91904153  0.10110220  1
+  O2-  O  1  0.66904153  0.06793934  0.90964338  1
+  O2-  O  1  0.15829696  0.75939816  0.09035662  1
+  O2-  O  1  0.93206066  0.84170304  0.60110220  1
+  O2-  O  1  0.24060184  0.33095847  0.39889780  1
+  O2-  O  1  0.08095847  0.18206066  0.59035662  1
+  O2-  O  1  0.59170304  0.49060184  0.40964338  1

@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_CaMg(CO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.96596325
+_cell_length_b   5.96596325
+_cell_length_c   5.96596322
+_cell_angle_alpha   47.59252784
+_cell_angle_beta   47.59252788
+_cell_angle_gamma   47.59252885
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaMg(CO3)2
+_chemical_formula_sum   'Ca1 Mg1 C2 O6'
+_cell_volume   105.96212233
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Mg2+  2.0
+  C4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.00000000  0.00000000  0.00000000  1
+  Mg2+  Mg  1  0.50000000  0.50000000  0.50000000  1
+  C4+  C  1  0.24292351  0.24292351  0.24292351  1
+  C4+  C  1  0.75707649  0.75707649  0.75707649  1
+  O2-  O  1  0.27616570  0.49503439  0.96072335  1
+  O2-  O  1  0.96072335  0.27616570  0.49503439  1
+  O2-  O  1  0.49503439  0.96072335  0.27616570  1
+  O2-  O  1  0.72383430  0.50496561  0.03927665  1
+  O2-  O  1  0.03927665  0.72383430  0.50496561  1
+  O2-  O  1  0.50496561  0.03927665  0.72383430  1

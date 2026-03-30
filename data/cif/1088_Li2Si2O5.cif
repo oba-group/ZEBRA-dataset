@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Li2Si2O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.90441864
+_cell_length_b   7.90441864
+_cell_length_c   4.79726075
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   136.65796764
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Si2O5
+_chemical_formula_sum   'Li4 Si4 O10'
+_cell_volume   205.72171513
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.09466445  0.20953531  0.59625961  1
+  Li+  Li  1  0.20953531  0.09466445  0.09625961  1
+  Li+  Li  1  0.79046469  0.90533555  0.09625961  1
+  Li+  Li  1  0.90533555  0.79046469  0.59625961  1
+  Si4+  Si  1  0.19629696  0.49179479  0.09364372  1
+  Si4+  Si  1  0.80370304  0.50820521  0.09364372  1
+  Si4+  Si  1  0.50820521  0.80370304  0.59364372  1
+  Si4+  Si  1  0.49179479  0.19629696  0.59364372  1
+  O2-  O  1  0.76093095  0.90298432  0.49890002  1
+  O2-  O  1  0.90298432  0.76093095  0.99890002  1
+  O2-  O  1  0.50000000  0.00000000  0.53555213  1
+  O2-  O  1  0.23906905  0.09701568  0.49890002  1
+  O2-  O  1  0.00000000  0.50000000  0.03555213  1
+  O2-  O  1  0.54280959  0.26858147  0.92996508  1
+  O2-  O  1  0.26858147  0.54280959  0.42996508  1
+  O2-  O  1  0.73141853  0.45719041  0.42996508  1
+  O2-  O  1  0.45719041  0.73141853  0.92996508  1
+  O2-  O  1  0.09701568  0.23906905  0.99890002  1

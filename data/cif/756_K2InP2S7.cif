@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_K2InP2S7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.88298885
+_cell_length_b   8.88298885
+_cell_length_c   8.65541384
+_cell_angle_alpha   104.84926805
+_cell_angle_beta   104.84926805
+_cell_angle_gamma   73.06191521
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2InP2S7
+_chemical_formula_sum   'K4 In2 P4 S14'
+_cell_volume   619.22899850
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  In2+  2.0
+  P5+  5.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.39123726  0.94921633  0.16225013  1
+  K+  K  1  0.05078367  0.60876274  0.83774987  1
+  K+  K  1  0.60876274  0.05078367  0.83774987  1
+  K+  K  1  0.94921633  0.39123726  0.16225013  1
+  In2+  In  1  0.31268148  0.68731852  0.50000000  1
+  In2+  In  1  0.68731852  0.31268148  0.50000000  1
+  P5+  P  1  0.06017836  0.06017836  0.43831019  1
+  P5+  P  1  0.93982164  0.93982164  0.56168981  1
+  P5+  P  1  0.61224764  0.61224764  0.81580066  1
+  P5+  P  1  0.38775236  0.38775236  0.18419934  1
+  S2-  S  1  0.30243181  0.63036999  0.18990853  1
+  S2-  S  1  0.36963001  0.69756819  0.81009147  1
+  S2-  S  1  0.69756819  0.36963001  0.81009147  1
+  S2-  S  1  0.63036999  0.30243181  0.18990853  1
+  S2-  S  1  0.00192502  0.00192502  0.19760861  1
+  S2-  S  1  0.99807498  0.99807498  0.80239139  1
+  S2-  S  1  0.30100229  0.98792400  0.53133290  1
+  S2-  S  1  0.01207600  0.69899771  0.46866710  1
+  S2-  S  1  0.69899771  0.01207600  0.46866710  1
+  S2-  S  1  0.98792400  0.30100229  0.53133290  1
+  S2-  S  1  0.73542669  0.73542669  0.00826310  1
+  S2-  S  1  0.26457331  0.26457331  0.99173690  1
+  S2-  S  1  0.63951269  0.63951269  0.58966450  1
+  S2-  S  1  0.36048731  0.36048731  0.41033550  1

@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Na3BiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.81232159
+_cell_length_b   6.65730491
+_cell_length_c   5.65049691
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   109.82321435
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3BiO4
+_chemical_formula_sum   'Na6 Bi2 O8'
+_cell_volume   205.68656584
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Bi5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.00000000  0.38147230  0.25000000  1
+  Na+  Na  1  0.50000000  0.39755760  0.75000000  1
+  Na+  Na  1  0.50000000  0.13050286  0.25000000  1
+  Na+  Na  1  0.50000000  0.86949714  0.75000000  1
+  Na+  Na  1  0.00000000  0.61852770  0.75000000  1
+  Na+  Na  1  0.50000000  0.60244240  0.25000000  1
+  Bi5+  Bi  1  0.00000000  0.86216322  0.25000000  1
+  Bi5+  Bi  1  0.00000000  0.13783678  0.75000000  1
+  O2-  O  1  0.76159315  0.65015243  0.02831816  1
+  O2-  O  1  0.23840685  0.65015243  0.47168184  1
+  O2-  O  1  0.23840685  0.34984757  0.97168184  1
+  O2-  O  1  0.76159315  0.34984757  0.52831816  1
+  O2-  O  1  0.78718312  0.89752705  0.50113141  1
+  O2-  O  1  0.21281688  0.89752705  0.99886859  1
+  O2-  O  1  0.78718312  0.10247295  0.00113141  1
+  O2-  O  1  0.21281688  0.10247295  0.49886859  1

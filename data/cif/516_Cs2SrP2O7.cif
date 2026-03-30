@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_Cs2SrP2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.06028013
+_cell_length_b   6.06028013
+_cell_length_c   13.53566667
+_cell_angle_alpha   104.26080745
+_cell_angle_beta   104.26080745
+_cell_angle_gamma   59.71814768
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2SrP2O7
+_chemical_formula_sum   'Cs4 Sr2 P4 O14'
+_cell_volume   411.61254638
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Sr2+  2.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.63017644  0.07937091  0.83397026  1
+  Cs+  Cs  1  0.92062909  0.36982356  0.66602974  1
+  Cs+  Cs  1  0.36982356  0.92062909  0.16602974  1
+  Cs+  Cs  1  0.07937091  0.63017644  0.33397026  1
+  Sr2+  Sr  1  0.00000000  0.50000000  0.00000000  1
+  Sr2+  Sr  1  0.50000000  0.00000000  0.50000000  1
+  P5+  P  1  0.30285496  0.76420485  0.86740531  1
+  P5+  P  1  0.23579515  0.69714504  0.63259469  1
+  P5+  P  1  0.69714504  0.23579515  0.13259469  1
+  P5+  P  1  0.76420485  0.30285496  0.36740531  1
+  O2-  O  1  0.16913488  0.83086512  0.75000000  1
+  O2-  O  1  0.83086512  0.16913488  0.25000000  1
+  O2-  O  1  0.59605103  0.61435500  0.86945368  1
+  O2-  O  1  0.38564500  0.40394897  0.63054632  1
+  O2-  O  1  0.40394897  0.38564500  0.13054632  1
+  O2-  O  1  0.61435500  0.59605103  0.36945368  1
+  O2-  O  1  0.20503390  0.03389747  0.92994930  1
+  O2-  O  1  0.96610253  0.79496610  0.57005070  1
+  O2-  O  1  0.79496610  0.96610253  0.07005070  1
+  O2-  O  1  0.03389747  0.20503390  0.42994930  1
+  O2-  O  1  0.60496884  0.19112021  0.38780087  1
+  O2-  O  1  0.80887979  0.39503116  0.11219913  1
+  O2-  O  1  0.39503116  0.80887979  0.61219913  1
+  O2-  O  1  0.19112021  0.60496884  0.88780087  1

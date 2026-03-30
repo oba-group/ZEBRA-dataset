@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_Li2CdSnS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.92788795
+_cell_length_b   6.95192844
+_cell_length_c   6.50126407
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2CdSnS4
+_chemical_formula_sum   'Li4 Cd2 Sn2 S8'
+_cell_volume   358.31138120
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  Cd2+  2.0
+  Sn4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.25209121  0.33144616  0.19417032  1
+  Li+  Li  1  0.74790879  0.33144616  0.19417032  1
+  Li+  Li  1  0.24790879  0.66855384  0.69417032  1
+  Li+  Li  1  0.75209121  0.66855384  0.69417032  1
+  Cd2+  Cd  1  0.00000000  0.84290986  0.19474583  1
+  Cd2+  Cd  1  0.50000000  0.15709014  0.69474583  1
+  Sn4+  Sn  1  0.00000000  0.16959048  0.69259652  1
+  Sn4+  Sn  1  0.50000000  0.83040952  0.19259652  1
+  S2-  S  1  0.00000000  0.18505011  0.32227685  1
+  S2-  S  1  0.50000000  0.81494989  0.82227685  1
+  S2-  S  1  0.00000000  0.84033107  0.80495747  1
+  S2-  S  1  0.50000000  0.15966893  0.30495747  1
+  S2-  S  1  0.24311184  0.33935007  0.82131184  1
+  S2-  S  1  0.75688816  0.33935007  0.82131184  1
+  S2-  S  1  0.25688816  0.66064993  0.32131184  1
+  S2-  S  1  0.74311184  0.66064993  0.32131184  1

@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_Ca2ScTaO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.46747844
+_cell_length_b   5.64321735
+_cell_length_c   9.54362261
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   124.86178907
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2ScTaO6
+_chemical_formula_sum   'Ca4 Sc2 Ta2 O12'
+_cell_volume   241.61467280
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Sc3+  3.0
+  Ta5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.23545673  0.44829737  0.24861133  1
+  Ca2+  Ca  1  0.76454327  0.55170263  0.75138867  1
+  Ca2+  Ca  1  0.76454327  0.94829737  0.25138867  1
+  Ca2+  Ca  1  0.23545673  0.05170263  0.74861133  1
+  Sc3+  Sc  1  0.00000000  0.00000000  0.00000000  1
+  Sc3+  Sc  1  0.00000000  0.50000000  0.50000000  1
+  Ta5+  Ta  1  0.50000000  0.00000000  0.50000000  1
+  Ta5+  Ta  1  0.50000000  0.50000000  0.00000000  1
+  O2-  O  1  0.35622594  0.03534844  0.25592830  1
+  O2-  O  1  0.64377406  0.96465156  0.74407170  1
+  O2-  O  1  0.64377406  0.53534844  0.24407170  1
+  O2-  O  1  0.35622594  0.46465156  0.75592830  1
+  O2-  O  1  0.84472998  0.69693294  0.05083635  1
+  O2-  O  1  0.15527002  0.30306706  0.94916365  1
+  O2-  O  1  0.15527002  0.19693294  0.44916365  1
+  O2-  O  1  0.84472998  0.80306706  0.55083635  1
+  O2-  O  1  0.74897634  0.20862851  0.05502697  1
+  O2-  O  1  0.25102366  0.79137149  0.94497303  1
+  O2-  O  1  0.25102366  0.70862851  0.44497303  1
+  O2-  O  1  0.74897634  0.29137149  0.55502697  1

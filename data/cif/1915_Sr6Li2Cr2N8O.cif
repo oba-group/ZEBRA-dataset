@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_Sr6Li2Cr2N8O
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.11867009
+_cell_length_b   6.78924517
+_cell_length_c   7.48164853
+_cell_angle_alpha   82.18372587
+_cell_angle_beta   75.07254049
+_cell_angle_gamma   70.03393759
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr6Li2Cr2N8O
+_chemical_formula_sum   'Sr6 Li2 Cr2 N8 O1'
+_cell_volume   281.86265487
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Li+  1.0
+  Cr6+  6.0
+  N3-  -3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.20003021  0.38055006  0.30188825  1
+  Sr2+  Sr  1  0.29378867  0.86496032  0.07128429  1
+  Sr2+  Sr  1  0.70044034  0.18868256  0.46624315  1
+  Sr2+  Sr  1  0.29955966  0.81131744  0.53375685  1
+  Sr2+  Sr  1  0.70621133  0.13503968  0.92871571  1
+  Sr2+  Sr  1  0.79996979  0.61944994  0.69811175  1
+  Li+  Li  1  0.22628904  0.50960710  0.90773000  1
+  Li+  Li  1  0.77371096  0.49039290  0.09227000  1
+  Cr6+  Cr  1  0.78761674  0.78807774  0.25146952  1
+  Cr6+  Cr  1  0.21238326  0.21192226  0.74853048  1
+  N3-  N  1  0.53216710  0.01141294  0.26598712  1
+  N3-  N  1  0.98679492  0.82053557  0.36637070  1
+  N3-  N  1  0.71413914  0.56803966  0.35950587  1
+  N3-  N  1  0.92339303  0.74443101  0.01962771  1
+  N3-  N  1  0.28586086  0.43196034  0.64049413  1
+  N3-  N  1  0.46783290  0.98858706  0.73401288  1
+  N3-  N  1  0.07660697  0.25556899  0.98037229  1
+  N3-  N  1  0.01320508  0.17946443  0.63362930  1
+  O2-  O  1  0.50000000  0.50000000  0.00000000  1

@@ -1,0 +1,58 @@
+# generated using pymatgen
+data_La2W2O9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.99222159
+_cell_length_b   7.26230851
+_cell_length_c   7.28824992
+_cell_angle_alpha   70.31382194
+_cell_angle_beta   84.80522267
+_cell_angle_gamma   83.13339724
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La2W2O9
+_chemical_formula_sum   'La4 W4 O18'
+_cell_volume   345.46356317
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  La3+  3.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La3+  La  1  0.84194421  0.74073552  0.84723455  1
+  La3+  La  1  0.15805579  0.25926448  0.15276545  1
+  La3+  La  1  0.37695048  0.72486279  0.59512342  1
+  La3+  La  1  0.62304952  0.27513721  0.40487658  1
+  W6+  W  1  0.15870349  0.20376833  0.64312080  1
+  W6+  W  1  0.84129651  0.79623167  0.35687920  1
+  W6+  W  1  0.72677511  0.26794677  0.94128621  1
+  W6+  W  1  0.27322489  0.73205323  0.05871379  1
+  O2-  O  1  0.34913932  0.35439995  0.64094527  1
+  O2-  O  1  0.65086068  0.64560005  0.35905473  1
+  O2-  O  1  0.01634932  0.27477055  0.84830708  1
+  O2-  O  1  0.98365068  0.72522945  0.15169292  1
+  O2-  O  1  0.49174393  0.77026256  0.90229195  1
+  O2-  O  1  0.50825607  0.22973744  0.09770805  1
+  O2-  O  1  0.66066865  0.49183483  0.74736852  1
+  O2-  O  1  0.33933135  0.50816517  0.25263148  1
+  O2-  O  1  0.27291820  0.91519753  0.17934027  1
+  O2-  O  1  0.72708180  0.08480247  0.82065973  1
+  O2-  O  1  0.81341842  0.42039441  0.09138632  1
+  O2-  O  1  0.18658158  0.57960559  0.90861368  1
+  O2-  O  1  0.97674878  0.29555462  0.46352105  1
+  O2-  O  1  0.02325122  0.70444538  0.53647895  1
+  O2-  O  1  0.85695222  0.05897970  0.19939796  1
+  O2-  O  1  0.14304778  0.94102030  0.80060204  1
+  O2-  O  1  0.31987028  0.09557447  0.47041097  1
+  O2-  O  1  0.68012972  0.90442553  0.52958903  1

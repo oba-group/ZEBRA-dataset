@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_BaNa2Mg(PO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.28353899
+_cell_length_b   5.28353884
+_cell_length_c   6.96146212
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000085
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaNa2Mg(PO4)2
+_chemical_formula_sum   'Ba1 Na2 Mg1 P2 O8'
+_cell_volume   168.29875895
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Na+  1.0
+  Mg2+  2.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.00000000  0.00000000  0.50000000  1
+  Na+  Na  1  0.66666700  0.33333300  0.18277549  1
+  Na+  Na  1  0.33333300  0.66666700  0.81722451  1
+  Mg2+  Mg  1  0.00000000  0.00000000  0.00000000  1
+  P5+  P  1  0.33333300  0.66666700  0.25652007  1
+  P5+  P  1  0.66666700  0.33333300  0.74347993  1
+  O2-  O  1  0.64468196  0.76516660  0.17811783  1
+  O2-  O  1  0.23483340  0.87951436  0.17811783  1
+  O2-  O  1  0.12048564  0.35531804  0.17811783  1
+  O2-  O  1  0.33333300  0.66666700  0.47697705  1
+  O2-  O  1  0.66666700  0.33333300  0.52302295  1
+  O2-  O  1  0.87951436  0.64468196  0.82188217  1
+  O2-  O  1  0.76516660  0.12048564  0.82188217  1
+  O2-  O  1  0.35531804  0.23483340  0.82188217  1

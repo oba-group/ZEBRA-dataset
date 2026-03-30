@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_LiAsS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.41949726
+_cell_length_b   6.41949726
+_cell_length_c   5.22824572
+_cell_angle_alpha   111.64525372
+_cell_angle_beta   111.64525372
+_cell_angle_gamma   47.86551890
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiAsS2
+_chemical_formula_sum   'Li2 As2 S4'
+_cell_volume   146.18784809
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  As3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.26192410  0.74517891  0.51080295  1
+  Li+  Li  1  0.74517891  0.26192410  0.01080295  1
+  As3+  As  1  0.01239028  0.55296684  0.82557624  1
+  As3+  As  1  0.55296684  0.01239028  0.32557624  1
+  S2-  S  1  0.97562231  0.51499259  0.23777204  1
+  S2-  S  1  0.51499259  0.97562231  0.73777204  1
+  S2-  S  1  0.22975372  0.74433025  0.99113978  1
+  S2-  S  1  0.74433025  0.22975372  0.49113978  1

@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_CaGe(PO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.26724437
+_cell_length_b   8.26724437
+_cell_length_c   7.79687686
+_cell_angle_alpha   115.74849149
+_cell_angle_beta   115.74849149
+_cell_angle_gamma   35.95524498
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaGe(PO4)2
+_chemical_formula_sum   'Ca2 Ge2 P4 O16'
+_cell_volume   278.35147554
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Ge4+  4.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.16618344  0.83381656  0.25000000  1
+  Ca2+  Ca  1  0.83381656  0.16618344  0.75000000  1
+  Ge4+  Ge  1  0.00000000  0.50000000  0.00000000  1
+  Ge4+  Ge  1  0.50000000  0.00000000  0.50000000  1
+  P5+  P  1  0.40551751  0.87741461  0.75480476  1
+  P5+  P  1  0.12258539  0.59448249  0.74519524  1
+  P5+  P  1  0.59448249  0.12258539  0.24519524  1
+  P5+  P  1  0.87741461  0.40551751  0.25480476  1
+  O2-  O  1  0.19428813  0.12493147  0.90238541  1
+  O2-  O  1  0.87506853  0.80571187  0.59761459  1
+  O2-  O  1  0.80571187  0.87506853  0.09761459  1
+  O2-  O  1  0.12493147  0.19428813  0.40238541  1
+  O2-  O  1  0.67184941  0.61054641  0.85585264  1
+  O2-  O  1  0.38945359  0.32815059  0.64414736  1
+  O2-  O  1  0.32815059  0.38945359  0.14414736  1
+  O2-  O  1  0.61054641  0.67184941  0.35585264  1
+  O2-  O  1  0.49925449  0.95446496  0.71066735  1
+  O2-  O  1  0.04553504  0.50074551  0.78933265  1
+  O2-  O  1  0.50074551  0.04553504  0.28933265  1
+  O2-  O  1  0.95446496  0.49925449  0.21066735  1
+  O2-  O  1  0.26474739  0.82196025  0.58880657  1
+  O2-  O  1  0.17803975  0.73525261  0.91119343  1
+  O2-  O  1  0.73525261  0.17803975  0.41119343  1
+  O2-  O  1  0.82196025  0.26474739  0.08880657  1

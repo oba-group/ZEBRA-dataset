@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Na2SnO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.52915419
+_cell_length_b   5.52915419
+_cell_length_c   10.96929834
+_cell_angle_alpha   94.90998813
+_cell_angle_beta   94.90998813
+_cell_angle_gamma   120.04822899
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2SnO3
+_chemical_formula_sum   'Na8 Sn4 O12'
+_cell_volume   285.98805061
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Sn4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.31713869  0.15885978  0.99976294  1
+  Na+  Na  1  0.50000000  0.00000000  0.50000000  1
+  Na+  Na  1  0.91505757  0.08494243  0.75000000  1
+  Na+  Na  1  0.00000000  0.50000000  0.00000000  1
+  Na+  Na  1  0.15885978  0.31713869  0.49976294  1
+  Na+  Na  1  0.84114022  0.68286131  0.50023706  1
+  Na+  Na  1  0.08494243  0.91505757  0.25000000  1
+  Na+  Na  1  0.68286131  0.84114022  0.00023706  1
+  Sn4+  Sn  1  0.58187413  0.41812587  0.75000000  1
+  Sn4+  Sn  1  0.75076466  0.24923534  0.25000000  1
+  Sn4+  Sn  1  0.24923534  0.75076466  0.75000000  1
+  Sn4+  Sn  1  0.41812587  0.58187413  0.25000000  1
+  O2-  O  1  0.24361985  0.04712239  0.64131231  1
+  O2-  O  1  0.58485872  0.12114709  0.85726463  1
+  O2-  O  1  0.87885291  0.41514128  0.64273537  1
+  O2-  O  1  0.48714609  0.31839913  0.35774704  1
+  O2-  O  1  0.04712239  0.24361985  0.14131231  1
+  O2-  O  1  0.68160087  0.51285391  0.14225296  1
+  O2-  O  1  0.31839913  0.48714609  0.85774704  1
+  O2-  O  1  0.95287761  0.75638015  0.85868769  1
+  O2-  O  1  0.51285391  0.68160087  0.64225296  1
+  O2-  O  1  0.12114709  0.58485872  0.35726463  1
+  O2-  O  1  0.41514128  0.87885291  0.14273537  1
+  O2-  O  1  0.75638015  0.95287761  0.35868769  1

@@ -1,0 +1,61 @@
+# generated using pymatgen
+data_RbBaPO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.80179993
+_cell_length_b   5.71651153
+_cell_length_c   10.05447546
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbBaPO4
+_chemical_formula_sum   'Rb4 Ba4 P4 O16'
+_cell_volume   448.42034790
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  Ba2+  2.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.15660516  0.75000000  0.58653430  1
+  Rb+  Rb  1  0.34339484  0.25000000  0.08653430  1
+  Rb+  Rb  1  0.84339484  0.25000000  0.41346570  1
+  Rb+  Rb  1  0.65660516  0.75000000  0.91346570  1
+  Ba2+  Ba  1  0.50532632  0.25000000  0.69288924  1
+  Ba2+  Ba  1  0.00532632  0.25000000  0.80711076  1
+  Ba2+  Ba  1  0.99467368  0.75000000  0.19288924  1
+  Ba2+  Ba  1  0.49467368  0.75000000  0.30711076  1
+  P5+  P  1  0.76789159  0.25000000  0.08429475  1
+  P5+  P  1  0.23210841  0.75000000  0.91570525  1
+  P5+  P  1  0.26789159  0.25000000  0.41570525  1
+  P5+  P  1  0.73210841  0.75000000  0.58429475  1
+  O2-  O  1  0.29621010  0.97344434  0.84280476  1
+  O2-  O  1  0.70378990  0.47344434  0.15719524  1
+  O2-  O  1  0.79621010  0.52655566  0.65719524  1
+  O2-  O  1  0.20378990  0.02655566  0.34280476  1
+  O2-  O  1  0.70378990  0.02655566  0.15719524  1
+  O2-  O  1  0.29621010  0.52655566  0.84280476  1
+  O2-  O  1  0.20378990  0.47344434  0.34280476  1
+  O2-  O  1  0.79621010  0.97344434  0.65719524  1
+  O2-  O  1  0.96747650  0.25000000  0.08301884  1
+  O2-  O  1  0.03252350  0.75000000  0.91698116  1
+  O2-  O  1  0.46747650  0.25000000  0.41698116  1
+  O2-  O  1  0.53252350  0.75000000  0.58301884  1
+  O2-  O  1  0.80094594  0.75000000  0.43845515  1
+  O2-  O  1  0.19905406  0.25000000  0.56154485  1
+  O2-  O  1  0.30094594  0.75000000  0.06154485  1
+  O2-  O  1  0.69905406  0.25000000  0.93845515  1

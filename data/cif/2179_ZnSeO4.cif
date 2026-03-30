@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_ZnSeO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.97749980
+_cell_length_b   6.63047470
+_cell_length_c   4.88729145
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnSeO4
+_chemical_formula_sum   'Zn4 Se4 O16'
+_cell_volume   290.91644041
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Zn2+  2.0
+  Se6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn2+  Zn  1  0.00000000  0.00000000  0.00000000  1
+  Zn2+  Zn  1  0.00000000  0.50000000  0.00000000  1
+  Zn2+  Zn  1  0.50000000  0.00000000  0.50000000  1
+  Zn2+  Zn  1  0.50000000  0.50000000  0.50000000  1
+  Se6+  Se  1  0.81945416  0.25000000  0.46883414  1
+  Se6+  Se  1  0.68054584  0.75000000  0.96883414  1
+  Se6+  Se  1  0.31945416  0.25000000  0.03116586  1
+  Se6+  Se  1  0.18054584  0.75000000  0.53116586  1
+  O2-  O  1  0.87556825  0.03911769  0.32042750  1
+  O2-  O  1  0.87777054  0.25000000  0.79422179  1
+  O2-  O  1  0.87556825  0.46088231  0.32042750  1
+  O2-  O  1  0.86851092  0.75000000  0.92924987  1
+  O2-  O  1  0.63148908  0.25000000  0.42924987  1
+  O2-  O  1  0.62222946  0.75000000  0.29422179  1
+  O2-  O  1  0.62443175  0.96088231  0.82042750  1
+  O2-  O  1  0.62443175  0.53911769  0.82042750  1
+  O2-  O  1  0.37556825  0.03911769  0.17957250  1
+  O2-  O  1  0.37777054  0.25000000  0.70577821  1
+  O2-  O  1  0.37556825  0.46088231  0.17957250  1
+  O2-  O  1  0.36851092  0.75000000  0.57075013  1
+  O2-  O  1  0.13148908  0.25000000  0.07075013  1
+  O2-  O  1  0.12443175  0.53911769  0.67957250  1
+  O2-  O  1  0.12222946  0.75000000  0.20577821  1
+  O2-  O  1  0.12443175  0.96088231  0.67957250  1

@@ -1,0 +1,51 @@
+# generated using pymatgen
+data_Ba2InGaO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.84118101
+_cell_length_b   8.84118101
+_cell_length_c   8.84118101
+_cell_angle_alpha   58.12365646
+_cell_angle_beta   139.05119465
+_cell_angle_gamma   140.60530015
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2InGaO5
+_chemical_formula_sum   'Ba4 In2 Ga2 O10'
+_cell_volume   284.87381184
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  In3+  3.0
+  Ga3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.50739584  0.89420484  0.37506563  1
+  Ba2+  Ba  1  0.51914021  0.13233021  0.62493437  1
+  Ba2+  Ba  1  0.50739584  0.63233021  0.11319100  1
+  Ba2+  Ba  1  0.51914021  0.39420484  0.88680900  1
+  In3+  In  1  0.01409546  0.51409546  0.50000000  1
+  In3+  In  1  0.01409546  0.01409546  0.00000000  1
+  Ga3+  Ga  1  0.07849156  0.26310256  0.31538800  1
+  Ga3+  Ga  1  0.94771456  0.76310256  0.68461200  1
+  O2-  O  1  0.51411710  0.27570097  0.26327932  1
+  O2-  O  1  0.01242165  0.25083778  0.73672068  1
+  O2-  O  1  0.51411710  0.75083778  0.73841613  1
+  O2-  O  1  0.01242165  0.77570097  0.26158387  1
+  O2-  O  1  0.94412723  0.37156800  0.28063305  1
+  O2-  O  1  0.09093495  0.66349318  0.71936695  1
+  O2-  O  1  0.94412723  0.16349318  0.07255923  1
+  O2-  O  1  0.09093495  0.87156800  0.92744077  1
+  O2-  O  1  0.51478170  0.50726601  0.50751670  1
+  O2-  O  1  0.99974931  0.00726601  0.49248330  1

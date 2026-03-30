@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_NaLi2AsO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.94653817
+_cell_length_b   5.24703700
+_cell_length_c   5.05311830
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLi2AsO4
+_chemical_formula_sum   'Na2 Li4 As2 O8'
+_cell_volume   184.17980925
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Li+  1.0
+  As5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.00000000  0.79715381  0.52172420  1
+  Na+  Na  1  0.50000000  0.20284619  0.02172420  1
+  Li+  Li  1  0.74940366  0.32268562  0.50836905  1
+  Li+  Li  1  0.24940366  0.67731438  0.00836905  1
+  Li+  Li  1  0.25059634  0.32268562  0.50836905  1
+  Li+  Li  1  0.75059634  0.67731438  0.00836905  1
+  As5+  As  1  0.50000000  0.81196991  0.49908567  1
+  As5+  As  1  0.00000000  0.18803009  0.99908567  1
+  O2-  O  1  0.00000000  0.86644319  0.06700211  1
+  O2-  O  1  0.00000000  0.22531846  0.66094191  1
+  O2-  O  1  0.50000000  0.13355681  0.56700211  1
+  O2-  O  1  0.50000000  0.77468154  0.16094191  1
+  O2-  O  1  0.79828186  0.32840678  0.12730401  1
+  O2-  O  1  0.70171814  0.67159322  0.62730401  1
+  O2-  O  1  0.29828186  0.67159322  0.62730401  1
+  O2-  O  1  0.20171814  0.32840678  0.12730401  1

@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Sr4As2O
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.78787342
+_cell_length_b   8.78787342
+_cell_length_c   8.78787342
+_cell_angle_alpha   148.17876413
+_cell_angle_beta   148.17876413
+_cell_angle_gamma   45.62154302
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr4As2O
+_chemical_formula_sum   'Sr4 As2 O1'
+_cell_volume   188.05297463
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  As3-  -3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.67324619  0.67324619  0.00000000  1
+  Sr2+  Sr  1  0.32675381  0.32675381  0.00000000  1
+  Sr2+  Sr  1  0.50000000  0.00000000  0.50000000  1
+  Sr2+  Sr  1  0.00000000  0.50000000  0.50000000  1
+  As3-  As  1  0.86414709  0.86414709  0.00000000  1
+  As3-  As  1  0.13585291  0.13585291  0.00000000  1
+  O2-  O  1  0.50000000  0.50000000  0.00000000  1

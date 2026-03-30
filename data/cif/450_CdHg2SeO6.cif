@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_CdHg2SeO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.93224323
+_cell_length_b   7.17647285
+_cell_length_c   7.51003133
+_cell_angle_alpha   75.07799948
+_cell_angle_beta   68.38767136
+_cell_angle_gamma   64.31502080
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CdHg2SeO6
+_chemical_formula_sum   'Cd2 Hg4 Se2 O12'
+_cell_volume   310.88644335
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cd2+  2.0
+  Hg2+  2.0
+  Se6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd2+  Cd  1  0.33399504  0.13654320  0.21273968  1
+  Cd2+  Cd  1  0.66600496  0.86345680  0.78726032  1
+  Hg2+  Hg  1  0.84539641  0.64314001  0.20549892  1
+  Hg2+  Hg  1  0.15460359  0.35685999  0.79450108  1
+  Hg2+  Hg  1  0.65692569  0.35839522  0.79616673  1
+  Hg2+  Hg  1  0.34307431  0.64160478  0.20383327  1
+  Se6+  Se  1  0.79832118  0.13395713  0.31445385  1
+  Se6+  Se  1  0.20167882  0.86604287  0.68554615  1
+  O2-  O  1  0.63221008  0.21553051  0.17198268  1
+  O2-  O  1  0.44800971  0.19662347  0.86502092  1
+  O2-  O  1  0.93808255  0.92788011  0.83257675  1
+  O2-  O  1  0.77299983  0.91845375  0.45542944  1
+  O2-  O  1  0.26925339  0.67420950  0.56302614  1
+  O2-  O  1  0.15036815  0.47694364  0.24502051  1
+  O2-  O  1  0.22700017  0.08154625  0.54457056  1
+  O2-  O  1  0.55199029  0.80337653  0.13497908  1
+  O2-  O  1  0.36778992  0.78446949  0.82801732  1
+  O2-  O  1  0.84963185  0.52305636  0.75497949  1
+  O2-  O  1  0.73074661  0.32579050  0.43697386  1
+  O2-  O  1  0.06191745  0.07211989  0.16742325  1

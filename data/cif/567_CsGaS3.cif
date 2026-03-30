@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_CsGaS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.54208129
+_cell_length_b   12.35098881
+_cell_length_c   6.41302948
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   108.33400616
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsGaS3
+_chemical_formula_sum   'Cs4 Ga4 S12'
+_cell_volume   567.06353845
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Ga3+  3.0
+  S1.33-  -1.3333333333333333
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.25211851  0.41565029  0.78017653  1
+  Cs+  Cs  1  0.74788149  0.91565029  0.71982347  1
+  Cs+  Cs  1  0.74788149  0.58434971  0.21982347  1
+  Cs+  Cs  1  0.25211851  0.08434971  0.28017653  1
+  Ga3+  Ga  1  0.80722009  0.27205130  0.85018325  1
+  Ga3+  Ga  1  0.19277991  0.77205130  0.64981675  1
+  Ga3+  Ga  1  0.19277991  0.72794870  0.14981675  1
+  Ga3+  Ga  1  0.80722009  0.22794870  0.35018325  1
+  S1.33-  S  1  0.68797855  0.08138521  0.13396805  1
+  S1.33-  S  1  0.31202145  0.58138521  0.36603195  1
+  S1.33-  S  1  0.31202145  0.91861479  0.86603195  1
+  S1.33-  S  1  0.68797855  0.41861479  0.63396805  1
+  S1.33-  S  1  0.01851804  0.67300846  0.81247470  1
+  S1.33-  S  1  0.98148196  0.17300846  0.68752530  1
+  S1.33-  S  1  0.98148196  0.32699154  0.18752530  1
+  S1.33-  S  1  0.01851804  0.82699154  0.31247470  1
+  S1.33-  S  1  0.55085189  0.17264823  0.85588740  1
+  S1.33-  S  1  0.44914811  0.67264823  0.64411260  1
+  S1.33-  S  1  0.44914811  0.82735177  0.14411260  1
+  S1.33-  S  1  0.55085189  0.32735177  0.35588740  1

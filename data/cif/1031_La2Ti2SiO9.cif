@@ -1,0 +1,61 @@
+# generated using pymatgen
+data_La2Ti2SiO9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.00932007
+_cell_length_b   9.00932007
+_cell_length_c   7.59612073
+_cell_angle_alpha   110.10795568
+_cell_angle_beta   110.10795568
+_cell_angle_gamma   37.43022474
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La2Ti2SiO9
+_chemical_formula_sum   'La4 Ti4 Si2 O18'
+_cell_volume   349.18349186
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  La3+  3.0
+  Ti4+  4.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La3+  La  1  0.21069330  0.21069330  0.30614070  1
+  La3+  La  1  0.78930670  0.78930670  0.69385930  1
+  La3+  La  1  0.10577027  0.10577027  0.69593251  1
+  La3+  La  1  0.89422973  0.89422973  0.30406749  1
+  Ti4+  Ti  1  0.24384448  0.75615552  0.00000000  1
+  Ti4+  Ti  1  0.41689382  0.41689382  0.54006253  1
+  Ti4+  Ti  1  0.58310618  0.58310618  0.45993747  1
+  Ti4+  Ti  1  0.75615552  0.24384448  0.00000000  1
+  Si4+  Si  1  0.33801159  0.33801159  0.02059883  1
+  Si4+  Si  1  0.66198841  0.66198841  0.97940117  1
+  O2-  O  1  0.37461517  0.86376959  0.01648555  1
+  O2-  O  1  0.58051153  0.09332022  0.51476050  1
+  O2-  O  1  0.34912028  0.34912028  0.24247539  1
+  O2-  O  1  0.24238035  0.24238035  0.87702861  1
+  O2-  O  1  0.52654219  0.52654219  0.18689563  1
+  O2-  O  1  0.65087972  0.65087972  0.75752461  1
+  O2-  O  1  0.02388159  0.02388159  0.18435917  1
+  O2-  O  1  0.72560069  0.27439931  0.50000000  1
+  O2-  O  1  0.09332022  0.58051153  0.51476050  1
+  O2-  O  1  0.62538483  0.13623041  0.98351445  1
+  O2-  O  1  0.86376959  0.37461517  0.01648555  1
+  O2-  O  1  0.47345781  0.47345781  0.81310437  1
+  O2-  O  1  0.75761965  0.75761965  0.12297139  1
+  O2-  O  1  0.41948847  0.90667978  0.48523950  1
+  O2-  O  1  0.97611841  0.97611841  0.81564083  1
+  O2-  O  1  0.27439931  0.72560069  0.50000000  1
+  O2-  O  1  0.90667978  0.41948847  0.48523950  1
+  O2-  O  1  0.13623041  0.62538483  0.98351445  1

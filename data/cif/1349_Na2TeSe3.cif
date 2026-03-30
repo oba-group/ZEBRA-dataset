@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Na2TeSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.91243560
+_cell_length_b   12.49407639
+_cell_length_c   8.57448279
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   94.02233929
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2TeSe3
+_chemical_formula_sum   'Na8 Te4 Se12'
+_cell_volume   631.84045490
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Te4+  4.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.26028505  0.75756916  0.86378473  1
+  Na+  Na  1  0.73971495  0.25756916  0.63621527  1
+  Na+  Na  1  0.73971495  0.24243084  0.13621527  1
+  Na+  Na  1  0.26028505  0.74243084  0.36378473  1
+  Na+  Na  1  0.75154786  0.91601280  0.63747120  1
+  Na+  Na  1  0.24845214  0.41601280  0.86252880  1
+  Na+  Na  1  0.24845214  0.08398720  0.36252880  1
+  Na+  Na  1  0.75154786  0.58398720  0.13747120  1
+  Te4+  Te  1  0.29649603  0.08728863  0.81745463  1
+  Te4+  Te  1  0.70350397  0.58728863  0.68254537  1
+  Te4+  Te  1  0.70350397  0.91271137  0.18254537  1
+  Te4+  Te  1  0.29649603  0.41271137  0.31745463  1
+  Se2-  Se  1  0.72437419  0.08796807  0.87858652  1
+  Se2-  Se  1  0.27562581  0.58796807  0.62141348  1
+  Se2-  Se  1  0.27562581  0.91203193  0.12141348  1
+  Se2-  Se  1  0.72437419  0.41203193  0.37858652  1
+  Se2-  Se  1  0.23796526  0.24122916  0.62156777  1
+  Se2-  Se  1  0.76203474  0.74122916  0.87843223  1
+  Se2-  Se  1  0.76203474  0.75877084  0.37843223  1
+  Se2-  Se  1  0.23796526  0.25877084  0.12156777  1
+  Se2-  Se  1  0.24860175  0.93025367  0.63473550  1
+  Se2-  Se  1  0.75139825  0.43025367  0.86526450  1
+  Se2-  Se  1  0.75139825  0.06974633  0.36526450  1
+  Se2-  Se  1  0.24860175  0.56974633  0.13473550  1

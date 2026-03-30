@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_TlAg3S2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.88622307
+_cell_length_b   8.62852383
+_cell_length_c   6.88872080
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TlAg3S2
+_chemical_formula_sum   'Tl4 Ag12 S8'
+_cell_volume   468.75308978
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Tl+  1.0
+  Ag+  1.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl+  Tl  1  0.00000000  0.92967333  0.25000000  1
+  Tl+  Tl  1  0.50000000  0.57032667  0.75000000  1
+  Tl+  Tl  1  0.00000000  0.07032667  0.75000000  1
+  Tl+  Tl  1  0.50000000  0.42967333  0.25000000  1
+  Ag+  Ag  1  0.00000000  0.30149993  0.25000000  1
+  Ag+  Ag  1  0.64722053  0.09074256  0.38641412  1
+  Ag+  Ag  1  0.14722053  0.40925744  0.61358588  1
+  Ag+  Ag  1  0.35277947  0.09074256  0.11358588  1
+  Ag+  Ag  1  0.35277947  0.90925744  0.61358588  1
+  Ag+  Ag  1  0.14722053  0.59074256  0.11358588  1
+  Ag+  Ag  1  0.85277947  0.59074256  0.38641412  1
+  Ag+  Ag  1  0.64722053  0.90925744  0.88641412  1
+  Ag+  Ag  1  0.00000000  0.69850007  0.75000000  1
+  Ag+  Ag  1  0.50000000  0.80149993  0.25000000  1
+  Ag+  Ag  1  0.85277947  0.40925744  0.88641412  1
+  Ag+  Ag  1  0.50000000  0.19850007  0.75000000  1
+  S2-  S  1  0.30952323  0.82383067  0.97188154  1
+  S2-  S  1  0.19047677  0.67616933  0.47188154  1
+  S2-  S  1  0.80952323  0.67616933  0.02811846  1
+  S2-  S  1  0.69047677  0.82383067  0.52811846  1
+  S2-  S  1  0.19047677  0.32383067  0.97188154  1
+  S2-  S  1  0.30952323  0.17616933  0.47188154  1
+  S2-  S  1  0.69047677  0.17616933  0.02811846  1
+  S2-  S  1  0.80952323  0.32383067  0.52811846  1

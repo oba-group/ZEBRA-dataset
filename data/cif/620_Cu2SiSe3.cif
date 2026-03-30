@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Cu2SiSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.70722758
+_cell_length_b   6.70722758
+_cell_length_c   6.62564874
+_cell_angle_alpha   98.89597476
+_cell_angle_beta   98.89597476
+_cell_angle_gamma   120.79761796
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cu2SiSe3
+_chemical_formula_sum   'Cu4 Si2 Se6'
+_cell_volume   243.16398871
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cu+  1.0
+  Si4+  4.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu+  Cu  1  0.23086029  0.74215831  0.49649145  1
+  Cu+  Cu  1  0.74215831  0.23086029  0.99649145  1
+  Cu+  Cu  1  0.58641347  0.41197588  0.50131443  1
+  Cu+  Cu  1  0.41197588  0.58641347  0.00131443  1
+  Si4+  Si  1  0.88494741  0.05476063  0.47522959  1
+  Si4+  Si  1  0.05476063  0.88494741  0.97522959  1
+  Se2-  Se  1  0.69665369  0.52692092  0.87874666  1
+  Se2-  Se  1  0.52692092  0.69665369  0.37874666  1
+  Se2-  Se  1  0.86709212  0.35185866  0.37183388  1
+  Se2-  Se  1  0.35185866  0.86709212  0.87183388  1
+  Se2-  Se  1  0.03241294  0.18974468  0.85488399  1
+  Se2-  Se  1  0.18974468  0.03241294  0.35488399  1

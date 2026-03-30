@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_RbY(MoO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.42171571
+_cell_length_b   7.42171571
+_cell_length_c   7.61119298
+_cell_angle_alpha   117.77876500
+_cell_angle_beta   117.77876500
+_cell_angle_gamma   88.69163894
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbY(MoO4)2
+_chemical_formula_sum   'Rb2 Y2 Mo4 O16'
+_cell_volume   317.89694285
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  Y3+  3.0
+  Mo6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.80316748  0.19683252  0.75000000  1
+  Rb+  Rb  1  0.19683252  0.80316748  0.25000000  1
+  Y3+  Y  1  0.22991462  0.77008538  0.75000000  1
+  Y3+  Y  1  0.77008538  0.22991462  0.25000000  1
+  Mo6+  Mo  1  0.30364582  0.30521553  0.76403956  1
+  Mo6+  Mo  1  0.69635418  0.69478447  0.23596044  1
+  Mo6+  Mo  1  0.69478447  0.69635418  0.73596044  1
+  Mo6+  Mo  1  0.30521553  0.30364582  0.26403956  1
+  O2-  O  1  0.38534827  0.23536076  0.55965979  1
+  O2-  O  1  0.61465173  0.76463924  0.44034021  1
+  O2-  O  1  0.76463924  0.61465173  0.94034021  1
+  O2-  O  1  0.23536076  0.38534827  0.05965979  1
+  O2-  O  1  0.61366422  0.93307060  0.87557667  1
+  O2-  O  1  0.38633578  0.06692940  0.12442333  1
+  O2-  O  1  0.06692940  0.38633578  0.62442333  1
+  O2-  O  1  0.93307060  0.61366422  0.37557667  1
+  O2-  O  1  0.41408805  0.63241980  0.97017886  1
+  O2-  O  1  0.58591195  0.36758020  0.02982114  1
+  O2-  O  1  0.36758020  0.58591195  0.52982114  1
+  O2-  O  1  0.63241980  0.41408805  0.47017886  1
+  O2-  O  1  0.20501527  0.04720872  0.69360568  1
+  O2-  O  1  0.79498473  0.95279128  0.30639432  1
+  O2-  O  1  0.95279128  0.79498473  0.80639432  1
+  O2-  O  1  0.04720872  0.20501527  0.19360568  1

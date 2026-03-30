@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_BaLiBS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.49669997
+_cell_length_b   8.62774596
+_cell_length_c   8.62156551
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   115.97493449
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaLiBS3
+_chemical_formula_sum   'Ba4 Li4 B4 S12'
+_cell_volume   501.31005229
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Li+  1.0
+  B3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.31125295  0.13174274  0.68906435  1
+  Ba2+  Ba  1  0.31125295  0.36825726  0.18906435  1
+  Ba2+  Ba  1  0.68874705  0.86825726  0.31093565  1
+  Ba2+  Ba  1  0.68874705  0.63174274  0.81093565  1
+  Li+  Li  1  0.88610709  0.07540888  0.79514842  1
+  Li+  Li  1  0.11389291  0.57540888  0.70485158  1
+  Li+  Li  1  0.88610709  0.42459112  0.29514842  1
+  Li+  Li  1  0.11389291  0.92459112  0.20485158  1
+  B3+  B  1  0.22963837  0.84154131  0.92014845  1
+  B3+  B  1  0.22963837  0.65845869  0.42014845  1
+  B3+  B  1  0.77036163  0.34154131  0.57985155  1
+  B3+  B  1  0.77036163  0.15845869  0.07985155  1
+  S2-  S  1  0.61496970  0.17027684  0.50943275  1
+  S2-  S  1  0.01293879  0.84509223  0.70926149  1
+  S2-  S  1  0.98706121  0.15490777  0.29073851  1
+  S2-  S  1  0.38503030  0.82972316  0.49056725  1
+  S2-  S  1  0.98706121  0.34509223  0.79073851  1
+  S2-  S  1  0.71207480  0.98135879  0.95322667  1
+  S2-  S  1  0.28792520  0.01864121  0.04677333  1
+  S2-  S  1  0.71207480  0.51864121  0.45322667  1
+  S2-  S  1  0.61496970  0.32972316  0.00943275  1
+  S2-  S  1  0.28792520  0.48135879  0.54677333  1
+  S2-  S  1  0.38503030  0.67027684  0.99056725  1
+  S2-  S  1  0.01293879  0.65490777  0.20926149  1

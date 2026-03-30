@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_BaTi(BO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.26831731
+_cell_length_b   6.26831731
+_cell_length_c   6.26831718
+_cell_angle_alpha   47.44020673
+_cell_angle_beta   47.44020675
+_cell_angle_gamma   47.44021082
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaTi(BO3)2
+_chemical_formula_sum   'Ba1 Ti1 B2 O6'
+_cell_volume   122.26470589
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Ti4+  4.0
+  B3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.00000000  0.00000000  0.00000000  1
+  Ti4+  Ti  1  0.50000000  0.50000000  0.50000000  1
+  B3+  B  1  0.76692196  0.76692196  0.76692196  1
+  B3+  B  1  0.23307804  0.23307804  0.23307804  1
+  O2-  O  1  0.07111790  0.55071856  0.66823260  1
+  O2-  O  1  0.66823260  0.07111790  0.55071856  1
+  O2-  O  1  0.44928144  0.33176740  0.92888210  1
+  O2-  O  1  0.92888210  0.44928144  0.33176740  1
+  O2-  O  1  0.33176740  0.92888210  0.44928144  1
+  O2-  O  1  0.55071856  0.66823260  0.07111790  1

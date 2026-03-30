@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Ba3Sb2O
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.38265892
+_cell_length_b   12.65797995
+_cell_length_c   5.07219309
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3Sb2O
+_chemical_formula_sum   'Ba12 Sb8 O4'
+_cell_volume   795.01274679
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Sb2-  -2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.24435159  0.76098634  0.50000000  1
+  Ba2+  Ba  1  0.75564841  0.23901366  0.50000000  1
+  Ba2+  Ba  1  0.74435159  0.73901366  0.50000000  1
+  Ba2+  Ba  1  0.25564841  0.26098634  0.50000000  1
+  Ba2+  Ba  1  0.18056455  0.98590647  0.00000000  1
+  Ba2+  Ba  1  0.81943545  0.01409353  0.00000000  1
+  Ba2+  Ba  1  0.68056455  0.51409353  0.00000000  1
+  Ba2+  Ba  1  0.31943545  0.48590647  0.00000000  1
+  Ba2+  Ba  1  0.47342446  0.82737911  0.00000000  1
+  Ba2+  Ba  1  0.52657554  0.17262089  0.00000000  1
+  Ba2+  Ba  1  0.97342446  0.67262089  0.00000000  1
+  Ba2+  Ba  1  0.02657554  0.32737911  0.00000000  1
+  Sb2-  Sb  1  0.98767262  0.88746513  0.50000000  1
+  Sb2-  Sb  1  0.48767262  0.61253487  0.50000000  1
+  Sb2-  Sb  1  0.51232738  0.38746513  0.50000000  1
+  Sb2-  Sb  1  0.01232738  0.11253487  0.50000000  1
+  Sb2-  Sb  1  0.11280784  0.52233228  0.50000000  1
+  Sb2-  Sb  1  0.88719216  0.47766772  0.50000000  1
+  Sb2-  Sb  1  0.61280784  0.97766772  0.50000000  1
+  Sb2-  Sb  1  0.38719216  0.02233228  0.50000000  1
+  O2-  O  1  0.27037161  0.80636414  0.00000000  1
+  O2-  O  1  0.72962839  0.19363586  0.00000000  1
+  O2-  O  1  0.77037161  0.69363586  0.00000000  1
+  O2-  O  1  0.22962839  0.30636414  0.00000000  1

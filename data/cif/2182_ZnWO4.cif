@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_ZnWO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.60513085
+_cell_length_b   5.65597254
+_cell_length_c   4.92064660
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.76581269
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnWO4
+_chemical_formula_sum   'Zn2 W2 O8'
+_cell_volume   128.15414225
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Zn2+  2.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn2+  Zn  1  0.50000000  0.66911146  0.75000000  1
+  Zn2+  Zn  1  0.50000000  0.33088854  0.25000000  1
+  W6+  W  1  0.00000000  0.17694733  0.75000000  1
+  W6+  W  1  0.00000000  0.82305267  0.25000000  1
+  O2-  O  1  0.77948807  0.10932444  0.06953582  1
+  O2-  O  1  0.22051193  0.10932444  0.43046418  1
+  O2-  O  1  0.22051193  0.89067556  0.93046418  1
+  O2-  O  1  0.77948807  0.89067556  0.56953582  1
+  O2-  O  1  0.74034145  0.37707806  0.59636080  1
+  O2-  O  1  0.25965855  0.37707806  0.90363920  1
+  O2-  O  1  0.25965855  0.62292194  0.40363920  1
+  O2-  O  1  0.74034145  0.62292194  0.09636080  1

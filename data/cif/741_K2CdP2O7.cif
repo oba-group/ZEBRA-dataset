@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_K2CdP2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.63204160
+_cell_length_b   5.63204160
+_cell_length_c   12.83644497
+_cell_angle_alpha   104.57807009
+_cell_angle_beta   104.57807009
+_cell_angle_gamma   59.46564205
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2CdP2O7
+_chemical_formula_sum   'K4 Cd2 P4 O14'
+_cell_volume   335.65001370
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Cd2+  2.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.05796220  0.64378584  0.83248322  1
+  K+  K  1  0.94203780  0.35621416  0.16751678  1
+  K+  K  1  0.35621416  0.94203780  0.66751678  1
+  K+  K  1  0.64378584  0.05796220  0.33248322  1
+  Cd2+  Cd  1  0.50000000  0.00000000  0.00000000  1
+  Cd2+  Cd  1  0.00000000  0.50000000  0.50000000  1
+  P5+  P  1  0.31015179  0.74427542  0.37037985  1
+  P5+  P  1  0.74427542  0.31015179  0.87037985  1
+  P5+  P  1  0.25572458  0.68984821  0.12962015  1
+  P5+  P  1  0.68984821  0.25572458  0.62962015  1
+  O2-  O  1  0.84341816  0.15658184  0.75000000  1
+  O2-  O  1  0.44664248  0.80261821  0.12113046  1
+  O2-  O  1  0.15658184  0.84341816  0.25000000  1
+  O2-  O  1  0.55335752  0.19738179  0.87886954  1
+  O2-  O  1  0.41355387  0.37587423  0.13411930  1
+  O2-  O  1  0.98201431  0.79271607  0.05312885  1
+  O2-  O  1  0.19738179  0.55335752  0.37886954  1
+  O2-  O  1  0.79271607  0.98201431  0.55312885  1
+  O2-  O  1  0.80261821  0.44664248  0.62113046  1
+  O2-  O  1  0.62412577  0.58644613  0.36588070  1
+  O2-  O  1  0.20728393  0.01798569  0.44687115  1
+  O2-  O  1  0.58644613  0.62412577  0.86588070  1
+  O2-  O  1  0.01798569  0.20728393  0.94687115  1
+  O2-  O  1  0.37587423  0.41355387  0.63411930  1

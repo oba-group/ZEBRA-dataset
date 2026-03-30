@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_As2SO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.77744337
+_cell_length_b   11.21567006
+_cell_length_c   4.86438675
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   As2SO6
+_chemical_formula_sum   'As4 S2 O12'
+_cell_volume   260.64468268
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  As5+  5.0
+  S2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  As5+  As  1  0.78499041  0.30515975  0.18447048  1
+  As5+  As  1  0.21500959  0.69484025  0.18447048  1
+  As5+  As  1  0.28499041  0.19484025  0.81552952  1
+  As5+  As  1  0.71500959  0.80515975  0.81552952  1
+  S2+  S  1  0.00000000  0.00000000  0.18705063  1
+  S2+  S  1  0.50000000  0.50000000  0.81294937  1
+  O2-  O  1  0.89733685  0.09941768  0.35187629  1
+  O2-  O  1  0.10266315  0.90058232  0.35187629  1
+  O2-  O  1  0.39733685  0.40058232  0.64812371  1
+  O2-  O  1  0.60266315  0.59941768  0.64812371  1
+  O2-  O  1  0.43488643  0.25463033  0.12990524  1
+  O2-  O  1  0.56511357  0.74536967  0.12990524  1
+  O2-  O  1  0.26555480  0.53995271  0.00463448  1
+  O2-  O  1  0.73444520  0.46004729  0.00463448  1
+  O2-  O  1  0.76555480  0.96004729  0.99536552  1
+  O2-  O  1  0.23444520  0.03995271  0.99536552  1
+  O2-  O  1  0.06511357  0.75463033  0.87009476  1
+  O2-  O  1  0.93488643  0.24536967  0.87009476  1

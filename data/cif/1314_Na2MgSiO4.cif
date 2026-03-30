@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_Na2MgSiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.24546173
+_cell_length_b   5.50716375
+_cell_length_c   8.67779352
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   127.00856921
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2MgSiO4
+_chemical_formula_sum   'Na4 Mg2 Si2 O8'
+_cell_volume   200.18000151
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Mg2+  2.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.73769090  0.33336286  0.24969207  1
+  Na+  Na  1  0.48555923  0.18206748  0.49417739  1
+  Na+  Na  1  0.73769090  0.66663714  0.74969207  1
+  Na+  Na  1  0.48555923  0.81793252  0.99417739  1
+  Mg2+  Mg  1  0.00105866  0.18414445  0.00051722  1
+  Mg2+  Mg  1  0.00105866  0.81585555  0.50051722  1
+  Si4+  Si  1  0.25266783  0.31428823  0.74762942  1
+  Si4+  Si  1  0.25266783  0.68571177  0.24762942  1
+  O2-  O  1  0.30859763  0.79222051  0.44341161  1
+  O2-  O  1  0.30859763  0.20777949  0.94341161  1
+  O2-  O  1  0.97588555  0.84214826  0.05386834  1
+  O2-  O  1  0.97588555  0.15785174  0.55386834  1
+  O2-  O  1  0.59011774  0.28994531  0.77441199  1
+  O2-  O  1  0.14790346  0.60317661  0.71984195  1
+  O2-  O  1  0.14790346  0.39682339  0.21984195  1
+  O2-  O  1  0.59011774  0.71005469  0.27441199  1

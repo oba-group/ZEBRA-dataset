@@ -1,0 +1,61 @@
+# generated using pymatgen
+data_KNa2GaO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.48748733
+_cell_length_b   6.15773695
+_cell_length_c   10.07986216
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KNa2GaO3
+_chemical_formula_sum   'K4 Na8 Ga4 O12'
+_cell_volume   402.67275722
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Na+  1.0
+  Ga3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.15947808  0.75000000  0.46813243  1
+  K+  K  1  0.34052192  0.25000000  0.96813243  1
+  K+  K  1  0.84052192  0.25000000  0.53186757  1
+  K+  K  1  0.65947808  0.75000000  0.03186757  1
+  Na+  Na  1  0.49033535  0.49168663  0.26941750  1
+  Na+  Na  1  0.00966465  0.50831337  0.76941750  1
+  Na+  Na  1  0.99033535  0.49168663  0.23058250  1
+  Na+  Na  1  0.49033535  0.00831337  0.26941750  1
+  Na+  Na  1  0.50966465  0.50831337  0.73058250  1
+  Na+  Na  1  0.50966465  0.99168663  0.73058250  1
+  Na+  Na  1  0.00966465  0.99168663  0.76941750  1
+  Na+  Na  1  0.99033535  0.00831337  0.23058250  1
+  Ga3+  Ga  1  0.32987900  0.25000000  0.50934407  1
+  Ga3+  Ga  1  0.82987900  0.25000000  0.99065593  1
+  Ga3+  Ga  1  0.17012100  0.75000000  0.00934407  1
+  Ga3+  Ga  1  0.67012100  0.75000000  0.49065593  1
+  O2-  O  1  0.21728594  0.25000000  0.67563668  1
+  O2-  O  1  0.00000000  0.50000000  0.00000000  1
+  O2-  O  1  0.00000000  0.00000000  0.00000000  1
+  O2-  O  1  0.67354422  0.25000000  0.14194356  1
+  O2-  O  1  0.32645578  0.75000000  0.85805644  1
+  O2-  O  1  0.17354422  0.25000000  0.35805644  1
+  O2-  O  1  0.82645578  0.75000000  0.64194356  1
+  O2-  O  1  0.28271406  0.75000000  0.17563668  1
+  O2-  O  1  0.50000000  0.00000000  0.50000000  1
+  O2-  O  1  0.50000000  0.50000000  0.50000000  1
+  O2-  O  1  0.78271406  0.75000000  0.32436332  1
+  O2-  O  1  0.71728594  0.25000000  0.82436332  1

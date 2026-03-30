@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_TlBi(WO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.62240842
+_cell_length_b   7.62240842
+_cell_length_c   7.47217033
+_cell_angle_alpha   117.48329116
+_cell_angle_beta   117.48329116
+_cell_angle_gamma   89.31269292
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TlBi(WO4)2
+_chemical_formula_sum   'Tl2 Bi2 W4 O16'
+_cell_volume   330.35268580
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Tl+  1.0
+  Bi3+  3.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl+  Tl  1  0.78680545  0.21319455  0.75000000  1
+  Tl+  Tl  1  0.21319455  0.78680545  0.25000000  1
+  Bi3+  Bi  1  0.22301879  0.77698121  0.75000000  1
+  Bi3+  Bi  1  0.77698121  0.22301879  0.25000000  1
+  W6+  W  1  0.30145742  0.30993566  0.77640634  1
+  W6+  W  1  0.69854258  0.69006434  0.22359366  1
+  W6+  W  1  0.69006434  0.69854258  0.72359366  1
+  W6+  W  1  0.30993566  0.30145742  0.27640634  1
+  O2-  O  1  0.37493576  0.24912358  0.55676712  1
+  O2-  O  1  0.62506424  0.75087642  0.44323288  1
+  O2-  O  1  0.75087642  0.62506424  0.94323288  1
+  O2-  O  1  0.24912358  0.37493576  0.05676712  1
+  O2-  O  1  0.61901562  0.93305316  0.86549943  1
+  O2-  O  1  0.38098438  0.06694684  0.13450057  1
+  O2-  O  1  0.06694684  0.38098438  0.63450057  1
+  O2-  O  1  0.93305316  0.61901562  0.36549943  1
+  O2-  O  1  0.41304201  0.62762965  0.97447989  1
+  O2-  O  1  0.58695799  0.37237035  0.02552011  1
+  O2-  O  1  0.37237035  0.58695799  0.52552011  1
+  O2-  O  1  0.62762965  0.41304201  0.47447989  1
+  O2-  O  1  0.21310459  0.04779406  0.68373735  1
+  O2-  O  1  0.78689541  0.95220594  0.31626265  1
+  O2-  O  1  0.95220594  0.78689541  0.81626265  1
+  O2-  O  1  0.04779406  0.21310459  0.18373735  1

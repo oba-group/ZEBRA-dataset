@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Sr2GeSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.25882239
+_cell_length_b   6.40657999
+_cell_length_c   6.40657999
+_cell_angle_alpha   109.71994029
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2GeSe4
+_chemical_formula_sum   'Sr4 Ge2 Se8'
+_cell_volume   396.37167010
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Ge4+  4.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.25000000  0.36317289  0.74754893  1
+  Sr2+  Sr  1  0.75000000  0.74754893  0.36317289  1
+  Sr2+  Sr  1  0.50000000  0.00066597  0.00066597  1
+  Sr2+  Sr  1  0.00000000  0.00066597  0.00066597  1
+  Ge4+  Ge  1  0.75000000  0.31123253  0.76082515  1
+  Ge4+  Ge  1  0.25000000  0.76082515  0.31123253  1
+  Se2-  Se  1  0.25000000  0.11537829  0.26243568  1
+  Se2-  Se  1  0.75000000  0.26243568  0.11537829  1
+  Se2-  Se  1  0.25000000  0.84011332  0.70300678  1
+  Se2-  Se  1  0.75000000  0.70300678  0.84011332  1
+  Se2-  Se  1  0.44156595  0.57153744  0.13584080  1
+  Se2-  Se  1  0.55843405  0.13584080  0.57153744  1
+  Se2-  Se  1  0.05843405  0.57153744  0.13584080  1
+  Se2-  Se  1  0.94156595  0.13584080  0.57153744  1

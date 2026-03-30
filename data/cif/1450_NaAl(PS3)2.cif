@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_NaAl(PS3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   11.69713639
+_cell_length_b   11.10854357
+_cell_length_c   6.81435672
+_cell_angle_alpha   77.40528647
+_cell_angle_beta   67.94568675
+_cell_angle_gamma   34.64902679
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaAl(PS3)2
+_chemical_formula_sum   'Na2 Al2 P4 S12'
+_cell_volume   459.59665333
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Al3+  3.0
+  P4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.84247331  0.84247331  0.65752669  1
+  Na+  Na  1  0.59247331  0.59247331  0.40752669  1
+  Al3+  Al  1  0.17755625  0.17755625  0.32244375  1
+  Al3+  Al  1  0.92755625  0.92755625  0.07244375  1
+  P4+  P  1  0.96530272  0.06959070  0.65309553  1
+  P4+  P  1  0.06959070  0.96530272  0.31201105  1
+  P4+  P  1  0.93798895  0.59690447  0.18040930  1
+  P4+  P  1  0.59690447  0.93798895  0.28469728  1
+  S2-  S  1  0.08581600  0.61864129  0.93535888  1
+  S2-  S  1  0.61864129  0.08581600  0.36018383  1
+  S2-  S  1  0.88981617  0.31464112  0.63135871  1
+  S2-  S  1  0.31464112  0.88981617  0.16418400  1
+  S2-  S  1  0.21088360  0.80869398  0.75826074  1
+  S2-  S  1  0.80869398  0.21088360  0.22216068  1
+  S2-  S  1  0.02783932  0.49173926  0.44130602  1
+  S2-  S  1  0.49173926  0.02783932  0.03911640  1
+  S2-  S  1  0.16760677  0.71139738  0.27671972  1
+  S2-  S  1  0.71139738  0.16760677  0.84427613  1
+  S2-  S  1  0.40572387  0.97328028  0.53860262  1
+  S2-  S  1  0.97328028  0.40572387  0.08239323  1

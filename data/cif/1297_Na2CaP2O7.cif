@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_Na2CaP2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.37145175
+_cell_length_b   7.07069386
+_cell_length_c   8.84631688
+_cell_angle_alpha   68.45644330
+_cell_angle_beta   89.28238191
+_cell_angle_gamma   89.19745528
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2CaP2O7
+_chemical_formula_sum   'Na4 Ca2 P4 O14'
+_cell_volume   312.46949700
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Ca2+  2.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.23894486  0.86854521  0.55678474  1
+  Na+  Na  1  0.72819230  0.20248480  0.01041397  1
+  Na+  Na  1  0.76105514  0.13145479  0.44321526  1
+  Na+  Na  1  0.27180770  0.79751520  0.98958603  1
+  Ca2+  Ca  1  0.23701000  0.24944432  0.71583272  1
+  Ca2+  Ca  1  0.76299000  0.75055568  0.28416728  1
+  P5+  P  1  0.24494963  0.11868444  0.17174749  1
+  P5+  P  1  0.75505037  0.88131556  0.82825251  1
+  P5+  P  1  0.28786690  0.42741365  0.31149024  1
+  P5+  P  1  0.71213310  0.57258635  0.68850976  1
+  O2-  O  1  0.55109220  0.00212611  0.71168245  1
+  O2-  O  1  0.71187472  0.86829680  0.00300884  1
+  O2-  O  1  0.15231091  0.63206147  0.24969312  1
+  O2-  O  1  0.72687360  0.64500561  0.84467191  1
+  O2-  O  1  0.02012053  0.94332742  0.76776937  1
+  O2-  O  1  0.43479112  0.55416661  0.66096857  1
+  O2-  O  1  0.83936765  0.73628724  0.54493517  1
+  O2-  O  1  0.56520888  0.44583339  0.33903143  1
+  O2-  O  1  0.84768909  0.36793853  0.75030688  1
+  O2-  O  1  0.97987947  0.05667258  0.23223063  1
+  O2-  O  1  0.27312640  0.35499439  0.15532809  1
+  O2-  O  1  0.28812528  0.13170320  0.99699116  1
+  O2-  O  1  0.44890780  0.99787389  0.28831755  1
+  O2-  O  1  0.16063235  0.26371276  0.45506483  1

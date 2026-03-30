@@ -1,0 +1,51 @@
+# generated using pymatgen
+data_Cs2Zr(WO4)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.36116018
+_cell_length_b   7.36116018
+_cell_length_c   7.44090533
+_cell_angle_alpha   119.63929435
+_cell_angle_beta   119.63929435
+_cell_angle_gamma   60.09215609
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2Zr(WO4)3
+_chemical_formula_sum   'Cs2 Zr1 W3 O12'
+_cell_volume   286.84979489
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Zr4+  4.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.85981715  0.88708832  0.12214069  1
+  Cs+  Cs  1  0.11291168  0.14018285  0.87785931  1
+  Zr4+  Zr  1  0.50624441  0.49375559  0.00000000  1
+  W6+  W  1  0.98140346  0.51437906  0.50755186  1
+  W6+  W  1  0.48562094  0.01859654  0.49244814  1
+  W6+  W  1  0.48061289  0.51938711  0.50000000  1
+  O2-  O  1  0.19047090  0.19429916  0.44716030  1
+  O2-  O  1  0.57104030  0.56004640  0.79811838  1
+  O2-  O  1  0.17317810  0.56051738  0.79837596  1
+  O2-  O  1  0.55787383  0.19577086  0.44513802  1
+  O2-  O  1  0.56996939  0.16152222  0.79757405  1
+  O2-  O  1  0.18983432  0.56682234  0.45023774  1
+  O2-  O  1  0.80570084  0.80952910  0.55283970  1
+  O2-  O  1  0.43995360  0.42895970  0.20188162  1
+  O2-  O  1  0.83847778  0.43003061  0.20242595  1
+  O2-  O  1  0.43317766  0.81016568  0.54976226  1
+  O2-  O  1  0.43948262  0.82682190  0.20162404  1
+  O2-  O  1  0.80422914  0.44212617  0.55486198  1

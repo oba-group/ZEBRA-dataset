@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_TaBO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.21414755
+_cell_length_b   5.21414755
+_cell_length_c   5.21414755
+_cell_angle_alpha   106.25717845
+_cell_angle_beta   106.25717845
+_cell_angle_gamma   116.11035177
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TaBO4
+_chemical_formula_sum   'Ta2 B2 O8'
+_cell_volume   108.01466295
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ta5+  5.0
+  B3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta5+  Ta  1  0.75000000  0.25000000  0.50000000  1
+  Ta5+  Ta  1  0.00000000  0.00000000  0.00000000  1
+  B3+  B  1  0.25000000  0.75000000  0.50000000  1
+  B3+  B  1  0.50000000  0.50000000  0.00000000  1
+  O2-  O  1  0.07493715  0.39695347  0.32201632  1
+  O2-  O  1  0.50292083  0.32493715  0.17798368  1
+  O2-  O  1  0.24707917  0.92506285  0.32201632  1
+  O2-  O  1  0.67506285  0.85304653  0.17798368  1
+  O2-  O  1  0.67506285  0.49707917  0.82201632  1
+  O2-  O  1  0.60304653  0.92506285  0.67798368  1
+  O2-  O  1  0.07493715  0.75292083  0.67798368  1
+  O2-  O  1  0.14695347  0.32493715  0.82201632  1

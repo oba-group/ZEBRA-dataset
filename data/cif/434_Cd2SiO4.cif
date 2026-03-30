@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Cd2SiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.71325845
+_cell_length_b   6.65573083
+_cell_length_c   5.76740363
+_cell_angle_alpha   76.38857688
+_cell_angle_beta   56.99885161
+_cell_angle_gamma   46.61257152
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cd2SiO4
+_chemical_formula_sum   'Cd4 Si2 O8'
+_cell_volume   175.71335642
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cd2+  2.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd2+  Cd  1  0.56502333  0.93497667  0.56502333  1
+  Cd2+  Cd  1  0.93497667  0.56502333  0.93497667  1
+  Cd2+  Cd  1  0.68497667  0.31502333  0.68497667  1
+  Cd2+  Cd  1  0.31502333  0.68497667  0.31502333  1
+  Si4+  Si  1  0.25000000  0.25000000  0.25000000  1
+  Si4+  Si  1  0.00000000  0.00000000  0.00000000  1
+  O2-  O  1  0.27323903  0.37527192  0.43679771  1
+  O2-  O  1  0.91469135  0.43679771  0.37527192  1
+  O2-  O  1  0.43679771  0.91469135  0.27323903  1
+  O2-  O  1  0.37527192  0.27323903  0.91469135  1
+  O2-  O  1  0.97676097  0.87472808  0.81320229  1
+  O2-  O  1  0.33530865  0.81320229  0.87472808  1
+  O2-  O  1  0.87472808  0.97676097  0.33530865  1
+  O2-  O  1  0.81320229  0.33530865  0.97676097  1

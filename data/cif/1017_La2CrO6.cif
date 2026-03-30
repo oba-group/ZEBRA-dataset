@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_La2CrO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.48751603
+_cell_length_b   7.48751603
+_cell_length_c   8.36759160
+_cell_angle_alpha   106.49256711
+_cell_angle_beta   106.49256711
+_cell_angle_gamma   33.92178281
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La2CrO6
+_chemical_formula_sum   'La4 Cr2 O12'
+_cell_volume   249.99610248
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  La3+  3.0
+  Cr6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La3+  La  1  0.66121112  0.67770379  0.08458546  1
+  La3+  La  1  0.32229621  0.33878888  0.41541454  1
+  La3+  La  1  0.67770379  0.66121112  0.58458546  1
+  La3+  La  1  0.33878888  0.32229621  0.91541454  1
+  Cr6+  Cr  1  0.04016275  0.95983725  0.25000000  1
+  Cr6+  Cr  1  0.95983725  0.04016275  0.75000000  1
+  O2-  O  1  0.77715194  0.73591328  0.87819674  1
+  O2-  O  1  0.73627609  0.26658384  0.91002748  1
+  O2-  O  1  0.92739711  0.27147220  0.29823659  1
+  O2-  O  1  0.07260289  0.72852780  0.70176341  1
+  O2-  O  1  0.26408672  0.22284806  0.62180326  1
+  O2-  O  1  0.73341616  0.26372391  0.58997252  1
+  O2-  O  1  0.73591328  0.77715194  0.37819674  1
+  O2-  O  1  0.26372391  0.73341616  0.08997252  1
+  O2-  O  1  0.22284806  0.26408672  0.12180326  1
+  O2-  O  1  0.26658384  0.73627609  0.41002748  1
+  O2-  O  1  0.27147220  0.92739711  0.79823659  1
+  O2-  O  1  0.72852780  0.07260289  0.20176341  1

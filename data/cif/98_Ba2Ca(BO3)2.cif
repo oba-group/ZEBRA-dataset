@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Ba2Ca(BO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.54462194
+_cell_length_b   5.54462194
+_cell_length_c   6.59579469
+_cell_angle_alpha   115.64133963
+_cell_angle_beta   115.64133963
+_cell_angle_gamma   58.68517374
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2Ca(BO3)2
+_chemical_formula_sum   'Ba2 Ca1 B2 O6'
+_cell_volume   150.38113215
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Ca2+  2.0
+  B3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.21156078  0.21156078  0.68537326  1
+  Ba2+  Ba  1  0.78843922  0.78843922  0.31462674  1
+  Ca2+  Ca  1  0.00000000  0.00000000  0.00000000  1
+  B3+  B  1  0.56239842  0.56239842  0.75434606  1
+  B3+  B  1  0.43760158  0.43760158  0.24565394  1
+  O2-  O  1  0.72378348  0.72378348  0.82587325  1
+  O2-  O  1  0.29765015  0.73968720  0.27453479  1
+  O2-  O  1  0.26031280  0.70234985  0.72546521  1
+  O2-  O  1  0.27621652  0.27621652  0.17412675  1
+  O2-  O  1  0.73968720  0.29765015  0.27453479  1
+  O2-  O  1  0.70234985  0.26031280  0.72546521  1

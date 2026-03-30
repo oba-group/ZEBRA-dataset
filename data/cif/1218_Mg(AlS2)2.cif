@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_Mg(AlS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.47465400
+_cell_length_b   7.19386048
+_cell_length_c   5.90977448
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg(AlS2)2
+_chemical_formula_sum   'Mg4 Al8 S16'
+_cell_volume   530.34860126
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Mg2+  2.0
+  Al3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg2+  Mg  1  0.73477020  0.75000000  0.00084789  1
+  Mg2+  Mg  1  0.76522980  0.25000000  0.50084789  1
+  Mg2+  Mg  1  0.26522980  0.25000000  0.99915211  1
+  Mg2+  Mg  1  0.23477020  0.75000000  0.49915211  1
+  Al3+  Al  1  0.91505934  0.75000000  0.59036773  1
+  Al3+  Al  1  0.58494066  0.25000000  0.09036773  1
+  Al3+  Al  1  0.08494066  0.25000000  0.40963227  1
+  Al3+  Al  1  0.41505934  0.75000000  0.90963227  1
+  Al3+  Al  1  0.00000000  0.00000000  0.00000000  1
+  Al3+  Al  1  0.50000000  0.00000000  0.50000000  1
+  Al3+  Al  1  0.00000000  0.50000000  0.00000000  1
+  Al3+  Al  1  0.50000000  0.50000000  0.50000000  1
+  S2-  S  1  0.91542676  0.75000000  0.21185053  1
+  S2-  S  1  0.58457324  0.25000000  0.71185053  1
+  S2-  S  1  0.08457324  0.25000000  0.78814947  1
+  S2-  S  1  0.41542676  0.75000000  0.28814947  1
+  S2-  S  1  0.57514682  0.75000000  0.72779015  1
+  S2-  S  1  0.92485318  0.25000000  0.22779015  1
+  S2-  S  1  0.42485318  0.25000000  0.27220985  1
+  S2-  S  1  0.07514682  0.75000000  0.77220985  1
+  S2-  S  1  0.84121955  0.99677318  0.76178879  1
+  S2-  S  1  0.65878045  0.00322682  0.26178879  1
+  S2-  S  1  0.15878045  0.49677318  0.23821121  1
+  S2-  S  1  0.34121955  0.50322682  0.73821121  1
+  S2-  S  1  0.15878045  0.00322682  0.23821121  1
+  S2-  S  1  0.34121955  0.99677318  0.73821121  1
+  S2-  S  1  0.84121955  0.50322682  0.76178879  1
+  S2-  S  1  0.65878045  0.49677318  0.26178879  1

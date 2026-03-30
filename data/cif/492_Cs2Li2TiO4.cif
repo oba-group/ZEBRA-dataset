@@ -1,0 +1,51 @@
+# generated using pymatgen
+data_Cs2Li2TiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.82463604
+_cell_length_b   5.90345654
+_cell_length_c   9.29993943
+_cell_angle_alpha   83.15993347
+_cell_angle_beta   73.78294700
+_cell_angle_gamma   86.18422806
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2Li2TiO4
+_chemical_formula_sum   'Cs4 Li4 Ti2 O8'
+_cell_volume   304.68757668
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Li+  1.0
+  Ti4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.46592927  0.85269022  0.71887655  1
+  Cs+  Cs  1  0.53407073  0.14730978  0.28112345  1
+  Cs+  Cs  1  0.78185956  0.72386005  0.01519842  1
+  Cs+  Cs  1  0.21814044  0.27613995  0.98480158  1
+  Li+  Li  1  0.92766722  0.18069961  0.44063310  1
+  Li+  Li  1  0.07233278  0.81930039  0.55936690  1
+  Li+  Li  1  0.69213275  0.58599260  0.42390517  1
+  Li+  Li  1  0.30786725  0.41400740  0.57609483  1
+  Ti4+  Ti  1  0.14043117  0.68301804  0.28514136  1
+  Ti4+  Ti  1  0.85956883  0.31698196  0.71485864  1
+  O2-  O  1  0.02792347  0.57488521  0.71345034  1
+  O2-  O  1  0.97207653  0.42511479  0.28654966  1
+  O2-  O  1  0.89733397  0.86530013  0.40321543  1
+  O2-  O  1  0.10266603  0.13469987  0.59678457  1
+  O2-  O  1  0.26394963  0.79790136  0.08861516  1
+  O2-  O  1  0.73605037  0.20209864  0.91138484  1
+  O2-  O  1  0.37225608  0.63959727  0.39408870  1
+  O2-  O  1  0.62774392  0.36040273  0.60591130  1

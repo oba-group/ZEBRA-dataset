@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_LiY(MoO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.13098200
+_cell_length_b   6.65201905
+_cell_length_c   10.32227802
+_cell_angle_alpha   103.50036601
+_cell_angle_beta   95.99860547
+_cell_angle_gamma   112.46531846
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiY(MoO4)2
+_chemical_formula_sum   'Li2 Y2 Mo4 O16'
+_cell_volume   309.13699963
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  Y3+  3.0
+  Mo6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.18898300  0.22648000  0.87438300  1
+  Li+  Li  1  0.81101700  0.77352000  0.12561700  1
+  Y3+  Y  1  0.81425100  0.67429900  0.43964700  1
+  Y3+  Y  1  0.18574900  0.32570100  0.56035300  1
+  Mo6+  Mo  1  0.08339000  0.36111000  0.20506500  1
+  Mo6+  Mo  1  0.91661000  0.63889000  0.79493500  1
+  Mo6+  Mo  1  0.52392900  0.96920900  0.68548700  1
+  Mo6+  Mo  1  0.47607100  0.03079100  0.31451300  1
+  O2-  O  1  0.56311700  0.78948200  0.29065100  1
+  O2-  O  1  0.65945900  0.59124300  0.63600500  1
+  O2-  O  1  0.24086800  0.38172100  0.06485700  1
+  O2-  O  1  0.43688300  0.21051800  0.70934900  1
+  O2-  O  1  0.06987700  0.43193200  0.76605700  1
+  O2-  O  1  0.75913200  0.61827900  0.93514300  1
+  O2-  O  1  0.34054100  0.40875700  0.36399500  1
+  O2-  O  1  0.21024000  0.69644100  0.58578600  1
+  O2-  O  1  0.77658300  0.00170100  0.56805800  1
+  O2-  O  1  0.25402600  0.00474300  0.16655900  1
+  O2-  O  1  0.22341700  0.99829900  0.43194200  1
+  O2-  O  1  0.78976000  0.30355900  0.41421400  1
+  O2-  O  1  0.21084500  0.91156100  0.83769600  1
+  O2-  O  1  0.93012300  0.56806800  0.23394300  1
+  O2-  O  1  0.78915500  0.08843900  0.16230400  1
+  O2-  O  1  0.74597400  0.99525700  0.83344100  1

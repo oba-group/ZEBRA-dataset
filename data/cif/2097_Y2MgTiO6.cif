@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_Y2MgTiO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.28516532
+_cell_length_b   5.59418934
+_cell_length_c   9.26065921
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   124.39971742
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y2MgTiO6
+_chemical_formula_sum   'Y4 Mg2 Ti2 O12'
+_cell_volume   225.91902190
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Y3+  3.0
+  Mg2+  2.0
+  Ti4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y3+  Y  1  0.72851593  0.06761574  0.24775952  1
+  Y3+  Y  1  0.27148407  0.93238426  0.75224048  1
+  Y3+  Y  1  0.27148407  0.56761574  0.25224048  1
+  Y3+  Y  1  0.72851593  0.43238426  0.74775952  1
+  Mg2+  Mg  1  0.50000000  0.50000000  0.00000000  1
+  Mg2+  Mg  1  0.50000000  0.00000000  0.50000000  1
+  Ti4+  Ti  1  0.00000000  0.50000000  0.50000000  1
+  Ti4+  Ti  1  0.00000000  0.00000000  0.00000000  1
+  O2-  O  1  0.87291700  0.45446354  0.25527260  1
+  O2-  O  1  0.12708300  0.54553646  0.74472740  1
+  O2-  O  1  0.12708300  0.95446354  0.24472740  1
+  O2-  O  1  0.87291700  0.04553646  0.75527260  1
+  O2-  O  1  0.74968665  0.79765199  0.43602454  1
+  O2-  O  1  0.25031335  0.20234801  0.56397546  1
+  O2-  O  1  0.25031335  0.29765199  0.06397546  1
+  O2-  O  1  0.74968665  0.70234801  0.93602454  1
+  O2-  O  1  0.64033881  0.31036600  0.44261444  1
+  O2-  O  1  0.35966119  0.68963400  0.55738556  1
+  O2-  O  1  0.35966119  0.81036600  0.05738556  1
+  O2-  O  1  0.64033881  0.18963400  0.94261444  1

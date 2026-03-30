@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Ba2CdSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.21198129
+_cell_length_b   4.47129133
+_cell_length_c   17.79995812
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2CdSe3
+_chemical_formula_sum   'Ba8 Cd4 Se12'
+_cell_volume   733.17052190
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Cd2+  2.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.25911444  0.25000000  0.46026131  1
+  Ba2+  Ba  1  0.24088556  0.75000000  0.96026131  1
+  Ba2+  Ba  1  0.75911444  0.25000000  0.03973869  1
+  Ba2+  Ba  1  0.74088556  0.75000000  0.53973869  1
+  Ba2+  Ba  1  0.92335206  0.25000000  0.78530503  1
+  Ba2+  Ba  1  0.07664794  0.75000000  0.21469497  1
+  Ba2+  Ba  1  0.42335206  0.25000000  0.71469497  1
+  Ba2+  Ba  1  0.57664794  0.75000000  0.28530503  1
+  Cd2+  Cd  1  0.62547146  0.75000000  0.86665489  1
+  Cd2+  Cd  1  0.12547146  0.75000000  0.63334511  1
+  Cd2+  Cd  1  0.37452854  0.25000000  0.13334511  1
+  Cd2+  Cd  1  0.87452854  0.25000000  0.36665489  1
+  Se2-  Se  1  0.48654708  0.25000000  0.90468835  1
+  Se2-  Se  1  0.51345292  0.75000000  0.09531165  1
+  Se2-  Se  1  0.98654708  0.25000000  0.59531165  1
+  Se2-  Se  1  0.01345292  0.75000000  0.40468835  1
+  Se2-  Se  1  0.61488138  0.25000000  0.42791945  1
+  Se2-  Se  1  0.38511862  0.75000000  0.57208055  1
+  Se2-  Se  1  0.11488138  0.25000000  0.07208055  1
+  Se2-  Se  1  0.68831668  0.75000000  0.72201494  1
+  Se2-  Se  1  0.81168332  0.25000000  0.22201494  1
+  Se2-  Se  1  0.18831668  0.75000000  0.77798506  1
+  Se2-  Se  1  0.31168332  0.25000000  0.27798506  1
+  Se2-  Se  1  0.88511862  0.75000000  0.92791945  1

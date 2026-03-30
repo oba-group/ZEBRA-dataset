@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Tl2TeS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.78145937
+_cell_length_b   13.42063277
+_cell_length_c   5.87411306
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tl2TeS3
+_chemical_formula_sum   'Tl8 Te4 S12'
+_cell_volume   613.44601312
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Tl+  1.0
+  Te4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl+  Tl  1  0.32298319  0.57746114  0.18722258  1
+  Tl+  Tl  1  0.67701681  0.07746114  0.81277742  1
+  Tl+  Tl  1  0.82298319  0.92253886  0.31277742  1
+  Tl+  Tl  1  0.17701681  0.42253886  0.68722258  1
+  Tl+  Tl  1  0.17701681  0.07746114  0.68722258  1
+  Tl+  Tl  1  0.32298319  0.92253886  0.18722258  1
+  Tl+  Tl  1  0.67701681  0.42253886  0.81277742  1
+  Tl+  Tl  1  0.82298319  0.57746114  0.31277742  1
+  Te4+  Te  1  0.12504094  0.75000000  0.74041237  1
+  Te4+  Te  1  0.62504094  0.75000000  0.75958763  1
+  Te4+  Te  1  0.37495906  0.25000000  0.24041237  1
+  Te4+  Te  1  0.87495906  0.25000000  0.25958763  1
+  S2-  S  1  0.93769114  0.89024577  0.82901666  1
+  S2-  S  1  0.56230886  0.10975423  0.32901666  1
+  S2-  S  1  0.43769114  0.60975423  0.67098334  1
+  S2-  S  1  0.06230886  0.39024577  0.17098334  1
+  S2-  S  1  0.06230886  0.10975423  0.17098334  1
+  S2-  S  1  0.43769114  0.89024577  0.67098334  1
+  S2-  S  1  0.56230886  0.39024577  0.32901666  1
+  S2-  S  1  0.07764769  0.75000000  0.33663666  1
+  S2-  S  1  0.92235231  0.25000000  0.66336334  1
+  S2-  S  1  0.57764769  0.75000000  0.16336334  1
+  S2-  S  1  0.42235231  0.25000000  0.83663666  1
+  S2-  S  1  0.93769114  0.60975423  0.82901666  1

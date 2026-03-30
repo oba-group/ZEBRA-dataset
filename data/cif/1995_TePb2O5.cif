@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_TePb2O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.07483664
+_cell_length_b   7.07483664
+_cell_length_c   7.54432559
+_cell_angle_alpha   120.52099627
+_cell_angle_beta   120.52099627
+_cell_angle_gamma   47.83176889
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TePb2O5
+_chemical_formula_sum   'Te2 Pb4 O10'
+_cell_volume   232.71670472
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Te6+  6.0
+  Pb2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te6+  Te  1  0.00000000  0.00000000  0.50000000  1
+  Te6+  Te  1  0.00000000  0.00000000  0.00000000  1
+  Pb2+  Pb  1  0.66766246  0.64900240  0.49829325  1
+  Pb2+  Pb  1  0.35099760  0.33233754  0.00170675  1
+  Pb2+  Pb  1  0.33233754  0.35099760  0.50170675  1
+  Pb2+  Pb  1  0.64900240  0.66766246  0.99829325  1
+  O2-  O  1  0.93668722  0.72502434  0.37018371  1
+  O2-  O  1  0.27497566  0.06331278  0.12981629  1
+  O2-  O  1  0.06331278  0.27497566  0.62981629  1
+  O2-  O  1  0.72502434  0.93668722  0.87018371  1
+  O2-  O  1  0.64457615  0.24775867  0.36989552  1
+  O2-  O  1  0.75224133  0.35542385  0.13010448  1
+  O2-  O  1  0.35542385  0.75224133  0.63010448  1
+  O2-  O  1  0.24775867  0.64457615  0.86989552  1
+  O2-  O  1  0.86570286  0.13429714  0.75000000  1
+  O2-  O  1  0.13429714  0.86570286  0.25000000  1

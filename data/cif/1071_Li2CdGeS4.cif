@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_Li2CdGeS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.72343953
+_cell_length_b   6.82512552
+_cell_length_c   6.37376004
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2CdGeS4
+_chemical_formula_sum   'Li4 Cd2 Ge2 S8'
+_cell_volume   335.98284446
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  Cd2+  2.0
+  Ge4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.74558483  0.67042573  0.62481805  1
+  Li+  Li  1  0.25441517  0.67042573  0.62481805  1
+  Li+  Li  1  0.75441517  0.32957427  0.12481805  1
+  Li+  Li  1  0.24558483  0.32957427  0.12481805  1
+  Cd2+  Cd  1  0.50000000  0.85232734  0.12704105  1
+  Cd2+  Cd  1  0.00000000  0.14767266  0.62704105  1
+  Ge4+  Ge  1  0.00000000  0.82674649  0.12467394  1
+  Ge4+  Ge  1  0.50000000  0.17325351  0.62467394  1
+  S2-  S  1  0.50000000  0.86191348  0.72929710  1
+  S2-  S  1  0.00000000  0.13808652  0.22929710  1
+  S2-  S  1  0.76852928  0.66632110  0.24665195  1
+  S2-  S  1  0.23147072  0.66632110  0.24665195  1
+  S2-  S  1  0.73147072  0.33367890  0.74665195  1
+  S2-  S  1  0.26852928  0.33367890  0.74665195  1
+  S2-  S  1  0.00000000  0.80673162  0.77491890  1
+  S2-  S  1  0.50000000  0.19326838  0.27491890  1

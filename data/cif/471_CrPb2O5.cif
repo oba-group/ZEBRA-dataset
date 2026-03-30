@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_CrPb2O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.47029213
+_cell_length_b   7.47029213
+_cell_length_c   7.08573023
+_cell_angle_alpha   112.03026026
+_cell_angle_beta   112.03026026
+_cell_angle_gamma   44.33399892
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CrPb2O5
+_chemical_formula_sum   'Cr2 Pb4 O10'
+_cell_volume   252.65456361
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cr6+  6.0
+  Pb2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr6+  Cr  1  0.82950034  0.82950034  0.83847074  1
+  Cr6+  Cr  1  0.17049966  0.17049966  0.16152926  1
+  Pb2+  Pb  1  0.51770639  0.51770639  0.76716485  1
+  Pb2+  Pb  1  0.48229361  0.48229361  0.23283515  1
+  Pb2+  Pb  1  0.85597946  0.85597946  0.39070203  1
+  Pb2+  Pb  1  0.14402054  0.14402054  0.60929797  1
+  O2-  O  1  0.74831456  0.25168544  0.50000000  1
+  O2-  O  1  0.25168544  0.74831456  0.50000000  1
+  O2-  O  1  0.91070364  0.38350831  0.27591716  1
+  O2-  O  1  0.61649169  0.08929636  0.72408284  1
+  O2-  O  1  0.08929636  0.61649169  0.72408284  1
+  O2-  O  1  0.38350831  0.91070364  0.27591716  1
+  O2-  O  1  0.09530558  0.09530558  0.90939744  1
+  O2-  O  1  0.90469442  0.90469442  0.09060256  1
+  O2-  O  1  0.70280975  0.70280975  0.79778277  1
+  O2-  O  1  0.29719025  0.29719025  0.20221723  1

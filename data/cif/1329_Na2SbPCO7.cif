@@ -1,0 +1,58 @@
+# generated using pymatgen
+data_Na2SbPCO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.42457948
+_cell_length_b   6.70394737
+_cell_length_c   9.24011602
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   91.80684380
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2SbPCO7
+_chemical_formula_sum   'Na4 Sb2 P2 C2 O14'
+_cell_volume   335.85986771
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Sb3+  3.0
+  P5+  5.0
+  C4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.72896539  0.48946997  0.78230781  1
+  Na+  Na  1  0.72896539  0.01053003  0.78230781  1
+  Na+  Na  1  0.27103461  0.51053003  0.21769219  1
+  Na+  Na  1  0.27103461  0.98946997  0.21769219  1
+  Sb3+  Sb  1  0.17517149  0.75000000  0.61913261  1
+  Sb3+  Sb  1  0.82482851  0.25000000  0.38086739  1
+  P5+  P  1  0.24628664  0.25000000  0.60656738  1
+  P5+  P  1  0.75371336  0.75000000  0.39343262  1
+  C4+  C  1  0.23705057  0.75000000  0.90560865  1
+  C4+  C  1  0.76294943  0.25000000  0.09439135  1
+  O2-  O  1  0.75877513  0.25000000  0.95979262  1
+  O2-  O  1  0.02496944  0.75000000  0.82710649  1
+  O2-  O  1  0.43230345  0.75000000  0.82512768  1
+  O2-  O  1  0.10232430  0.06617923  0.66346288  1
+  O2-  O  1  0.10232430  0.43382077  0.66346288  1
+  O2-  O  1  0.78631274  0.75000000  0.56525008  1
+  O2-  O  1  0.51645699  0.25000000  0.65143944  1
+  O2-  O  1  0.48354301  0.75000000  0.34856056  1
+  O2-  O  1  0.21368726  0.25000000  0.43474992  1
+  O2-  O  1  0.89767570  0.56617923  0.33653712  1
+  O2-  O  1  0.89767570  0.93382077  0.33653712  1
+  O2-  O  1  0.56769655  0.25000000  0.17487232  1
+  O2-  O  1  0.97503056  0.25000000  0.17289351  1
+  O2-  O  1  0.24122487  0.75000000  0.04020738  1

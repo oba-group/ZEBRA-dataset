@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_KBi(WO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.61859333
+_cell_length_b   7.61859333
+_cell_length_c   7.47954994
+_cell_angle_alpha   117.68007819
+_cell_angle_beta   117.68007819
+_cell_angle_gamma   89.04097747
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KBi(WO4)2
+_chemical_formula_sum   'K2 Bi2 W4 O16'
+_cell_volume   329.30223062
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Bi3+  3.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.29027211  0.70972789  0.25000000  1
+  K+  K  1  0.70972789  0.29027211  0.75000000  1
+  Bi3+  Bi  1  0.27672820  0.72327180  0.75000000  1
+  Bi3+  Bi  1  0.72327180  0.27672820  0.25000000  1
+  W6+  W  1  0.80901024  0.80221750  0.77582229  1
+  W6+  W  1  0.80221750  0.80901024  0.27582229  1
+  W6+  W  1  0.19778250  0.19098976  0.72417771  1
+  W6+  W  1  0.19098976  0.19778250  0.22417771  1
+  O2-  O  1  0.54549379  0.71683684  0.68217222  1
+  O2-  O  1  0.28316316  0.45450621  0.81782778  1
+  O2-  O  1  0.45450621  0.28316316  0.31782778  1
+  O2-  O  1  0.71683684  0.54549379  0.18217222  1
+  O2-  O  1  0.87650865  0.56394829  0.63475515  1
+  O2-  O  1  0.43605171  0.12349135  0.86524485  1
+  O2-  O  1  0.12349135  0.43605171  0.36524485  1
+  O2-  O  1  0.56394829  0.87650865  0.13475515  1
+  O2-  O  1  0.87278690  0.75020605  0.05531660  1
+  O2-  O  1  0.24979395  0.12721310  0.44468340  1
+  O2-  O  1  0.12721310  0.24979395  0.94468340  1
+  O2-  O  1  0.75020605  0.87278690  0.55531660  1
+  O2-  O  1  0.91060712  0.12686852  0.47469771  1
+  O2-  O  1  0.87313148  0.08939288  0.02530229  1
+  O2-  O  1  0.08939288  0.87313148  0.52530229  1
+  O2-  O  1  0.12686852  0.91060712  0.97469771  1

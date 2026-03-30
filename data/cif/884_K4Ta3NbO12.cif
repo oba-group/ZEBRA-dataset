@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_K4Ta3NbO12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.84594444
+_cell_length_b   9.84594444
+_cell_length_c   9.84594456
+_cell_angle_alpha   33.55586756
+_cell_angle_beta   33.55586756
+_cell_angle_gamma   33.55586410
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K4Ta3NbO12
+_chemical_formula_sum   'K4 Ta3 Nb1 O12'
+_cell_volume   259.75938341
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Ta5+  5.0
+  Nb5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.62488685  0.62488685  0.62488685  1
+  K+  K  1  0.87488902  0.87488902  0.87488902  1
+  K+  K  1  0.12511098  0.12511098  0.12511098  1
+  K+  K  1  0.37511315  0.37511315  0.37511315  1
+  Ta5+  Ta  1  0.74953944  0.74953944  0.74953944  1
+  Ta5+  Ta  1  0.00000000  0.00000000  0.00000000  1
+  Ta5+  Ta  1  0.25046056  0.25046056  0.25046056  1
+  Nb5+  Nb  1  0.50000000  0.50000000  0.50000000  1
+  O2-  O  1  0.37457472  0.87495413  0.87495413  1
+  O2-  O  1  0.62542528  0.12504587  0.12504587  1
+  O2-  O  1  0.87715065  0.37447633  0.37447633  1
+  O2-  O  1  0.12284935  0.62552367  0.62552367  1
+  O2-  O  1  0.12504587  0.12504587  0.62542528  1
+  O2-  O  1  0.37447633  0.37447633  0.87715065  1
+  O2-  O  1  0.62552367  0.62552367  0.12284935  1
+  O2-  O  1  0.87495413  0.87495413  0.37457472  1
+  O2-  O  1  0.12504587  0.62542528  0.12504587  1
+  O2-  O  1  0.37447633  0.87715065  0.37447633  1
+  O2-  O  1  0.62552367  0.12284935  0.62552367  1
+  O2-  O  1  0.87495413  0.37457472  0.87495413  1

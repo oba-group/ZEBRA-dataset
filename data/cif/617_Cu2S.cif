@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Cu2S
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.99227563
+_cell_length_b   3.99227563
+_cell_length_c   10.53943084
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cu2S
+_chemical_formula_sum   'Cu8 S4'
+_cell_volume   167.98023858
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cu+  1.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu+  Cu  1  0.06748491  0.59180349  0.33409020  1
+  Cu+  Cu  1  0.43251509  0.09180349  0.41590980  1
+  Cu+  Cu  1  0.90819651  0.56748491  0.08409020  1
+  Cu+  Cu  1  0.93251509  0.40819651  0.83409020  1
+  Cu+  Cu  1  0.40819651  0.93251509  0.16590980  1
+  Cu+  Cu  1  0.56748491  0.90819651  0.91590980  1
+  Cu+  Cu  1  0.09180349  0.43251509  0.58409020  1
+  Cu+  Cu  1  0.59180349  0.06748491  0.66590980  1
+  S2-  S  1  0.43895301  0.56104699  0.75000000  1
+  S2-  S  1  0.06104699  0.06104699  0.00000000  1
+  S2-  S  1  0.93895301  0.93895301  0.50000000  1
+  S2-  S  1  0.56104699  0.43895301  0.25000000  1

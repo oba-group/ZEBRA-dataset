@@ -1,0 +1,61 @@
+# generated using pymatgen
+data_Sr3Mg(SiO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.44646701
+_cell_length_b   5.44646701
+_cell_length_c   13.85636282
+_cell_angle_alpha   90.76921217
+_cell_angle_beta   90.76921217
+_cell_angle_gamma   60.04039110
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr3Mg(SiO4)2
+_chemical_formula_sum   'Sr6 Mg2 Si4 O16'
+_cell_volume   356.06889880
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Mg2+  2.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.94212898  0.05787102  0.75000000  1
+  Sr2+  Sr  1  0.05787102  0.94212898  0.25000000  1
+  Sr2+  Sr  1  0.69031427  0.65590220  0.08738235  1
+  Sr2+  Sr  1  0.34409780  0.30968573  0.41261765  1
+  Sr2+  Sr  1  0.30968573  0.34409780  0.91261765  1
+  Sr2+  Sr  1  0.65590220  0.69031427  0.58738235  1
+  Mg2+  Mg  1  0.00000000  0.00000000  0.00000000  1
+  Mg2+  Mg  1  0.00000000  0.00000000  0.50000000  1
+  Si4+  Si  1  0.64701234  0.67250658  0.86481755  1
+  Si4+  Si  1  0.32749342  0.35298766  0.63518245  1
+  Si4+  Si  1  0.35298766  0.32749342  0.13518245  1
+  Si4+  Si  1  0.67250658  0.64701234  0.36481755  1
+  O2-  O  1  0.78209304  0.36800381  0.92374136  1
+  O2-  O  1  0.63199619  0.21790696  0.57625864  1
+  O2-  O  1  0.15024388  0.21766214  0.58062468  1
+  O2-  O  1  0.78233786  0.84975612  0.91937532  1
+  O2-  O  1  0.74881461  0.59530882  0.75420482  1
+  O2-  O  1  0.40469118  0.25118539  0.74579518  1
+  O2-  O  1  0.21766214  0.15024388  0.08062468  1
+  O2-  O  1  0.84975612  0.78233786  0.41937532  1
+  O2-  O  1  0.25118539  0.40469118  0.24579518  1
+  O2-  O  1  0.59530882  0.74881461  0.25420482  1
+  O2-  O  1  0.69623605  0.15598795  0.11478948  1
+  O2-  O  1  0.84401205  0.30376395  0.38521052  1
+  O2-  O  1  0.21790696  0.63199619  0.07625864  1
+  O2-  O  1  0.36800381  0.78209304  0.42374136  1
+  O2-  O  1  0.30376395  0.84401205  0.88521052  1
+  O2-  O  1  0.15598795  0.69623605  0.61478948  1

@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Na4TeO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.64032059
+_cell_length_b   5.67520400
+_cell_length_c   8.45749769
+_cell_angle_alpha   108.80606726
+_cell_angle_beta   101.46793877
+_cell_angle_gamma   102.42888547
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na4TeO5
+_chemical_formula_sum   'Na8 Te2 O10'
+_cell_volume   239.50131228
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Te6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.21200720  0.41569893  0.90026276  1
+  Na+  Na  1  0.41868583  0.79899674  0.30403193  1
+  Na+  Na  1  0.70372101  0.39728843  0.40090885  1
+  Na+  Na  1  0.29627899  0.60271157  0.59909115  1
+  Na+  Na  1  0.78799280  0.58430107  0.09973724  1
+  Na+  Na  1  0.00000000  0.00000000  0.50000000  1
+  Na+  Na  1  0.50000000  0.00000000  0.00000000  1
+  Na+  Na  1  0.58131417  0.20100326  0.69596807  1
+  Te6+  Te  1  0.89537723  0.80151046  0.79590813  1
+  Te6+  Te  1  0.10462277  0.19848954  0.20409187  1
+  O2-  O  1  0.60049392  0.62954716  0.84591716  1
+  O2-  O  1  0.39950608  0.37045284  0.15408284  1
+  O2-  O  1  0.68554920  0.82241518  0.59489033  1
+  O2-  O  1  0.31445080  0.17758482  0.40510967  1
+  O2-  O  1  0.80234547  0.01553947  0.24079395  1
+  O2-  O  1  0.19765453  0.98446053  0.75920605  1
+  O2-  O  1  0.88385874  0.15750889  0.96157787  1
+  O2-  O  1  0.11614126  0.84249111  0.03842213  1
+  O2-  O  1  0.05547110  0.52757928  0.31549333  1
+  O2-  O  1  0.94452890  0.47242072  0.68450667  1

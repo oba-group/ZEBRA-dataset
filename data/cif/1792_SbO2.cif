@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_SbO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.49813815
+_cell_length_b   6.49813815
+_cell_length_c   5.39773705
+_cell_angle_alpha   103.80135661
+_cell_angle_beta   103.80135661
+_cell_angle_gamma   44.05208734
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SbO2
+_chemical_formula_sum   'Sb4 O8'
+_cell_volume   153.14079098
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sb4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb4+  Sb  1  0.72084256  0.27915744  0.25000000  1
+  Sb4+  Sb  1  0.27915744  0.72084256  0.75000000  1
+  Sb4+  Sb  1  0.00000000  0.50000000  0.00000000  1
+  Sb4+  Sb  1  0.50000000  0.00000000  0.50000000  1
+  O2-  O  1  0.68055794  0.50634809  0.96821021  1
+  O2-  O  1  0.49365191  0.31944206  0.53178979  1
+  O2-  O  1  0.31944206  0.49365191  0.03178979  1
+  O2-  O  1  0.50634809  0.68055794  0.46821021  1
+  O2-  O  1  0.24251244  0.13299635  0.16972136  1
+  O2-  O  1  0.86700365  0.75748756  0.33027864  1
+  O2-  O  1  0.75748756  0.86700365  0.83027864  1
+  O2-  O  1  0.13299635  0.24251244  0.66972136  1

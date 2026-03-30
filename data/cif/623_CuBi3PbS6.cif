@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_CuBi3PbS6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.97800260
+_cell_length_b   11.00706347
+_cell_length_c   11.40052617
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CuBi3PbS6
+_chemical_formula_sum   'Cu2 Bi6 Pb2 S12'
+_cell_volume   499.18488791
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cu+  1.0
+  Bi3+  3.0
+  Pb2+  2.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu+  Cu  1  0.00000000  0.45990002  0.64190674  1
+  Cu+  Cu  1  0.00000000  0.54009998  0.14190674  1
+  Bi3+  Bi  1  0.00000000  0.92549254  0.42007097  1
+  Bi3+  Bi  1  0.00000000  0.07450746  0.92007097  1
+  Bi3+  Bi  1  0.50000000  0.56628499  0.40017471  1
+  Bi3+  Bi  1  0.50000000  0.43371501  0.90017471  1
+  Bi3+  Bi  1  0.50000000  0.21574876  0.56745769  1
+  Bi3+  Bi  1  0.50000000  0.78425124  0.06745769  1
+  Pb2+  Pb  1  0.00000000  0.25353152  0.22854889  1
+  Pb2+  Pb  1  0.00000000  0.74646848  0.72854889  1
+  S2-  S  1  0.50000000  0.80079161  0.52888243  1
+  S2-  S  1  0.50000000  0.19920839  0.02888243  1
+  S2-  S  1  0.50000000  0.10941871  0.36184397  1
+  S2-  S  1  0.50000000  0.89058129  0.86184397  1
+  S2-  S  1  0.50000000  0.44830476  0.19134289  1
+  S2-  S  1  0.50000000  0.55169524  0.69134289  1
+  S2-  S  1  0.00000000  0.69147281  0.28833767  1
+  S2-  S  1  0.00000000  0.30852719  0.78833767  1
+  S2-  S  1  0.00000000  0.37740202  0.45699742  1
+  S2-  S  1  0.00000000  0.62259798  0.95699742  1
+  S2-  S  1  0.00000000  0.05416908  0.62538863  1
+  S2-  S  1  0.00000000  0.94583092  0.12538863  1

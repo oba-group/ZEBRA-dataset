@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_BaLaCuS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.80221790
+_cell_length_b   4.10570422
+_cell_length_c   13.11303425
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaLaCuS3
+_chemical_formula_sum   'Ba4 La4 Cu4 S12'
+_cell_volume   581.57240045
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  La3+  3.0
+  Cu+  1.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.70948593  0.75000000  0.99386891  1
+  Ba2+  Ba  1  0.29051407  0.25000000  0.00613109  1
+  Ba2+  Ba  1  0.20948593  0.75000000  0.50613109  1
+  Ba2+  Ba  1  0.79051407  0.25000000  0.49386891  1
+  La3+  La  1  0.98597343  0.75000000  0.22739406  1
+  La3+  La  1  0.01402657  0.25000000  0.77260594  1
+  La3+  La  1  0.48597343  0.75000000  0.27260594  1
+  La3+  La  1  0.51402657  0.25000000  0.72739406  1
+  Cu+  Cu  1  0.76625692  0.75000000  0.71858182  1
+  Cu+  Cu  1  0.23374308  0.25000000  0.28141818  1
+  Cu+  Cu  1  0.26625692  0.75000000  0.78141818  1
+  Cu+  Cu  1  0.73374308  0.25000000  0.21858182  1
+  S2-  S  1  0.95012723  0.75000000  0.62772891  1
+  S2-  S  1  0.04987277  0.25000000  0.37227109  1
+  S2-  S  1  0.45012723  0.75000000  0.87227109  1
+  S2-  S  1  0.54987277  0.25000000  0.12772891  1
+  S2-  S  1  0.74432585  0.75000000  0.31463023  1
+  S2-  S  1  0.25567415  0.25000000  0.68536977  1
+  S2-  S  1  0.24432585  0.75000000  0.18536977  1
+  S2-  S  1  0.75567415  0.25000000  0.81463023  1
+  S2-  S  1  0.60640716  0.75000000  0.60073150  1
+  S2-  S  1  0.39359284  0.25000000  0.39926850  1
+  S2-  S  1  0.10640716  0.75000000  0.89926850  1
+  S2-  S  1  0.89359284  0.25000000  0.10073150  1

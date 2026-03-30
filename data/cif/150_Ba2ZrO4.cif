@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Ba2ZrO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.35667014
+_cell_length_b   7.35667014
+_cell_length_c   7.35667014
+_cell_angle_alpha   146.79719068
+_cell_angle_beta   146.79719068
+_cell_angle_gamma   47.66416865
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2ZrO4
+_chemical_formula_sum   'Ba2 Zr1 O4'
+_cell_volume   118.92002464
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Zr4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.64732118  0.64732118  0.00000000  1
+  Ba2+  Ba  1  0.35267882  0.35267882  0.00000000  1
+  Zr4+  Zr  1  0.00000000  0.00000000  0.00000000  1
+  O2-  O  1  0.50000000  0.00000000  0.50000000  1
+  O2-  O  1  0.00000000  0.50000000  0.50000000  1
+  O2-  O  1  0.84175224  0.84175224  0.00000000  1
+  O2-  O  1  0.15824776  0.15824776  0.00000000  1

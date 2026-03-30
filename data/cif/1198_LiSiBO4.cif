@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_LiSiBO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.62637180
+_cell_length_b   4.62637180
+_cell_length_c   4.62637180
+_cell_angle_alpha   123.08857678
+_cell_angle_beta   123.08857678
+_cell_angle_gamma   84.72881186
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiSiBO4
+_chemical_formula_sum   'Li1 Si1 B1 O4'
+_cell_volume   66.44160679
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  Si4+  4.0
+  B3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.50000000  0.50000000  0.00000000  1
+  Si4+  Si  1  0.00000000  0.00000000  0.00000000  1
+  B3+  B  1  0.25000000  0.75000000  0.50000000  1
+  O2-  O  1  0.14444278  0.02789557  0.42885719  1
+  O2-  O  1  0.59903738  0.71558559  0.57114281  1
+  O2-  O  1  0.97210443  0.40096262  0.11654821  1
+  O2-  O  1  0.28441441  0.85555722  0.88345179  1

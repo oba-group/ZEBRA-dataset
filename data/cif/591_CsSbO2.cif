@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_CsSbO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.35799328
+_cell_length_b   6.35799328
+_cell_length_c   5.58496384
+_cell_angle_alpha   109.82915021
+_cell_angle_beta   109.82915021
+_cell_angle_gamma   101.07213095
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsSbO2
+_chemical_formula_sum   'Cs2 Sb2 O4'
+_cell_volume   187.37122295
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Sb3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.35147485  0.64852515  0.75000000  1
+  Cs+  Cs  1  0.64852515  0.35147485  0.25000000  1
+  Sb3+  Sb  1  0.08180639  0.91819361  0.25000000  1
+  Sb3+  Sb  1  0.91819361  0.08180639  0.75000000  1
+  O2-  O  1  0.86909638  0.78265136  0.79682812  1
+  O2-  O  1  0.13090362  0.21734864  0.20317188  1
+  O2-  O  1  0.21734864  0.13090362  0.70317188  1
+  O2-  O  1  0.78265136  0.86909638  0.29682812  1

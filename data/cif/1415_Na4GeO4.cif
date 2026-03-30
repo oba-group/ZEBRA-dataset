@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Na4GeO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.65097987
+_cell_length_b   5.66234627
+_cell_length_c   8.54901886
+_cell_angle_alpha   81.51494797
+_cell_angle_beta   71.29259821
+_cell_angle_gamma   68.33339392
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na4GeO4
+_chemical_formula_sum   'Na8 Ge2 O8'
+_cell_volume   240.66015388
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Ge4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.97970366  0.23451327  0.06596194  1
+  Na+  Na  1  0.44587479  0.74286530  0.10139597  1
+  Na+  Na  1  0.89102081  0.77154974  0.31770794  1
+  Na+  Na  1  0.25816065  0.74432321  0.51145492  1
+  Na+  Na  1  0.74183935  0.25567679  0.48854508  1
+  Na+  Na  1  0.55412521  0.25713470  0.89860403  1
+  Na+  Na  1  0.02029634  0.76548673  0.93403806  1
+  Na+  Na  1  0.10897919  0.22845026  0.68229206  1
+  Ge4+  Ge  1  0.34276034  0.22057822  0.25624672  1
+  Ge4+  Ge  1  0.65723966  0.77942178  0.74375328  1
+  O2-  O  1  0.33250918  0.97392613  0.86378446  1
+  O2-  O  1  0.79705692  0.52266111  0.87737501  1
+  O2-  O  1  0.20294308  0.47733889  0.12262499  1
+  O2-  O  1  0.86451781  0.97324639  0.69533053  1
+  O2-  O  1  0.13548219  0.02675361  0.30466947  1
+  O2-  O  1  0.64761612  0.65461464  0.56714392  1
+  O2-  O  1  0.66749082  0.02607387  0.13621554  1
+  O2-  O  1  0.35238388  0.34538536  0.43285608  1

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_K4ZrO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.57709142
+_cell_length_b   6.60193131
+_cell_length_c   9.90218953
+_cell_angle_alpha   80.73375120
+_cell_angle_beta   71.72079299
+_cell_angle_gamma   67.46611836
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K4ZrO4
+_chemical_formula_sum   'K8 Zr2 O8'
+_cell_volume   376.69251689
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Zr4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.95415257  0.23039687  0.60920995  1
+  K+  K  1  0.04584743  0.76960313  0.39079005  1
+  K+  K  1  0.39691121  0.27204378  0.82400625  1
+  K+  K  1  0.60308879  0.72795622  0.17599375  1
+  K+  K  1  0.24117077  0.76169098  0.98221314  1
+  K+  K  1  0.75882923  0.23830902  0.01778686  1
+  K+  K  1  0.48289239  0.73110780  0.56054910  1
+  K+  K  1  0.51710761  0.26889220  0.43945090  1
+  Zr4+  Zr  1  0.84432020  0.72062306  0.75672136  1
+  Zr4+  Zr  1  0.15567980  0.27937694  0.24327864  1
+  O2-  O  1  0.70636660  0.96608896  0.62785364  1
+  O2-  O  1  0.29363340  0.03391104  0.37214636  1
+  O2-  O  1  0.84370117  0.46002240  0.35925936  1
+  O2-  O  1  0.15629883  0.53997760  0.64074064  1
+  O2-  O  1  0.65129390  0.53297329  0.80499624  1
+  O2-  O  1  0.34870610  0.46702671  0.19500376  1
+  O2-  O  1  0.84826248  0.84657625  0.92528424  1
+  O2-  O  1  0.15173752  0.15342375  0.07471576  1

@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Na2ZnO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.57709792
+_cell_length_b   5.86766637
+_cell_length_c   5.63872859
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   95.24878564
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2ZnO2
+_chemical_formula_sum   'Na8 Zn4 O8'
+_cell_volume   249.64600483
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Zn2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.67752143  0.85656249  0.07256392  1
+  Na+  Na  1  0.32247857  0.35656249  0.42743608  1
+  Na+  Na  1  0.32247857  0.14343751  0.92743608  1
+  Na+  Na  1  0.67752143  0.64343751  0.57256392  1
+  Na+  Na  1  0.02990253  0.74096471  0.00867386  1
+  Na+  Na  1  0.97009747  0.24096471  0.49132614  1
+  Na+  Na  1  0.97009747  0.25903529  0.99132614  1
+  Na+  Na  1  0.02990253  0.75903529  0.50867386  1
+  Zn2+  Zn  1  0.36814705  0.89567237  0.35385781  1
+  Zn2+  Zn  1  0.63185295  0.39567237  0.14614219  1
+  Zn2+  Zn  1  0.63185295  0.10432763  0.64614219  1
+  Zn2+  Zn  1  0.36814705  0.60432763  0.85385781  1
+  O2-  O  1  0.56239534  0.37460291  0.80415966  1
+  O2-  O  1  0.43760466  0.87460291  0.69584034  1
+  O2-  O  1  0.43760466  0.62539709  0.19584034  1
+  O2-  O  1  0.56239534  0.12539709  0.30415966  1
+  O2-  O  1  0.15040509  0.46538167  0.75245714  1
+  O2-  O  1  0.84959491  0.96538167  0.74754286  1
+  O2-  O  1  0.84959491  0.53461833  0.24754286  1
+  O2-  O  1  0.15040509  0.03461833  0.25245714  1

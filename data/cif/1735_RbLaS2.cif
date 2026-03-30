@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_RbLaS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.93426823
+_cell_length_b   7.93426823
+_cell_length_c   7.93426826
+_cell_angle_alpha   31.19315449
+_cell_angle_beta   31.19315449
+_cell_angle_gamma   31.19315349
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbLaS2
+_chemical_formula_sum   'Rb1 La1 S2'
+_cell_volume   118.89492411
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  La3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.00000000  0.00000000  0.00000000  1
+  La3+  La  1  0.50000000  0.50000000  0.50000000  1
+  S2-  S  1  0.23303604  0.23303604  0.23303604  1
+  S2-  S  1  0.76696396  0.76696396  0.76696396  1

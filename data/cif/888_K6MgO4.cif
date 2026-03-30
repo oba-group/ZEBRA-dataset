@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_K6MgO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.51536402
+_cell_length_b   8.51536409
+_cell_length_c   6.61776827
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   119.99999974
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K6MgO4
+_chemical_formula_sum   'K12 Mg2 O8'
+_cell_volume   415.57424854
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Mg2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.53581700  0.46418300  0.82158793  1
+  K+  K  1  0.46418300  0.92836599  0.32158793  1
+  K+  K  1  0.92836599  0.46418300  0.82158793  1
+  K+  K  1  0.07163401  0.53581700  0.32158793  1
+  K+  K  1  0.46418300  0.53581700  0.32158793  1
+  K+  K  1  0.53581700  0.07163401  0.82158793  1
+  K+  K  1  0.14393366  0.28786832  0.99761021  1
+  K+  K  1  0.85606634  0.14393366  0.49761021  1
+  K+  K  1  0.28786832  0.14393366  0.49761021  1
+  K+  K  1  0.71213168  0.85606634  0.99761021  1
+  K+  K  1  0.14393366  0.85606634  0.99761021  1
+  K+  K  1  0.85606634  0.71213168  0.49761021  1
+  Mg2+  Mg  1  0.66666700  0.33333300  0.21659458  1
+  Mg2+  Mg  1  0.33333300  0.66666700  0.71659458  1
+  O2-  O  1  0.66666700  0.33333300  0.52090382  1
+  O2-  O  1  0.33333300  0.66666700  0.02090382  1
+  O2-  O  1  0.20183281  0.40366663  0.61690206  1
+  O2-  O  1  0.79816719  0.20183281  0.11690206  1
+  O2-  O  1  0.40366663  0.20183281  0.11690206  1
+  O2-  O  1  0.59633337  0.79816719  0.61690206  1
+  O2-  O  1  0.20183281  0.79816719  0.61690206  1
+  O2-  O  1  0.79816719  0.59633337  0.11690206  1

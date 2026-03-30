@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_Na3LiWO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.57451777
+_cell_length_b   5.99465746
+_cell_length_c   7.42602659
+_cell_angle_alpha   76.47977057
+_cell_angle_beta   71.88419952
+_cell_angle_gamma   73.39659282
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3LiWO5
+_chemical_formula_sum   'Na6 Li2 W2 O10'
+_cell_volume   223.14264448
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Li+  1.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.70193299  0.04952900  0.59634334  1
+  Na+  Na  1  0.32171370  0.44609213  0.38700881  1
+  Na+  Na  1  0.51789725  0.74539942  0.99041917  1
+  Na+  Na  1  0.67828630  0.55390787  0.61299119  1
+  Na+  Na  1  0.29806701  0.95047100  0.40365666  1
+  Na+  Na  1  0.48210275  0.25460058  0.00958083  1
+  Li+  Li  1  0.88894565  0.35867094  0.15832856  1
+  Li+  Li  1  0.11105435  0.64132906  0.84167144  1
+  W6+  W  1  0.10219939  0.16041691  0.79487200  1
+  W6+  W  1  0.89780061  0.83958309  0.20512800  1
+  O2-  O  1  0.01168073  0.23052457  0.56704946  1
+  O2-  O  1  0.84620052  0.94824123  0.92525817  1
+  O2-  O  1  0.84307550  0.42213804  0.89314443  1
+  O2-  O  1  0.64326228  0.66499186  0.27489773  1
+  O2-  O  1  0.98831927  0.76947543  0.43295054  1
+  O2-  O  1  0.35246377  0.87901988  0.72422912  1
+  O2-  O  1  0.64753623  0.12098012  0.27577088  1
+  O2-  O  1  0.15379948  0.05175877  0.07474183  1
+  O2-  O  1  0.15692450  0.57786196  0.10685557  1
+  O2-  O  1  0.35673772  0.33500814  0.72510227  1

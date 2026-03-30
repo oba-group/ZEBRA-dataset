@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Li2TiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.09640565
+_cell_length_b   5.09640565
+_cell_length_c   9.74959566
+_cell_angle_alpha   95.07267219
+_cell_angle_beta   95.07267219
+_cell_angle_gamma   120.09033447
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2TiO3
+_chemical_formula_sum   'Li8 Ti4 O12'
+_cell_volume   215.64080560
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  Ti4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.84007162  0.68047017  0.50034577  1
+  Li+  Li  1  0.31952983  0.15992838  0.99965423  1
+  Li+  Li  1  0.15992838  0.31952983  0.49965423  1
+  Li+  Li  1  0.68047017  0.84007162  0.00034577  1
+  Li+  Li  1  0.00000000  0.50000000  0.00000000  1
+  Li+  Li  1  0.50000000  0.00000000  0.50000000  1
+  Li+  Li  1  0.08481539  0.91518461  0.25000000  1
+  Li+  Li  1  0.91518461  0.08481539  0.75000000  1
+  Ti4+  Ti  1  0.41758211  0.58241789  0.25000000  1
+  Ti4+  Ti  1  0.24987667  0.75012333  0.75000000  1
+  Ti4+  Ti  1  0.75012333  0.24987667  0.25000000  1
+  Ti4+  Ti  1  0.58241789  0.41758211  0.75000000  1
+  O2-  O  1  0.95554602  0.76992459  0.86696841  1
+  O2-  O  1  0.12317975  0.59999926  0.36494277  1
+  O2-  O  1  0.23007541  0.04445398  0.63303159  1
+  O2-  O  1  0.04445398  0.23007541  0.13303159  1
+  O2-  O  1  0.47634368  0.30809718  0.36491104  1
+  O2-  O  1  0.40000074  0.87682025  0.13505723  1
+  O2-  O  1  0.87682025  0.40000074  0.63505723  1
+  O2-  O  1  0.59999926  0.12317975  0.86494277  1
+  O2-  O  1  0.30809718  0.47634368  0.86491104  1
+  O2-  O  1  0.69190282  0.52365632  0.13508896  1
+  O2-  O  1  0.52365632  0.69190282  0.63508896  1
+  O2-  O  1  0.76992459  0.95554602  0.36696841  1

@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_KAlAs2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.23427465
+_cell_length_b   6.33457480
+_cell_length_c   8.20177860
+_cell_angle_alpha   96.65348097
+_cell_angle_beta   104.80264274
+_cell_angle_gamma   102.59351205
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KAlAs2O7
+_chemical_formula_sum   'K2 Al2 As4 O14'
+_cell_volume   300.52183424
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Al3+  3.0
+  As5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.00000000  0.00000000  0.50000000  1
+  K+  K  1  0.00000000  0.00000000  0.00000000  1
+  Al3+  Al  1  0.62365720  0.30921315  0.77340204  1
+  Al3+  Al  1  0.37634280  0.69078685  0.22659796  1
+  As5+  As  1  0.17307212  0.46885785  0.81135990  1
+  As5+  As  1  0.82692788  0.53114215  0.18864010  1
+  As5+  As  1  0.51187921  0.75316090  0.66372748  1
+  As5+  As  1  0.48812079  0.24683910  0.33627252  1
+  O2-  O  1  0.90255225  0.30880442  0.72056684  1
+  O2-  O  1  0.09744775  0.69119558  0.27943316  1
+  O2-  O  1  0.33723799  0.28746206  0.82034780  1
+  O2-  O  1  0.66276201  0.71253794  0.17965220  1
+  O2-  O  1  0.21414570  0.65261698  0.98859307  1
+  O2-  O  1  0.78585430  0.34738302  0.01140693  1
+  O2-  O  1  0.21964215  0.63097387  0.65066247  1
+  O2-  O  1  0.78035785  0.36902613  0.34933753  1
+  O2-  O  1  0.41934537  0.99226205  0.22108445  1
+  O2-  O  1  0.58065463  0.00773795  0.77891555  1
+  O2-  O  1  0.45394829  0.25109597  0.53413103  1
+  O2-  O  1  0.54605171  0.74890403  0.46586897  1
+  O2-  O  1  0.31891665  0.38222510  0.21604177  1
+  O2-  O  1  0.68108335  0.61777490  0.78395823  1

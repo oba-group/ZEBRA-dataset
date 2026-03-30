@@ -1,0 +1,61 @@
+# generated using pymatgen
+data_RbLiSO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.27518279
+_cell_length_b   8.73496942
+_cell_length_c   10.53096275
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   120.30397771
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbLiSO4
+_chemical_formula_sum   'Rb4 Li4 S4 O16'
+_cell_volume   418.94707696
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  Li+  1.0
+  S6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.53714354  0.49414948  0.76976693  1
+  Rb+  Rb  1  0.46285646  0.99414948  0.73023307  1
+  Rb+  Rb  1  0.46285646  0.50585052  0.23023307  1
+  Rb+  Rb  1  0.53714354  0.00585052  0.26976693  1
+  Li+  Li  1  0.15140712  0.31889234  0.40903145  1
+  Li+  Li  1  0.15140712  0.18110766  0.90903145  1
+  Li+  Li  1  0.84859288  0.68110766  0.59096855  1
+  Li+  Li  1  0.84859288  0.81889234  0.09096855  1
+  S6+  S  1  0.82186098  0.29359975  0.57605574  1
+  S6+  S  1  0.17813902  0.79359975  0.92394426  1
+  S6+  S  1  0.17813902  0.70640025  0.42394426  1
+  S6+  S  1  0.82186098  0.20640025  0.07605574  1
+  O2-  O  1  0.53127591  0.25185987  0.44755116  1
+  O2-  O  1  0.53127591  0.24814013  0.94755116  1
+  O2-  O  1  0.46872409  0.74814013  0.55244884  1
+  O2-  O  1  0.46872409  0.75185987  0.05244884  1
+  O2-  O  1  0.84725604  0.22602320  0.71136332  1
+  O2-  O  1  0.15274396  0.72602320  0.78863668  1
+  O2-  O  1  0.15274396  0.77397680  0.28863668  1
+  O2-  O  1  0.84725604  0.27397680  0.21136332  1
+  O2-  O  1  0.84770344  0.03781818  0.09177651  1
+  O2-  O  1  0.15229656  0.53781818  0.40822349  1
+  O2-  O  1  0.15229656  0.96218182  0.90822349  1
+  O2-  O  1  0.84770344  0.46218182  0.59177651  1
+  O2-  O  1  0.05834882  0.26705846  0.05199367  1
+  O2-  O  1  0.94165118  0.76705846  0.44800633  1
+  O2-  O  1  0.94165118  0.73294154  0.94800633  1
+  O2-  O  1  0.05834882  0.23294154  0.55199367  1

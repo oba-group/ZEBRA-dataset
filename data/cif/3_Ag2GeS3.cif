@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Ag2GeS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.81526994
+_cell_length_b   6.81526994
+_cell_length_c   6.37892307
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   60.95237655
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ag2GeS3
+_chemical_formula_sum   'Ag4 Ge2 S6'
+_cell_volume   259.01949788
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ag+  1.0
+  Ge4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag+  Ag  1  0.31002289  0.00608094  0.48796842  1
+  Ag+  Ag  1  0.99391906  0.68997711  0.48796842  1
+  Ag+  Ag  1  0.68997711  0.99391906  0.98796842  1
+  Ag+  Ag  1  0.00608094  0.31002289  0.98796842  1
+  Ge4+  Ge  1  0.66162313  0.33837687  0.46143932  1
+  Ge4+  Ge  1  0.33837687  0.66162313  0.96143932  1
+  S2-  S  1  0.34947460  0.96670974  0.87542690  1
+  S2-  S  1  0.03329026  0.65052540  0.87542690  1
+  S2-  S  1  0.65052540  0.03329026  0.37542690  1
+  S2-  S  1  0.96670974  0.34947460  0.37542690  1
+  S2-  S  1  0.64712710  0.35287290  0.82877105  1
+  S2-  S  1  0.35287290  0.64712710  0.32877105  1

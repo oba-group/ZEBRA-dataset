@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_RbCO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.16585753
+_cell_length_b   7.16585753
+_cell_length_c   7.60336655
+_cell_angle_alpha   114.30310060
+_cell_angle_beta   114.30310060
+_cell_angle_gamma   94.88050156
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbCO3
+_chemical_formula_sum   'Rb4 C4 O12'
+_cell_volume   308.70350772
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb0+  0.0
+  C0+  0.0
+  O0+  0.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb0+  Rb  1  0.83850900  0.16149100  0.25000000  1
+  Rb0+  Rb  1  0.16149100  0.83850900  0.75000000  1
+  Rb0+  Rb  1  0.23725900  0.76274100  0.25000000  1
+  Rb0+  Rb  1  0.76274100  0.23725900  0.75000000  1
+  C0+  C  1  0.32051700  0.26692000  0.23260400  1
+  C0+  C  1  0.26692000  0.32051700  0.73260400  1
+  C0+  C  1  0.67948300  0.73308000  0.76739600  1
+  C0+  C  1  0.73308000  0.67948300  0.26739600  1
+  O0+  O  1  0.60958000  0.52377300  0.58965000  1
+  O0+  O  1  0.47622700  0.39042000  0.91035000  1
+  O0+  O  1  0.39042000  0.47622700  0.41035000  1
+  O0+  O  1  0.52377300  0.60958000  0.08965000  1
+  O0+  O  1  0.86074500  0.76139000  0.91831000  1
+  O0+  O  1  0.23861000  0.13925500  0.58169000  1
+  O0+  O  1  0.13925500  0.23861000  0.08169000  1
+  O0+  O  1  0.76139000  0.86074500  0.41831000  1
+  O0+  O  1  0.43362300  0.14458200  0.24357900  1
+  O0+  O  1  0.85541800  0.56637700  0.25642100  1
+  O0+  O  1  0.56637700  0.85541800  0.75642100  1
+  O0+  O  1  0.14458200  0.43362300  0.74357900  1

@@ -1,0 +1,58 @@
+# generated using pymatgen
+data_Ca2Se3O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.48526421
+_cell_length_b   8.22034028
+_cell_length_c   8.70526054
+_cell_angle_alpha   92.63195028
+_cell_angle_beta   96.27421298
+_cell_angle_gamma   97.90358170
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2Se3O8
+_chemical_formula_sum   'Ca4 Se6 O16'
+_cell_volume   385.72797605
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Se4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca  1  0.29271332  0.16089132  0.96089745  1
+  Ca2+  Ca  1  0.70728668  0.83910868  0.03910255  1
+  Ca2+  Ca  1  0.24179290  0.95574565  0.34717507  1
+  Ca2+  Ca  1  0.75820710  0.04425435  0.65282493  1
+  Se4+  Se  1  0.82892538  0.19322595  0.23796124  1
+  Se4+  Se  1  0.17107462  0.80677405  0.76203876  1
+  Se4+  Se  1  0.21448197  0.55674853  0.17706065  1
+  Se4+  Se  1  0.78551803  0.44325147  0.82293935  1
+  Se4+  Se  1  0.27840370  0.32233537  0.57669709  1
+  Se4+  Se  1  0.72159630  0.67766463  0.42330291  1
+  O2-  O  1  0.54525690  0.81882207  0.47871946  1
+  O2-  O  1  0.45474310  0.18117793  0.52128054  1
+  O2-  O  1  0.86852320  0.76539504  0.27920897  1
+  O2-  O  1  0.13147680  0.23460496  0.72079103  1
+  O2-  O  1  0.50894671  0.47931825  0.68718547  1
+  O2-  O  1  0.49105329  0.52068175  0.31281453  1
+  O2-  O  1  0.68503089  0.25097739  0.87379511  1
+  O2-  O  1  0.31496911  0.74902261  0.12620489  1
+  O2-  O  1  0.75529320  0.57377145  0.96977610  1
+  O2-  O  1  0.24470680  0.42622855  0.03022390  1
+  O2-  O  1  0.07836536  0.86686957  0.58160818  1
+  O2-  O  1  0.92163464  0.13313043  0.41839182  1
+  O2-  O  1  0.45283770  0.92621699  0.82096541  1
+  O2-  O  1  0.54716230  0.07378301  0.17903459  1
+  O2-  O  1  0.98658714  0.91895626  0.86058081  1
+  O2-  O  1  0.01341286  0.08104374  0.13941919  1

@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_NaYTi2O6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.60536365
+_cell_length_b   5.51122858
+_cell_length_c   5.29696222
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaYTi2O6
+_chemical_formula_sum   'Na2 Y2 Ti4 O12'
+_cell_volume   222.02162856
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Y3+  3.0
+  Ti4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.50000000  0.71113599  0.49216089  1
+  Na+  Na  1  0.00000000  0.28886401  0.99216089  1
+  Y3+  Y  1  0.50000000  0.18029991  0.01681551  1
+  Y3+  Y  1  0.00000000  0.81970009  0.51681551  1
+  Ti4+  Ti  1  0.24947127  0.26054187  0.50330093  1
+  Ti4+  Ti  1  0.74947127  0.73945813  0.00330093  1
+  Ti4+  Ti  1  0.75052873  0.26054187  0.50330093  1
+  Ti4+  Ti  1  0.25052873  0.73945813  0.00330093  1
+  O2-  O  1  0.50000000  0.77865686  0.91683512  1
+  O2-  O  1  0.50000000  0.27947826  0.60796494  1
+  O2-  O  1  0.00000000  0.72052174  0.10796494  1
+  O2-  O  1  0.00000000  0.22134314  0.41683512  1
+  O2-  O  1  0.30519809  0.44261186  0.19071894  1
+  O2-  O  1  0.70544848  0.96204970  0.28909091  1
+  O2-  O  1  0.79455152  0.03795030  0.78909091  1
+  O2-  O  1  0.19480191  0.55738814  0.69071894  1
+  O2-  O  1  0.20544848  0.03795030  0.78909091  1
+  O2-  O  1  0.80519809  0.55738814  0.69071894  1
+  O2-  O  1  0.69480191  0.44261186  0.19071894  1
+  O2-  O  1  0.29455152  0.96204970  0.28909091  1

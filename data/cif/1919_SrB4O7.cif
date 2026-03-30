@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_SrB4O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.72877374
+_cell_length_b   4.42677997
+_cell_length_c   4.23569265
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrB4O7
+_chemical_formula_sum   'Sr2 B8 O14'
+_cell_volume   201.16965081
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  B3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.50000000  0.28789031  0.50189946  1
+  Sr2+  Sr  1  0.00000000  0.71210969  0.00189946  1
+  B3+  B  1  0.24900924  0.32234796  0.00680240  1
+  B3+  B  1  0.25099076  0.67765204  0.50680240  1
+  B3+  B  1  0.37849037  0.82547002  0.02993431  1
+  B3+  B  1  0.12150963  0.17452998  0.52993431  1
+  B3+  B  1  0.87849037  0.17452998  0.52993431  1
+  B3+  B  1  0.62150963  0.82547002  0.02993431  1
+  B3+  B  1  0.74900924  0.67765204  0.50680240  1
+  B3+  B  1  0.75099076  0.32234796  0.00680240  1
+  O2-  O  1  0.35918268  0.14375559  0.95859526  1
+  O2-  O  1  0.86506947  0.22709859  0.86761952  1
+  O2-  O  1  0.63493053  0.77290141  0.36761952  1
+  O2-  O  1  0.36506947  0.77290141  0.36761952  1
+  O2-  O  1  0.77742908  0.36725375  0.36374489  1
+  O2-  O  1  0.72257092  0.63274625  0.86374489  1
+  O2-  O  1  0.27742908  0.63274625  0.86374489  1
+  O2-  O  1  0.22257092  0.36725375  0.36374489  1
+  O2-  O  1  0.85918268  0.85624441  0.45859526  1
+  O2-  O  1  0.64081732  0.14375559  0.95859526  1
+  O2-  O  1  0.50000000  0.72589849  0.92270478  1
+  O2-  O  1  0.00000000  0.27410151  0.42270478  1
+  O2-  O  1  0.13493053  0.22709859  0.86761952  1
+  O2-  O  1  0.14081732  0.85624441  0.45859526  1

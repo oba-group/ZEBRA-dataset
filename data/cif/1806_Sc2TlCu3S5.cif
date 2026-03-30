@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_Sc2TlCu3S5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.96941428
+_cell_length_b   6.96941428
+_cell_length_c   15.42243254
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   148.93159769
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sc2TlCu3S5
+_chemical_formula_sum   'Sc4 Tl2 Cu6 S10'
+_cell_volume   386.58634381
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sc3+  3.0
+  Tl+  1.0
+  Cu+  1.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sc3+  Sc  1  0.69203317  0.30796683  0.59369969  1
+  Sc3+  Sc  1  0.30796683  0.69203317  0.40630031  1
+  Sc3+  Sc  1  0.30796683  0.69203317  0.09369969  1
+  Sc3+  Sc  1  0.69203317  0.30796683  0.90630031  1
+  Tl+  Tl  1  0.56890293  0.43109707  0.25000000  1
+  Tl+  Tl  1  0.43109707  0.56890293  0.75000000  1
+  Cu+  Cu  1  0.91542574  0.08457426  0.53782545  1
+  Cu+  Cu  1  0.08457426  0.91542574  0.46217455  1
+  Cu+  Cu  1  0.08457426  0.91542574  0.03782545  1
+  Cu+  Cu  1  0.91542574  0.08457426  0.96217455  1
+  Cu+  Cu  1  0.85375105  0.14624895  0.25000000  1
+  Cu+  Cu  1  0.14624895  0.85375105  0.75000000  1
+  S2-  S  1  0.25509407  0.74490593  0.25000000  1
+  S2-  S  1  0.74490593  0.25509407  0.75000000  1
+  S2-  S  1  0.93679359  0.06320641  0.11445511  1
+  S2-  S  1  0.06320641  0.93679359  0.88554489  1
+  S2-  S  1  0.06320641  0.93679359  0.61445511  1
+  S2-  S  1  0.93679359  0.06320641  0.38554489  1
+  S2-  S  1  0.67451369  0.32548631  0.07092369  1
+  S2-  S  1  0.32548631  0.67451369  0.92907631  1
+  S2-  S  1  0.32548631  0.67451369  0.57092369  1
+  S2-  S  1  0.67451369  0.32548631  0.42907631  1

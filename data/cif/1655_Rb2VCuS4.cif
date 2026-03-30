@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_Rb2VCuS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   13.33058800
+_cell_length_b   11.89710604
+_cell_length_c   7.12857208
+_cell_angle_alpha   85.04413106
+_cell_angle_beta   62.76415770
+_cell_angle_gamma   32.19171124
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2VCuS4
+_chemical_formula_sum   'Rb4 V2 Cu2 S8'
+_cell_volume   413.59398055
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  V5+  5.0
+  Cu+  1.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.57147450  0.57147450  0.92852550  1
+  Rb+  Rb  1  0.92852550  0.92852550  0.57147450  1
+  Rb+  Rb  1  0.32147450  0.32147450  0.67852550  1
+  Rb+  Rb  1  0.67852550  0.67852550  0.32147450  1
+  V5+  V  1  0.75000000  0.75000000  0.75000000  1
+  V5+  V  1  0.50000000  0.50000000  0.50000000  1
+  Cu+  Cu  1  0.00000000  0.00000000  0.00000000  1
+  Cu+  Cu  1  0.25000000  0.25000000  0.25000000  1
+  S2-  S  1  0.22484039  0.88224836  0.58518959  1
+  S2-  S  1  0.30772166  0.58518959  0.88224836  1
+  S2-  S  1  0.58518959  0.30772166  0.22484039  1
+  S2-  S  1  0.88224836  0.22484039  0.30772166  1
+  S2-  S  1  0.36775164  0.02515961  0.94227834  1
+  S2-  S  1  0.94227834  0.66481041  0.36775164  1
+  S2-  S  1  0.66481041  0.94227834  0.02515961  1
+  S2-  S  1  0.02515961  0.36775164  0.66481041  1

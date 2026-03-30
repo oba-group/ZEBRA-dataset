@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_Na3GaS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.10448782
+_cell_length_b   6.87188190
+_cell_length_c   14.36700453
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   118.96540252
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3GaS3
+_chemical_formula_sum   'Na12 Ga4 S12'
+_cell_volume   613.67609991
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Ga3+  3.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.06479597  0.03450433  0.28989419  1
+  Na+  Na  1  0.93520403  0.53450433  0.21010581  1
+  Na+  Na  1  0.93520403  0.96549567  0.71010581  1
+  Na+  Na  1  0.06479597  0.46549567  0.78989419  1
+  Na+  Na  1  0.27188207  0.99762013  0.10987733  1
+  Na+  Na  1  0.72811793  0.49762013  0.39012267  1
+  Na+  Na  1  0.72811793  0.00237987  0.89012267  1
+  Na+  Na  1  0.27188207  0.50237987  0.60987733  1
+  Na+  Na  1  0.69027069  0.99799753  0.39749713  1
+  Na+  Na  1  0.30972931  0.49799753  0.10250287  1
+  Na+  Na  1  0.30972931  0.00200247  0.60250287  1
+  Na+  Na  1  0.69027069  0.50200247  0.89749713  1
+  Ga3+  Ga  1  0.33229870  0.64363025  0.41750900  1
+  Ga3+  Ga  1  0.66770130  0.14363025  0.08249100  1
+  Ga3+  Ga  1  0.66770130  0.35636975  0.58249100  1
+  Ga3+  Ga  1  0.33229870  0.85636975  0.91750900  1
+  S2-  S  1  0.64937917  0.80374884  0.07141662  1
+  S2-  S  1  0.35062083  0.30374884  0.42858338  1
+  S2-  S  1  0.35062083  0.19625116  0.92858338  1
+  S2-  S  1  0.64937917  0.69625116  0.57141662  1
+  S2-  S  1  0.65665092  0.24415994  0.22789626  1
+  S2-  S  1  0.34334908  0.74415994  0.27210374  1
+  S2-  S  1  0.34334908  0.75584006  0.77210374  1
+  S2-  S  1  0.65665092  0.25584006  0.72789626  1
+  S2-  S  1  0.04857114  0.75801521  0.42764158  1
+  S2-  S  1  0.95142886  0.25801521  0.07235842  1
+  S2-  S  1  0.95142886  0.24198479  0.57235842  1
+  S2-  S  1  0.04857114  0.74198479  0.92764158  1

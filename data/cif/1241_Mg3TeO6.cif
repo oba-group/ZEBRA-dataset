@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Mg3TeO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.05251683
+_cell_length_b   6.05251683
+_cell_length_c   6.05251699
+_cell_angle_alpha   90.68250414
+_cell_angle_beta   90.68250414
+_cell_angle_gamma   90.68250109
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg3TeO6
+_chemical_formula_sum   'Mg6 Te2 O12'
+_cell_volume   221.67404363
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Mg2+  2.0
+  Te6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg2+  Mg  1  0.44590887  0.93555798  0.75168754  1
+  Mg2+  Mg  1  0.93555798  0.75168754  0.44590887  1
+  Mg2+  Mg  1  0.24831246  0.55409113  0.06444202  1
+  Mg2+  Mg  1  0.06444202  0.24831246  0.55409113  1
+  Mg2+  Mg  1  0.55409113  0.06444202  0.24831246  1
+  Mg2+  Mg  1  0.75168754  0.44590887  0.93555798  1
+  Te6+  Te  1  0.00000000  0.00000000  0.00000000  1
+  Te6+  Te  1  0.50000000  0.50000000  0.50000000  1
+  O2-  O  1  0.40911067  0.19703732  0.54429631  1
+  O2-  O  1  0.54429631  0.40911067  0.19703732  1
+  O2-  O  1  0.19703732  0.54429631  0.40911067  1
+  O2-  O  1  0.59088933  0.80296268  0.45570369  1
+  O2-  O  1  0.45570369  0.59088933  0.80296268  1
+  O2-  O  1  0.80296268  0.45570369  0.59088933  1
+  O2-  O  1  0.92964219  0.69763070  0.07510489  1
+  O2-  O  1  0.07510489  0.92964219  0.69763070  1
+  O2-  O  1  0.30236930  0.92489511  0.07035781  1
+  O2-  O  1  0.92489511  0.07035781  0.30236930  1
+  O2-  O  1  0.07035781  0.30236930  0.92489511  1
+  O2-  O  1  0.69763070  0.07510489  0.92964219  1

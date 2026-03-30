@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_InSbSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.82769279
+_cell_length_b   3.98268021
+_cell_length_c   13.55436959
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   InSbSe3
+_chemical_formula_sum   'In4 Sb4 Se12'
+_cell_volume   530.52558346
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  In3+  3.0
+  Sb3+  3.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In3+  In  1  0.15328784  0.25000000  0.04352028  1
+  In3+  In  1  0.84671216  0.75000000  0.95647972  1
+  In3+  In  1  0.34671216  0.75000000  0.54352028  1
+  In3+  In  1  0.65328784  0.25000000  0.45647972  1
+  Sb3+  Sb  1  0.02640248  0.25000000  0.64533851  1
+  Sb3+  Sb  1  0.97359752  0.75000000  0.35466149  1
+  Sb3+  Sb  1  0.47359752  0.75000000  0.14533851  1
+  Sb3+  Sb  1  0.52640248  0.25000000  0.85466149  1
+  Se2-  Se  1  0.49875499  0.25000000  0.62160578  1
+  Se2-  Se  1  0.50124501  0.75000000  0.37839422  1
+  Se2-  Se  1  0.00124501  0.75000000  0.12160578  1
+  Se2-  Se  1  0.99875499  0.25000000  0.87839422  1
+  Se2-  Se  1  0.30811390  0.25000000  0.21093266  1
+  Se2-  Se  1  0.69188610  0.75000000  0.78906734  1
+  Se2-  Se  1  0.19188610  0.75000000  0.71093266  1
+  Se2-  Se  1  0.80811390  0.25000000  0.28906734  1
+  Se2-  Se  1  0.15885362  0.25000000  0.47227607  1
+  Se2-  Se  1  0.84114638  0.75000000  0.52772393  1
+  Se2-  Se  1  0.34114638  0.75000000  0.97227607  1
+  Se2-  Se  1  0.65885362  0.25000000  0.02772393  1

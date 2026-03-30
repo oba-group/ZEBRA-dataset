@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_CsTa(PO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.10637090
+_cell_length_b   5.10637090
+_cell_length_c   8.81630876
+_cell_angle_alpha   92.83859168
+_cell_angle_beta   92.83859168
+_cell_angle_gamma   61.97524712
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsTa(PO4)2
+_chemical_formula_sum   'Cs1 Ta1 P2 O8'
+_cell_volume   202.59129358
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cs+  1.0
+  Ta5+  5.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs+  Cs  1  0.00000000  0.00000000  0.50000000  1
+  Ta5+  Ta  1  0.00000000  0.00000000  0.00000000  1
+  P5+  P  1  0.64386958  0.64386958  0.80535139  1
+  P5+  P  1  0.35613042  0.35613042  0.19464861  1
+  O2-  O  1  0.78800662  0.78800662  0.91862518  1
+  O2-  O  1  0.21525250  0.68884779  0.15059331  1
+  O2-  O  1  0.32114679  0.32114679  0.35754702  1
+  O2-  O  1  0.31115221  0.78474750  0.84940669  1
+  O2-  O  1  0.78474750  0.31115221  0.84940669  1
+  O2-  O  1  0.21199338  0.21199338  0.08137482  1
+  O2-  O  1  0.67885321  0.67885321  0.64245298  1
+  O2-  O  1  0.68884779  0.21525250  0.15059331  1

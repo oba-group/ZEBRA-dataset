@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Na2Ga2Se3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.80739663
+_cell_length_b   6.80739663
+_cell_length_c   8.56605401
+_cell_angle_alpha   97.61939169
+_cell_angle_beta   97.61939169
+_cell_angle_gamma   119.98857399
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2Ga2Se3
+_chemical_formula_sum   'Na4 Ga4 Se6'
+_cell_volume   331.50905591
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Ga2+  2.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.33403906  0.66596094  0.00000000  1
+  Na+  Na  1  0.66596094  0.33403906  0.00000000  1
+  Na+  Na  1  0.00000000  0.00000000  0.00000000  1
+  Na+  Na  1  0.50000000  0.50000000  0.50000000  1
+  Ga2+  Ga  1  0.11843621  0.78510398  0.35439817  1
+  Ga2+  Ga  1  0.21489602  0.88156379  0.64560183  1
+  Ga2+  Ga  1  0.78510398  0.11843621  0.35439817  1
+  Ga2+  Ga  1  0.88156379  0.21489602  0.64560183  1
+  Se2-  Se  1  0.58734328  0.92326499  0.76279367  1
+  Se2-  Se  1  0.92326499  0.58734328  0.76279367  1
+  Se2-  Se  1  0.07673501  0.41265672  0.23720633  1
+  Se2-  Se  1  0.25118227  0.25118227  0.76387956  1
+  Se2-  Se  1  0.41265672  0.07673501  0.23720633  1
+  Se2-  Se  1  0.74881773  0.74881773  0.23612044  1

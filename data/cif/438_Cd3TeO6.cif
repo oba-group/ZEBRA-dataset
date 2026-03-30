@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Cd3TeO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.51681422
+_cell_length_b   5.66544836
+_cell_length_c   9.77193701
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   124.35811558
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cd3TeO6
+_chemical_formula_sum   'Cd6 Te2 O12'
+_cell_volume   252.13562183
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cd2+  2.0
+  Te6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd2+  Cd  1  0.24644128  0.95306712  0.75911154  1
+  Cd2+  Cd  1  0.75355872  0.45306712  0.74088846  1
+  Cd2+  Cd  1  0.75355872  0.04693288  0.24088846  1
+  Cd2+  Cd  1  0.24644128  0.54693288  0.25911154  1
+  Cd2+  Cd  1  0.50000000  0.00000000  0.50000000  1
+  Cd2+  Cd  1  0.50000000  0.50000000  0.00000000  1
+  Te6+  Te  1  0.00000000  0.00000000  0.00000000  1
+  Te6+  Te  1  0.00000000  0.50000000  0.50000000  1
+  O2-  O  1  0.91531040  0.27982218  0.08282841  1
+  O2-  O  1  0.08468960  0.77982218  0.41717159  1
+  O2-  O  1  0.08468960  0.72017782  0.91717159  1
+  O2-  O  1  0.91531040  0.22017782  0.58282841  1
+  O2-  O  1  0.23998248  0.17721262  0.94941738  1
+  O2-  O  1  0.76001752  0.67721262  0.55058262  1
+  O2-  O  1  0.76001752  0.82278738  0.05058262  1
+  O2-  O  1  0.23998248  0.32278738  0.44941738  1
+  O2-  O  1  0.65594783  0.42477246  0.27714292  1
+  O2-  O  1  0.34405217  0.92477246  0.22285708  1
+  O2-  O  1  0.34405217  0.57522754  0.72285708  1
+  O2-  O  1  0.65594783  0.07522754  0.77714292  1

@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_Sr2YTaO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.78838460
+_cell_length_b   5.87617532
+_cell_length_c   10.04102696
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   125.01602946
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2YTaO6
+_chemical_formula_sum   'Sr4 Y2 Ta2 O12'
+_cell_volume   279.71108321
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Y3+  3.0
+  Ta5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr  1  0.25868152  0.46179346  0.24949608  1
+  Sr2+  Sr  1  0.74131848  0.96179346  0.25050392  1
+  Sr2+  Sr  1  0.25868152  0.03820654  0.74949608  1
+  Sr2+  Sr  1  0.74131848  0.53820654  0.75050392  1
+  Y3+  Y  1  0.00000000  0.00000000  0.00000000  1
+  Y3+  Y  1  0.00000000  0.50000000  0.50000000  1
+  Ta5+  Ta  1  0.50000000  0.50000000  0.00000000  1
+  Ta5+  Ta  1  0.50000000  0.00000000  0.50000000  1
+  O2-  O  1  0.64849584  0.72399528  0.45349003  1
+  O2-  O  1  0.35150416  0.22399528  0.04650997  1
+  O2-  O  1  0.35150416  0.27600472  0.54650997  1
+  O2-  O  1  0.64849584  0.77600472  0.95349003  1
+  O2-  O  1  0.73314190  0.19781864  0.45757412  1
+  O2-  O  1  0.26685810  0.69781864  0.04242588  1
+  O2-  O  1  0.26685810  0.80218136  0.54242588  1
+  O2-  O  1  0.73314190  0.30218136  0.95757412  1
+  O2-  O  1  0.18073251  0.02566282  0.26425755  1
+  O2-  O  1  0.81926749  0.52566282  0.23574245  1
+  O2-  O  1  0.81926749  0.97433718  0.73574245  1
+  O2-  O  1  0.18073251  0.47433718  0.76425755  1

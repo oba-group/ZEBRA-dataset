@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Ba2ZnS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   11.95071228
+_cell_length_b   4.15916365
+_cell_length_c   12.50107582
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2ZnS3
+_chemical_formula_sum   'Ba8 Zn4 S12'
+_cell_volume   621.36557493
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Zn2+  2.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.48879738  0.25000000  0.32640589  1
+  Ba2+  Ba  1  0.51120262  0.75000000  0.67359411  1
+  Ba2+  Ba  1  0.98879738  0.25000000  0.17359411  1
+  Ba2+  Ba  1  0.01120262  0.75000000  0.82640589  1
+  Ba2+  Ba  1  0.82707538  0.25000000  0.51816383  1
+  Ba2+  Ba  1  0.17292462  0.75000000  0.48183617  1
+  Ba2+  Ba  1  0.32707538  0.25000000  0.98183617  1
+  Ba2+  Ba  1  0.67292462  0.75000000  0.01816383  1
+  Zn2+  Zn  1  0.74451915  0.25000000  0.80388257  1
+  Zn2+  Zn  1  0.24451915  0.25000000  0.69611743  1
+  Zn2+  Zn  1  0.25548085  0.75000000  0.19611743  1
+  Zn2+  Zn  1  0.75548085  0.75000000  0.30388257  1
+  S2-  S  1  0.93975767  0.75000000  0.35946090  1
+  S2-  S  1  0.43975767  0.75000000  0.14053910  1
+  S2-  S  1  0.06024233  0.25000000  0.64053910  1
+  S2-  S  1  0.56024233  0.25000000  0.85946090  1
+  S2-  S  1  0.22478725  0.25000000  0.28977960  1
+  S2-  S  1  0.77521275  0.75000000  0.71022040  1
+  S2-  S  1  0.72478725  0.25000000  0.21022040  1
+  S2-  S  1  0.27521275  0.75000000  0.78977960  1
+  S2-  S  1  0.63682738  0.75000000  0.44727069  1
+  S2-  S  1  0.36317262  0.25000000  0.55272931  1
+  S2-  S  1  0.13682738  0.75000000  0.05272931  1
+  S2-  S  1  0.86317262  0.25000000  0.94727069  1

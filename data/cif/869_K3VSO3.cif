@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_K3VSO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.66840823
+_cell_length_b   5.89237298
+_cell_length_c   8.77654979
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   103.24368892
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K3VSO3
+_chemical_formula_sum   'K6 V2 S2 O6'
+_cell_volume   335.68317825
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  V5+  5.0
+  S2-  -2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.68968260  0.75000000  0.52918234  1
+  K+  K  1  0.23794360  0.25000000  0.00338599  1
+  K+  K  1  0.31031740  0.25000000  0.47081766  1
+  K+  K  1  0.76205640  0.75000000  0.99661401  1
+  K+  K  1  0.77720762  0.25000000  0.27805772  1
+  K+  K  1  0.22279238  0.75000000  0.72194228  1
+  V5+  V  1  0.29892951  0.75000000  0.21115362  1
+  V5+  V  1  0.70107049  0.25000000  0.78884638  1
+  S2-  S  1  0.05303732  0.75000000  0.34706965  1
+  S2-  S  1  0.94696268  0.25000000  0.65293035  1
+  O2-  O  1  0.81230968  0.25000000  0.98467004  1
+  O2-  O  1  0.18769032  0.75000000  0.01532996  1
+  O2-  O  1  0.44874001  0.98544227  0.26104191  1
+  O2-  O  1  0.55125999  0.01455773  0.73895809  1
+  O2-  O  1  0.44874001  0.51455773  0.26104191  1
+  O2-  O  1  0.55125999  0.48544227  0.73895809  1

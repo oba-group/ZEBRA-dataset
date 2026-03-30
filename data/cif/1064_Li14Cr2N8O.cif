@@ -1,0 +1,58 @@
+# generated using pymatgen
+data_Li14Cr2N8O
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.75249561
+_cell_length_b   5.75249595
+_cell_length_c   8.13742530
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000353
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li14Cr2N8O
+_chemical_formula_sum   'Li14 Cr2 N8 O1'
+_cell_volume   233.20091439
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Li+  1.0
+  Cr6+  6.0
+  N3-  -3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li+  Li  1  0.92803923  0.30405350  0.09060698  1
+  Li+  Li  1  0.69594650  0.62398573  0.09060698  1
+  Li+  Li  1  0.37601427  0.07196077  0.09060698  1
+  Li+  Li  1  0.07196077  0.69594650  0.90939302  1
+  Li+  Li  1  0.30405350  0.37601427  0.90939302  1
+  Li+  Li  1  0.62398573  0.92803923  0.90939302  1
+  Li+  Li  1  0.35232748  0.31245590  0.41341622  1
+  Li+  Li  1  0.68754410  0.03987258  0.41341622  1
+  Li+  Li  1  0.96012742  0.64767252  0.41341622  1
+  Li+  Li  1  0.64767252  0.68754410  0.58658378  1
+  Li+  Li  1  0.31245590  0.96012742  0.58658378  1
+  Li+  Li  1  0.03987258  0.35232748  0.58658378  1
+  Li+  Li  1  0.00000000  0.00000000  0.25699974  1
+  Li+  Li  1  0.00000000  0.00000000  0.74300026  1
+  Cr6+  Cr  1  0.66666700  0.33333300  0.76097698  1
+  Cr6+  Cr  1  0.33333300  0.66666700  0.23902302  1
+  N3-  N  1  0.93908744  0.30659995  0.83154621  1
+  N3-  N  1  0.66666700  0.33333300  0.54761817  1
+  N3-  N  1  0.06091256  0.69340005  0.16845379  1
+  N3-  N  1  0.30659995  0.36751251  0.16845379  1
+  N3-  N  1  0.63248749  0.93908744  0.16845379  1
+  N3-  N  1  0.36751251  0.06091256  0.83154621  1
+  N3-  N  1  0.69340005  0.63248749  0.83154621  1
+  N3-  N  1  0.33333300  0.66666700  0.45238183  1
+  O2-  O  1  0.00000000  0.00000000  0.50000000  1

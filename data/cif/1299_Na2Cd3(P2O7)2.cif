@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Na2Cd3(P2O7)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.66327905
+_cell_length_b   7.03400462
+_cell_length_c   7.85527264
+_cell_angle_alpha   76.95236287
+_cell_angle_beta   82.69562275
+_cell_angle_gamma   68.05181893
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2Cd3(P2O7)2
+_chemical_formula_sum   'Na2 Cd3 P4 O14'
+_cell_volume   282.42935550
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Cd2+  2.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.58958254  0.00943822  0.68352058  1
+  Na+  Na  1  0.41041746  0.99056178  0.31647942  1
+  Cd2+  Cd  1  0.18999986  0.53366617  0.30743048  1
+  Cd2+  Cd  1  0.00000000  0.00000000  0.00000000  1
+  Cd2+  Cd  1  0.81000014  0.46633383  0.69256952  1
+  P5+  P  1  0.19691056  0.73644974  0.66605623  1
+  P5+  P  1  0.65291306  0.67325689  0.07610906  1
+  P5+  P  1  0.34708694  0.32674311  0.92389094  1
+  P5+  P  1  0.80308944  0.26355026  0.33394377  1
+  O2-  O  1  0.25419388  0.57354090  0.85257213  1
+  O2-  O  1  0.54891437  0.26040282  0.42587424  1
+  O2-  O  1  0.68461776  0.70167239  0.87964778  1
+  O2-  O  1  0.96940311  0.06032920  0.27738349  1
+  O2-  O  1  0.94303444  0.34527344  0.43987503  1
+  O2-  O  1  0.05696556  0.65472656  0.56012497  1
+  O2-  O  1  0.31538224  0.29832761  0.12035222  1
+  O2-  O  1  0.45108563  0.73959718  0.57412576  1
+  O2-  O  1  0.62853695  0.23811151  0.85585198  1
+  O2-  O  1  0.81483021  0.76224746  0.15684406  1
+  O2-  O  1  0.18516979  0.23775254  0.84315594  1
+  O2-  O  1  0.37146305  0.76188849  0.14414802  1
+  O2-  O  1  0.03059689  0.93967080  0.72261651  1
+  O2-  O  1  0.74580612  0.42645910  0.14742787  1

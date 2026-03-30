@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_K2Zn(SiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.70242714
+_cell_length_b   5.70242714
+_cell_length_c   10.43825944
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   112.52394400
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2Zn(SiO3)2
+_chemical_formula_sum   'K4 Zn2 Si4 O12'
+_cell_volume   313.53620865
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Zn2+  2.0
+  Si4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K  1  0.28259907  0.93403248  0.57601073  1
+  K+  K  1  0.06596752  0.71740093  0.92398927  1
+  K+  K  1  0.71740093  0.06596752  0.07601073  1
+  K+  K  1  0.93403248  0.28259907  0.42398927  1
+  Zn2+  Zn  1  0.19303607  0.80696393  0.25000000  1
+  Zn2+  Zn  1  0.80696393  0.19303607  0.75000000  1
+  Si4+  Si  1  0.36375173  0.32878195  0.86208192  1
+  Si4+  Si  1  0.32878195  0.36375173  0.13791808  1
+  Si4+  Si  1  0.67121805  0.63624827  0.63791808  1
+  Si4+  Si  1  0.63624827  0.67121805  0.36208192  1
+  O2-  O  1  0.55090672  0.44909328  0.25000000  1
+  O2-  O  1  0.51461991  0.88012740  0.33396655  1
+  O2-  O  1  0.51784204  0.51784204  0.50000000  1
+  O2-  O  1  0.88012740  0.51461991  0.66603345  1
+  O2-  O  1  0.48538009  0.11987260  0.83396655  1
+  O2-  O  1  0.05719450  0.21428838  0.87388270  1
+  O2-  O  1  0.94280550  0.78571162  0.37388270  1
+  O2-  O  1  0.44909328  0.55090672  0.75000000  1
+  O2-  O  1  0.11987260  0.48538009  0.16603345  1
+  O2-  O  1  0.21428838  0.05719450  0.12611730  1
+  O2-  O  1  0.78571162  0.94280550  0.62611730  1
+  O2-  O  1  0.48215796  0.48215796  0.00000000  1

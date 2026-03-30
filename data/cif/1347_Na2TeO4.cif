@@ -1,0 +1,60 @@
+# generated using pymatgen
+data_Na2TeO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.71693426
+_cell_length_b   12.08070373
+_cell_length_c   5.22524921
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2TeO4
+_chemical_formula_sum   'Na8 Te4 O16'
+_cell_volume   360.87968931
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Te6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.00000000  0.64187955  0.75000000  1
+  Na+  Na  1  0.50000000  0.85812045  0.25000000  1
+  Na+  Na  1  0.00000000  0.35812045  0.25000000  1
+  Na+  Na  1  0.50000000  0.14187955  0.75000000  1
+  Na+  Na  1  0.00000000  0.22417422  0.75000000  1
+  Na+  Na  1  0.50000000  0.27582578  0.25000000  1
+  Na+  Na  1  0.00000000  0.77582578  0.25000000  1
+  Na+  Na  1  0.50000000  0.72417422  0.75000000  1
+  Te6+  Te  1  0.00000000  0.92747308  0.75000000  1
+  Te6+  Te  1  0.50000000  0.57252692  0.25000000  1
+  Te6+  Te  1  0.00000000  0.07252692  0.25000000  1
+  Te6+  Te  1  0.50000000  0.42747308  0.75000000  1
+  O2-  O  1  0.29677333  0.67658552  0.10903604  1
+  O2-  O  1  0.20322667  0.82341448  0.60903604  1
+  O2-  O  1  0.79677333  0.82341448  0.89096396  1
+  O2-  O  1  0.70322667  0.67658552  0.39096396  1
+  O2-  O  1  0.70322667  0.32341448  0.89096396  1
+  O2-  O  1  0.79677333  0.17658552  0.39096396  1
+  O2-  O  1  0.20322667  0.17658552  0.10903604  1
+  O2-  O  1  0.29677333  0.32341448  0.60903604  1
+  O2-  O  1  0.31819403  0.44879712  0.07249829  1
+  O2-  O  1  0.18180597  0.05120288  0.57249829  1
+  O2-  O  1  0.81819403  0.05120288  0.92750171  1
+  O2-  O  1  0.68180597  0.44879712  0.42750171  1
+  O2-  O  1  0.31819403  0.55120288  0.57249829  1
+  O2-  O  1  0.18180597  0.94879712  0.07249829  1
+  O2-  O  1  0.81819403  0.94879712  0.42750171  1
+  O2-  O  1  0.68180597  0.55120288  0.92750171  1

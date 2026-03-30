@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_TeO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.33076303
+_cell_length_b   5.69858498
+_cell_length_c   11.84660529
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TeO2
+_chemical_formula_sum   'Te8 O16'
+_cell_volume   359.87387885
+_cell_formula_units_Z   8
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Te4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te4+  Te  1  0.51806011  0.12590827  0.37958325  1
+  Te4+  Te  1  0.01806011  0.37409173  0.62041675  1
+  Te4+  Te  1  0.48193989  0.62590827  0.12041675  1
+  Te4+  Te  1  0.98193989  0.87409173  0.87958325  1
+  Te4+  Te  1  0.48193989  0.87409173  0.62041675  1
+  Te4+  Te  1  0.98193989  0.62590827  0.37958325  1
+  Te4+  Te  1  0.51806011  0.37409173  0.87958325  1
+  Te4+  Te  1  0.01806011  0.12590827  0.12041675  1
+  O2-  O  1  0.71784261  0.41736496  0.32697481  1
+  O2-  O  1  0.21784261  0.08263504  0.67302519  1
+  O2-  O  1  0.28215739  0.91736496  0.17302519  1
+  O2-  O  1  0.78215739  0.58263504  0.82697481  1
+  O2-  O  1  0.28215739  0.58263504  0.67302519  1
+  O2-  O  1  0.78215739  0.91736496  0.32697481  1
+  O2-  O  1  0.71784261  0.08263504  0.82697481  1
+  O2-  O  1  0.21784261  0.41736496  0.17302519  1
+  O2-  O  1  0.34890868  0.66139063  0.96990987  1
+  O2-  O  1  0.84890868  0.83860937  0.03009013  1
+  O2-  O  1  0.65109132  0.16139063  0.53009013  1
+  O2-  O  1  0.15109132  0.33860937  0.46990987  1
+  O2-  O  1  0.65109132  0.33860937  0.03009013  1
+  O2-  O  1  0.15109132  0.16139063  0.96990987  1
+  O2-  O  1  0.34890868  0.83860937  0.46990987  1
+  O2-  O  1  0.84890868  0.66139063  0.53009013  1

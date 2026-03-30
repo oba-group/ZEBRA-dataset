@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Rb2Cd2O3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.48781210
+_cell_length_b   6.76101202
+_cell_length_c   6.89516919
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   116.73295957
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2Cd2O3
+_chemical_formula_sum   'Rb4 Cd4 O6'
+_cell_volume   270.12277127
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  Cd2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb  1  0.82224158  0.64531551  0.07694204  1
+  Rb+  Rb  1  0.17775842  0.35468449  0.92305796  1
+  Rb+  Rb  1  0.17775842  0.14531551  0.42305796  1
+  Rb+  Rb  1  0.82224158  0.85468449  0.57694204  1
+  Cd2+  Cd  1  0.33467476  0.87893492  0.07443487  1
+  Cd2+  Cd  1  0.66532524  0.12106508  0.92556513  1
+  Cd2+  Cd  1  0.66532524  0.37893492  0.42556513  1
+  Cd2+  Cd  1  0.33467476  0.62106508  0.57443487  1
+  O2-  O  1  0.39556433  0.61919444  0.28106472  1
+  O2-  O  1  0.60443567  0.38080556  0.71893528  1
+  O2-  O  1  0.60443567  0.11919444  0.21893528  1
+  O2-  O  1  0.39556433  0.88080556  0.78106472  1
+  O2-  O  1  0.00000000  0.00000000  0.00000000  1
+  O2-  O  1  0.00000000  0.50000000  0.50000000  1

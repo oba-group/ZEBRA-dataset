@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Na4Ge2PbS6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.75957549
+_cell_length_b   6.75957549
+_cell_length_c   7.66604339
+_cell_angle_alpha   98.41183902
+_cell_angle_beta   98.41183902
+_cell_angle_gamma   119.80918256
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na4Ge2PbS6
+_chemical_formula_sum   'Na4 Ge2 Pb1 S6'
+_cell_volume   290.70825711
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Ge3+  3.0
+  Pb2+  2.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.17646920  0.82353080  0.00000000  1
+  Na+  Na  1  0.82251737  0.17748263  0.00000000  1
+  Na+  Na  1  0.50122750  0.49877250  0.00000000  1
+  Na+  Na  1  0.33408881  0.66591119  0.50000000  1
+  Ge3+  Ge  1  0.05261370  0.05279471  0.66407375  1
+  Ge3+  Ge  1  0.94720529  0.94738630  0.33592625  1
+  Pb2+  Pb  1  0.66516662  0.33483338  0.50000000  1
+  S2-  S  1  0.39875833  0.08142041  0.75277040  1
+  S2-  S  1  0.08464706  0.40028191  0.75375161  1
+  S2-  S  1  0.59971809  0.91535294  0.24624839  1
+  S2-  S  1  0.91857959  0.60124167  0.24722960  1
+  S2-  S  1  0.76874641  0.76973599  0.75634952  1
+  S2-  S  1  0.23026401  0.23125359  0.24365048  1

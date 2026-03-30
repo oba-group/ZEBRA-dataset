@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_MoPbO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.09144677
+_cell_length_b   7.09144677
+_cell_length_c   7.09144677
+_cell_angle_alpha   135.09150598
+_cell_angle_beta   135.09150598
+_cell_angle_gamma   65.38805308
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MoPbO4
+_chemical_formula_sum   'Mo2 Pb2 O8'
+_cell_volume   175.12824840
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Mo6+  6.0
+  Pb2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mo6+  Mo  1  0.25000000  0.75000000  0.50000000  1
+  Mo6+  Mo  1  0.50000000  0.50000000  0.00000000  1
+  Pb2+  Pb  1  0.75000000  0.25000000  0.50000000  1
+  Pb2+  Pb  1  0.00000000  0.00000000  0.00000000  1
+  O2-  O  1  0.56930631  0.97759842  0.88101486  1
+  O2-  O  1  0.09658356  0.68829244  0.11898514  1
+  O2-  O  1  0.43829244  0.81930631  0.09170889  1
+  O2-  O  1  0.72759842  0.34658356  0.90829111  1
+  O2-  O  1  0.18069369  0.27240158  0.61898514  1
+  O2-  O  1  0.65341644  0.56170756  0.38101486  1
+  O2-  O  1  0.31170756  0.43069369  0.40829111  1
+  O2-  O  1  0.02240158  0.90341644  0.59170889  1

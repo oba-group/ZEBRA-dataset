@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Ba(CuS)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.12308245
+_cell_length_b   3.98804546
+_cell_length_c   10.23320275
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba(CuS)2
+_chemical_formula_sum   'Ba4 Cu8 S8'
+_cell_volume   372.31735350
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Cu+  1.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba  1  0.75947478  0.75000000  0.17583072  1
+  Ba2+  Ba  1  0.24052522  0.25000000  0.82416928  1
+  Ba2+  Ba  1  0.25947478  0.75000000  0.32416928  1
+  Ba2+  Ba  1  0.74052522  0.25000000  0.67583072  1
+  Cu+  Cu  1  0.08295737  0.25000000  0.54480278  1
+  Cu+  Cu  1  0.91704263  0.75000000  0.45519722  1
+  Cu+  Cu  1  0.41704263  0.75000000  0.04480278  1
+  Cu+  Cu  1  0.58295737  0.25000000  0.95519722  1
+  Cu+  Cu  1  0.94710270  0.75000000  0.88827523  1
+  Cu+  Cu  1  0.05289730  0.25000000  0.11172477  1
+  Cu+  Cu  1  0.44710270  0.75000000  0.61172477  1
+  Cu+  Cu  1  0.55289730  0.25000000  0.38827523  1
+  S2-  S  1  0.84379292  0.25000000  0.95899309  1
+  S2-  S  1  0.15620708  0.75000000  0.04100691  1
+  S2-  S  1  0.65620708  0.75000000  0.45899309  1
+  S2-  S  1  0.34379292  0.25000000  0.54100691  1
+  S2-  S  1  0.51943844  0.75000000  0.83371127  1
+  S2-  S  1  0.48056156  0.25000000  0.16628873  1
+  S2-  S  1  0.01943844  0.75000000  0.66628873  1
+  S2-  S  1  0.98056156  0.25000000  0.33371127  1

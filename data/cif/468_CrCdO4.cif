@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_CrCdO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.21770728
+_cell_length_b   5.21770728
+_cell_length_c   6.96136602
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   114.08691696
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CrCdO4
+_chemical_formula_sum   'Cr2 Cd2 O8'
+_cell_volume   173.01753853
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cr6+  6.0
+  Cd2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr6+  Cr  1  0.64035789  0.35964211  0.25000000  1
+  Cr6+  Cr  1  0.35964211  0.64035789  0.75000000  1
+  Cd2+  Cd  1  0.00000000  0.00000000  0.50000000  1
+  Cd2+  Cd  1  0.00000000  0.00000000  0.00000000  1
+  O2-  O  1  0.71400041  0.77495657  0.75000000  1
+  O2-  O  1  0.28599959  0.22504343  0.25000000  1
+  O2-  O  1  0.77495657  0.71400041  0.25000000  1
+  O2-  O  1  0.22504343  0.28599959  0.75000000  1
+  O2-  O  1  0.25348113  0.74651887  0.94175452  1
+  O2-  O  1  0.74651887  0.25348113  0.44175452  1
+  O2-  O  1  0.74651887  0.25348113  0.05824548  1
+  O2-  O  1  0.25348113  0.74651887  0.55824548  1

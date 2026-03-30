@@ -1,0 +1,59 @@
+# generated using pymatgen
+data_NaSi3BO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.83421325
+_cell_length_b   7.19658009
+_cell_length_c   7.45550338
+_cell_angle_alpha   115.35848253
+_cell_angle_beta   100.56728861
+_cell_angle_gamma   107.19895454
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaSi3BO8
+_chemical_formula_sum   'Na2 Si6 B2 O16'
+_cell_volume   295.41660761
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  Si4+  4.0
+  B3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na  1  0.13103048  0.26257821  0.24640406  1
+  Na+  Na  1  0.86896952  0.73742179  0.75359594  1
+  Si4+  Si  1  0.20923437  0.81605826  0.19628127  1
+  Si4+  Si  1  0.79076563  0.18394174  0.80371873  1
+  Si4+  Si  1  0.31776753  0.80086473  0.60027186  1
+  Si4+  Si  1  0.68223247  0.19913527  0.39972814  1
+  Si4+  Si  1  0.35463707  0.54584353  0.81863158  1
+  Si4+  Si  1  0.64536293  0.45415647  0.18136842  1
+  B3+  B  1  0.22128016  0.17108990  0.85374243  1
+  B3+  B  1  0.77871984  0.82891010  0.14625757  1
+  O2-  O  1  0.00303312  0.14102311  0.87336407  1
+  O2-  O  1  0.99696688  0.85897689  0.12663593  1
+  O2-  O  1  0.27321763  0.56605090  0.60662374  1
+  O2-  O  1  0.72678237  0.43394910  0.39337626  1
+  O2-  O  1  0.20986437  0.93949045  0.75072949  1
+  O2-  O  1  0.79013563  0.06050955  0.24927051  1
+  O2-  O  1  0.23447845  0.64987678  0.98118820  1
+  O2-  O  1  0.76552155  0.35012322  0.01881180  1
+  O2-  O  1  0.27374662  0.27767346  0.73137562  1
+  O2-  O  1  0.72625338  0.72232654  0.26862438  1
+  O2-  O  1  0.20002758  0.70580104  0.34789484  1
+  O2-  O  1  0.79997242  0.29419896  0.65210516  1
+  O2-  O  1  0.38102388  0.30813973  0.07545650  1
+  O2-  O  1  0.61897612  0.69186027  0.92454350  1
+  O2-  O  1  0.41876476  0.06322278  0.32769780  1
+  O2-  O  1  0.58123524  0.93677722  0.67230220  1

@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_V2Cd2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.72767288
+_cell_length_b   5.72767288
+_cell_length_c   5.03487669
+_cell_angle_alpha   97.80135433
+_cell_angle_beta   97.80135433
+_cell_angle_gamma   105.04483104
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   V2Cd2O7
+_chemical_formula_sum   'V2 Cd2 O7'
+_cell_volume   155.49357729
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  V5+  5.0
+  Cd2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V5+  V  1  0.76962565  0.76962565  0.09342243  1
+  V5+  V  1  0.23037435  0.23037435  0.90657757  1
+  Cd2+  Cd  1  0.69325151  0.30674849  0.50000000  1
+  Cd2+  Cd  1  0.30674849  0.69325151  0.50000000  1
+  O2-  O  1  0.08047022  0.39378488  0.71848013  1
+  O2-  O  1  0.60621512  0.91952978  0.28151987  1
+  O2-  O  1  0.91952978  0.60621512  0.28151987  1
+  O2-  O  1  0.39378488  0.08047022  0.71848013  1
+  O2-  O  1  0.00000000  0.00000000  0.00000000  1
+  O2-  O  1  0.40085646  0.40085646  0.21206740  1
+  O2-  O  1  0.59914354  0.59914354  0.78793260  1
